@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2fb">
+  <title>Học từ vựng TOEIC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vocabulary.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="quiz.js"></script>
+</head>
+<body>
+  <main id="top">
+    <header class="intro">
+      <h1>Học từ vựng TOEIC</h1>
+      <div class="deck-overview">
+        <div class="deck-field">
+          <label for="deck-select">Bộ từ vựng</label>
+          <select id="deck-select">
+            <option value="test1">Test 1</option>
+            <option value="test2" selected>Test 2</option>
+            <option value="test3">Test 3</option>
+            <option value="test4">Test 4</option>
+            <option value="test5">Test 5</option>
+            <option value="test6">Test 6</option>
+            <option value="test7">Test 7</option>
+            <option value="test8">Test 8</option>
+            <option value="test9">Test 9</option>
+            <option value="test10">Test 10</option>
+          </select>
+        </div>
+        <div class="progress-summary">
+          <label for="deck-progress" id="progress-label"></label>
+          <progress id="deck-progress" value="0"></progress>
+        </div>
+      </div>
+    </header>
+
+    <div class="study-layout">
+      <section class="study-panel" aria-labelledby="study-title" id="study-panel">
+        <h2 class="visually-hidden" id="study-title">Thẻ từ vựng</h2>
+        <div class="panel-top">
+          <span id="position" class="position" aria-live="polite"></span>
+          <button class="button quiz-open" id="quiz-open" type="button" aria-haspopup="dialog">Kiểm tra</button>
+          <a class="list-link" href="#list-title">Danh sách <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="flashcard">
+          <div class="card-content">
+            <p class="word-type" id="word-type"></p>
+            <div class="word-line">
+              <h3 id="word" lang="en" tabindex="-1"></h3>
+              <button class="sound" id="sound" type="button" aria-label="Nghe phát âm"><i class="speaker" aria-hidden="true"></i></button>
+            </div>
+            <p id="pronunciation" class="pronunciation" hidden></p>
+            <button class="reveal" id="reveal" type="button" aria-controls="answer" aria-expanded="false">Hiện nghĩa và ví dụ <span aria-hidden="true">↓</span></button>
+            <div class="answer" id="answer" hidden>
+              <p id="meaning" class="meaning"></p>
+              <div class="example-block">
+                <p class="example-label">Câu ví dụ</p>
+                <p id="example" class="example" lang="en"></p>
+                <button class="translation-toggle" id="translation-toggle" type="button" aria-controls="translation" aria-expanded="false" hidden>Hiện bản dịch</button>
+                <p id="translation" class="translation" lang="vi" hidden></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-controls">
+          <button class="button" id="previous" type="button" aria-keyshortcuts="ArrowLeft"><span aria-hidden="true">←</span> Từ trước</button>
+          <button class="button button-learned" id="learned" type="button" aria-pressed="false"><span aria-hidden="true">✓</span> Đã thuộc</button>
+          <button class="button button-next" id="next" type="button" aria-keyshortcuts="ArrowRight">Từ sau <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="notice" id="notice" role="status" hidden></p>
+      </section>
+
+      <section class="list-panel" aria-labelledby="list-title">
+        <div class="list-heading">
+          <h2 id="list-title" tabindex="-1">Danh sách từ</h2>
+          <span id="list-count" class="list-count"></span>
+        </div>
+        <label class="search">
+          <i aria-hidden="true"></i>
+          <span class="visually-hidden">Tìm từ hoặc nghĩa</span>
+          <input type="search" id="search" placeholder="Tìm từ hoặc nghĩa…" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Lọc theo tiến độ">
+          <button type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button type="button" data-filter="unlearned" aria-pressed="false">Chưa thuộc</button>
+          <button type="button" data-filter="learned" aria-pressed="false">Đã thuộc</button>
+        </div>
+        <p class="visually-hidden" id="search-status" role="status"></p>
+        <ul class="word-list" id="word-list"></ul>
+        <div class="no-results" id="no-results" hidden>
+          <p id="no-results-message"></p>
+          <button type="button" id="reset-list">Xem tất cả từ</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog class="quiz-dialog" id="quiz" aria-labelledby="quiz-title">
+    <header class="quiz-header">
+      <div>
+        <p id="quiz-deck" class="quiz-deck"></p>
+        <h2 id="quiz-title">Kiểm tra từ vựng</h2>
+      </div>
+      <form method="dialog">
+        <button class="quiz-close" type="submit" aria-label="Đóng bài kiểm tra">×</button>
+      </form>
+    </header>
+    <div class="quiz-body">
+      <section id="quiz-setup" aria-labelledby="quiz-setup-title">
+        <h3 id="quiz-setup-title">Chọn dạng câu hỏi</h3>
+        <div class="quiz-modes">
+          <button class="quiz-mode" type="button" data-quiz-mode="meaning">
+            <strong>Chọn nghĩa</strong>
+            <span>Chọn nghĩa tiếng Việt đúng của từ.</span>
+          </button>
+          <button class="quiz-mode" type="button" data-quiz-mode="cloze">
+            <strong>Điền từ</strong>
+            <span>Chọn từ tiếng Anh phù hợp với chỗ trống.</span>
+          </button>
+        </div>
+        <p id="quiz-error" class="notice" role="status" hidden></p>
+      </section>
+      <section id="quiz-question" aria-labelledby="quiz-prompt" hidden>
+        <div class="quiz-status">
+          <span id="quiz-position"></span>
+          <span id="quiz-live-score"></span>
+        </div>
+        <p id="quiz-instruction" class="quiz-instruction"></p>
+        <h3 id="quiz-prompt" lang="en" tabindex="-1"></h3>
+        <div id="quiz-options" class="quiz-options" role="group" aria-label="Các đáp án"></div>
+        <div id="quiz-feedback" class="quiz-feedback" role="status" hidden></div>
+        <div class="quiz-actions">
+          <button class="button button-next" id="quiz-next" type="button" hidden>Tiếp theo</button>
+        </div>
+      </section>
+      <section id="quiz-result" aria-labelledby="quiz-result-title" hidden>
+        <h3 id="quiz-result-title" tabindex="-1">Kết quả</h3>
+        <p id="quiz-final-score" class="quiz-final-score"></p>
+        <div class="quiz-actions">
+          <button class="button" id="quiz-change-mode" type="button">Đổi dạng câu hỏi</button>
+          <button class="button button-next" id="quiz-retry" type="button">Làm lại</button>
+        </div>
+      </section>
+    </div>
+  </dialog>
+  <noscript><p class="no-script">Hãy bật JavaScript để mở thẻ từ vựng.</p></noscript>
+</body>
+</html>

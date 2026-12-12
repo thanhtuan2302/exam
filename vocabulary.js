@@ -1,0 +1,6111 @@
+const test2Vocabulary = [
+  {
+    "word": "frequent",
+    "type": "adj",
+    "meaning": "thường xuyên",
+    "example": "He makes frequent trips to Poland. That means he often travels to Poland.",
+    "translation": "Anh ấy thường xuyên đi đến Ba Lan."
+  },
+  {
+    "word": "celebrity",
+    "type": "noun",
+    "meaning": "người nổi tiếng",
+    "example": "Invite a celebrity speaker",
+    "translation": "Mời một diễn giả nổi tiếng"
+  },
+  {
+    "word": "incorrect",
+    "type": "adj",
+    "meaning": "sai",
+    "example": "The information you provided is incorrect.",
+    "translation": "Thông tin bạn cung cấp không chính xác."
+  },
+  {
+    "word": "organize",
+    "type": "verb",
+    "meaning": "sắp xếp",
+    "example": "Who wants to organize the patient files?",
+    "translation": "Ai muốn sắp xếp các hồ sơ bệnh án?"
+  },
+  {
+    "word": "invoice",
+    "type": "noun",
+    "meaning": "hóa đơn",
+    "example": "Can you please send me the invoice?",
+    "translation": "Anh/Chị có thể gửi cho tôi hóa đơn được không?"
+  },
+  {
+    "word": "decline",
+    "type": "verb",
+    "meaning": "suy giảm",
+    "example": "The company had to decline the project.",
+    "translation": "Công ty buộc phải từ chối dự án."
+  },
+  {
+    "word": "screen",
+    "type": "verb",
+    "meaning": "sàng lọc",
+    "example": "Screen job applicants carefully",
+    "translation": "Sàng lọc ứng viên xin việc cẩn thận"
+  },
+  {
+    "word": "address",
+    "type": "noun",
+    "meaning": "địa chỉ",
+    "example": "Please provide your current address for the delivery.",
+    "translation": "Vui lòng cung cấp địa chỉ hiện tại của bạn để giao hàng."
+  },
+  {
+    "word": "brief",
+    "type": "adjective",
+    "meaning": "ngắn gọn",
+    "example": "A brief company report",
+    "translation": "một bản báo cáo ngắn gọn về công ty"
+  },
+  {
+    "word": "currently",
+    "type": "adv",
+    "meaning": "hiện tại",
+    "example": "I'm currently working on a new project.",
+    "translation": "Tôi đang làm việc trên một dự án mới."
+  },
+  {
+    "word": "opportunity",
+    "type": "noun",
+    "meaning": "cơ hội",
+    "example": "Everyone will have an opportunity (= chance) to comment.",
+    "translation": "Mọi người sẽ có cơ hội để bình luận."
+  },
+  {
+    "word": "promotional",
+    "type": "adj",
+    "meaning": "quảng cáo",
+    "example": "The company has a new promotional campaign.",
+    "translation": "Công ty có một chiến dịch quảng bá mới."
+  },
+  {
+    "word": "upcoming",
+    "type": "adj",
+    "meaning": "sắp tới",
+    "example": "We should start planning for the upcoming event. It is going to take place soon.",
+    "translation": "Chúng ta nên bắt đầu lên kế hoạch cho sự kiện sắp tới. Nó sẽ sớm diễn ra."
+  },
+  {
+    "word": "transportation",
+    "type": "noun",
+    "meaning": "phương tiện đi lại",
+    "example": "They're encouraged (được khuyến khích) to use bicycles for transportation.",
+    "translation": "Họ được khuyến khích sử dụng xe đạp để đi lại."
+  },
+  {
+    "word": "insurance",
+    "type": "noun",
+    "meaning": "bảo hiểm",
+    "example": "Employee health insurance coverage",
+    "translation": "bảo hiểm sức khỏe cho nhân viên"
+  },
+  {
+    "word": "access",
+    "type": "noun",
+    "meaning": "quyền truy cập",
+    "example": "I need to get access to the company's database.",
+    "translation": "Tôi cần được truy cập vào cơ sở dữ liệu của công ty."
+  },
+  {
+    "word": "proof",
+    "type": "verb",
+    "meaning": "đọc soát lỗi",
+    "example": "This letter was not proofed very carefully; it is full of typing mistakes",
+    "translation": "Lá thư này không được kiểm lỗi cẩn thận; nó đầy những lỗi đánh máy."
+  },
+  {
+    "word": "approval",
+    "type": "noun",
+    "meaning": "sự phê duyệt",
+    "example": "I've got her approval. She has agreed.",
+    "translation": "Tôi đã được cô ấy chấp thuận. Cô ấy đã đồng ý."
+  },
+  {
+    "word": "layout",
+    "type": "noun",
+    "meaning": "bố cục",
+    "example": "The new office layout improves workflow.",
+    "translation": "Bố cục văn phòng mới cải thiện luồng công việc."
+  },
+  {
+    "word": "volunteer",
+    "type": "noun",
+    "meaning": "tình nguyện viên",
+    "example": "I'm a volunteer at the local charity.",
+    "translation": "Tôi là tình nguyện viên tại tổ chức từ thiện địa phương."
+  },
+  {
+    "word": "loan",
+    "type": "noun",
+    "meaning": "khoản vay",
+    "example": "I need to apply for a loan to start my business.",
+    "translation": "Tôi cần phải xin vay tiền để bắt đầu kinh doanh."
+  },
+  {
+    "word": "expired",
+    "type": "adjective",
+    "meaning": "hết hạn",
+    "example": "Renew the expired membership",
+    "translation": "gia hạn tư cách thành viên đã hết hạn"
+  },
+  {
+    "word": "accept",
+    "type": "verb",
+    "meaning": "chấp nhận",
+    "example": "We accept all credit and debit cards. In other words, you can pay by credit or debit cards.",
+    "translation": "Chúng tôi chấp nhận tất cả các thẻ tín dụng và thẻ ghi nợ. Nói cách khác, bạn có thể trả bằng thẻ tín dụng hoặc thẻ ghi nợ."
+  },
+  {
+    "word": "instruction",
+    "type": "noun",
+    "meaning": "hướng dẫn",
+    "example": "Follow the safety instructions",
+    "translation": "Hãy tuân thủ các hướng dẫn an toàn."
+  },
+  {
+    "word": "shorten",
+    "type": "verb",
+    "meaning": "rút ngắn",
+    "example": "Shorten the project timeline",
+    "translation": "rút ngắn thời gian thực hiện dự án"
+  },
+  {
+    "word": "complain",
+    "type": "verb",
+    "meaning": "phàn nàn",
+    "example": "The customer did not complain about the service.",
+    "translation": "Khách hàng không than phiền về dịch vụ."
+  },
+  {
+    "word": "share",
+    "type": "verb",
+    "meaning": "chia sẻ",
+    "example": "The team members share their ideas during the brainstorming session.",
+    "translation": "Các thành viên trong team chia sẻ ý tưởng của họ trong phiên thảo luận."
+  },
+  {
+    "word": "broken",
+    "type": "adj",
+    "meaning": "bị hỏng",
+    "example": "The charger is broken.",
+    "translation": "Bộ sạc bị hỏng."
+  },
+  {
+    "word": "originally",
+    "type": "adverb",
+    "meaning": "ban đầu",
+    "example": "Originally planned project schedule",
+    "translation": "lịch trình dự án ban đầu"
+  },
+  {
+    "word": "residential",
+    "type": "adj",
+    "meaning": "thuộc về nhà ở",
+    "example": "The new housing development is a residential area.",
+    "translation": "Khu phát triển nhà mới là một khu vực nhà ở."
+  },
+  {
+    "word": "prototype",
+    "type": "noun",
+    "meaning": "mẫu thử nghiệm",
+    "example": "The company is working on a new product prototype.",
+    "translation": "Công ty đang làm việc trên một mẫu thử sản phẩm mới."
+  },
+  {
+    "word": "submit",
+    "type": "verb",
+    "meaning": "nộp",
+    "example": "Submit your résumé to the human resources department",
+    "translation": "Hãy nộp sơ yếu lý lịch của anh cho bộ phận nhân sự (bộ phận nguồn nhân lực)"
+  },
+  {
+    "word": "inspection",
+    "type": "noun",
+    "meaning": "sự kiểm tra",
+    "example": "The manager will do an inspection of the office.",
+    "translation": "Quản lý sẽ tiến hành kiểm tra văn phòng."
+  },
+  {
+    "word": "opposite",
+    "type": "prep",
+    "meaning": "đối diện",
+    "example": "The office is right opposite the train station.",
+    "translation": "Văn phòng nằm đối diện trạm tàu điện."
+  },
+  {
+    "word": "justify",
+    "type": "verb",
+    "meaning": "biện minh",
+    "example": "Can you justify your decision to the team?",
+    "translation": "Bạn có thể biện minh quyết định của mình với nhóm?"
+  },
+  {
+    "word": "strategy",
+    "type": "noun",
+    "meaning": "chiến lược",
+    "example": "They are discussing the basketball strategy. That means they are discussing plans to win the game.",
+    "translation": "Họ đang thảo luận về chiến lược bóng rổ. Điều đó có nghĩa là họ đang thảo luận về kế hoạch để giành chiến thắng trong trò chơi."
+  },
+  {
+    "word": "durable",
+    "type": "adj",
+    "meaning": "bền",
+    "example": "Wood, brick, stone and concrete are the most durable (= long-lasting) building materials.",
+    "translation": "Gỗ, gạch, đá và bê tông là những vật liệu xây dựng bền nhất."
+  },
+  {
+    "word": "sold out",
+    "type": "adj phrase",
+    "meaning": "bán hết",
+    "example": "Those tickets are sold out.",
+    "translation": "Những vé đó được bán hết."
+  },
+  {
+    "word": "merger",
+    "type": "noun",
+    "meaning": "sự sáp nhập",
+    "example": "The companies announced a merger last month.",
+    "translation": "Các công ty đã công bố về một sự sáp nhập vào tháng trước."
+  },
+  {
+    "word": "cafeteria",
+    "type": "noun",
+    "meaning": "nhà ăn",
+    "example": "Employees use the company cafeteria",
+    "translation": "nhân viên sử dụng căng tin của công ty."
+  },
+  {
+    "word": "typically",
+    "type": "adv",
+    "meaning": "điển hình",
+    "example": "Office expenses typically include such things as salaries, rent, and office supplies",
+    "translation": "Các chi phí văn phòng bao gồm tiêu biểu những thứ như là: tiền lương, tiền thuê và đồ dùng dự trữ văn phòng"
+  },
+  {
+    "word": "instructor",
+    "type": "noun",
+    "meaning": "người hướng dẫn",
+    "example": "An experienced workshop instructor",
+    "translation": "một giảng viên hội thảo giàu kinh nghiệm"
+  },
+  {
+    "word": "invitation",
+    "type": "noun",
+    "meaning": "thư mời",
+    "example": "I received an invitation to the company's annual gala.",
+    "translation": "Tôi đã nhận được lời mời đến buổi gala thường niên của công ty."
+  },
+  {
+    "word": "discontinue",
+    "type": "verb",
+    "meaning": "ngừng sản xuất",
+    "example": "We will discontinue this product next month.",
+    "translation": "Chúng tôi sẽ ngừng sản phẩm này vào tháng tới."
+  },
+  {
+    "word": "affordable",
+    "type": "adj",
+    "meaning": "phải chăng",
+    "example": "This product is very affordable for us.",
+    "translation": "Sản phẩm này rất giá cả phải chăng đối với chúng ta."
+  },
+  {
+    "word": "fee",
+    "type": "noun",
+    "meaning": "khoản phí",
+    "example": "The company charges a monthly fee for the service.",
+    "translation": "Công ty tính phí hàng tháng cho dịch vụ này."
+  },
+  {
+    "word": "assistance",
+    "type": "noun",
+    "meaning": "sự trợ giúp",
+    "example": "I need assistance with this project.",
+    "translation": "Tôi cần sự trợ giúp với dự án này."
+  },
+  {
+    "word": "material",
+    "type": "noun",
+    "meaning": "vật liệu",
+    "example": "This material is perfect for our project.",
+    "translation": "Vật liệu này rất phù hợp cho dự án của chúng ta."
+  },
+  {
+    "word": "reject",
+    "type": "noun",
+    "meaning": "sản phẩm lỗi",
+    "example": "We put the rejects in this box",
+    "translation": "Chúng tôi để những phế phẩm vào trong hộp này"
+  },
+  {
+    "word": "renovation",
+    "type": "noun",
+    "meaning": "sự cải tạo",
+    "example": "The office building is undergoing a major renovation.",
+    "translation": "Tòa nhà văn phòng đang trải qua một đợt tu sửa lớn."
+  },
+  {
+    "word": "recruitment",
+    "type": "noun",
+    "meaning": "tuyển dụng",
+    "example": "Manage the employee recruitment process",
+    "translation": "quản lý quy trình tuyển dụng nhân viên"
+  },
+  {
+    "word": "rate",
+    "type": "noun",
+    "meaning": "mức giá",
+    "example": "The sign in the lobby lists the seasonal rates",
+    "translation": "Biển hiệu ở trong hành lang liệt kê các mức giá theo từng mùa."
+  },
+  {
+    "word": "appropriate",
+    "type": "adjective",
+    "meaning": "phù hợp",
+    "example": "Find an appropriate solution",
+    "translation": "tìm một giải pháp thích hợp"
+  },
+  {
+    "word": "last",
+    "type": "adj",
+    "meaning": "cuối cùng",
+    "example": "I have to leave the office last.",
+    "translation": "Tôi phải rời khỏi văn phòng cuối cùng."
+  },
+  {
+    "word": "colleague",
+    "type": "noun",
+    "meaning": "đồng nghiệp",
+    "example": "I had lunch with a colleague from the office.",
+    "translation": "Tôi đã ăn trưa với một đồng nghiệp từ văn phòng."
+  },
+  {
+    "word": "take place",
+    "type": "phrasal verb",
+    "meaning": "diễn ra",
+    "example": "The annual meeting will take place",
+    "translation": "Cuộc họp thường niên sẽ diễn ra"
+  },
+  {
+    "word": "arrange",
+    "type": "verb",
+    "meaning": "sắp xếp",
+    "example": "Can you help me arrange the files on my desk?",
+    "translation": "Bạn có thể giúp tôi sắp xếp các tệp tin trên bàn làm việc không?"
+  },
+  {
+    "word": "convenient",
+    "type": "adj",
+    "meaning": "thuận tiện",
+    "example": "Is this a convenient location for you to pick up your prescription?",
+    "translation": "Đây có phải là một địa điểm thuận tiện cho anh lấy toa thuốc của mình không?"
+  },
+  {
+    "word": "résumé",
+    "type": "noun",
+    "meaning": "sơ yếu lý lịch",
+    "example": "Submit a job résumé",
+    "translation": "nộp hồ sơ xin việc"
+  },
+  {
+    "word": "proposal",
+    "type": "noun",
+    "meaning": "bản đề xuất",
+    "example": "I'd like you to present your proposal at the next council meeting.",
+    "translation": "Tôi muốn bạn trình bày đề xuất của bạn tại cuộc họp hội đồng tiếp theo."
+  },
+  {
+    "word": "former",
+    "type": "adj",
+    "meaning": "cựu",
+    "example": "My former boss called me yesterday.",
+    "translation": "Giám đốc cũ của tôi đã gọi cho tôi hôm qua."
+  },
+  {
+    "word": "postpone",
+    "type": "verb",
+    "meaning": "trì hoãn",
+    "example": "Can we postpone the meeting to next week?",
+    "translation": "Chúng ta có thể hoãn cuộc họp lại sang tuần sau được không?"
+  },
+  {
+    "word": "venue",
+    "type": "noun",
+    "meaning": "địa điểm tổ chức",
+    "example": "This restaurant is an ideal venue for weddings.",
+    "translation": "Nhà hàng này là một địa điểm lý tưởng để tổ chức tiệc cưới."
+  },
+  {
+    "word": "set up",
+    "type": "verb phrase",
+    "meaning": "sắp xếp",
+    "example": "Set up a time and place for the meeting and then inform everyone who is involved",
+    "translation": "Thiết lập một thời gian và địa điểm cho cuộc họp và sau đó thông báo cho tất cả những người có liên quan"
+  },
+  {
+    "word": "competitor",
+    "type": "noun",
+    "meaning": "đối thủ cạnh tranh",
+    "example": "Samsung is the main competitor of Apple.",
+    "translation": "Samsung là đối thủ cạnh tranh chính của Apple."
+  },
+  {
+    "word": "shelf",
+    "type": "noun",
+    "meaning": "kệ",
+    "example": "Place documents on the shelf",
+    "translation": "Đặt tài liệu lên kệ."
+  },
+  {
+    "word": "candidate",
+    "type": "noun",
+    "meaning": "ứng viên",
+    "example": "A candidate is someone who is considered (được xem xét) for a job.",
+    "translation": "Ứng viên là người được xem xét cho một công việc."
+  },
+  {
+    "word": "reach for",
+    "type": "phrasal verb",
+    "meaning": "với tay lấy",
+    "example": "Reach for a file folder",
+    "translation": "với lấy một thư mục tập tin"
+  },
+  {
+    "word": "potential",
+    "type": "noun",
+    "meaning": "tiềm năng",
+    "example": "This new product has a lot of potential.",
+    "translation": "Sản phẩm mới này có rất nhiều tiềm năng."
+  },
+  {
+    "word": "stack",
+    "type": "noun",
+    "meaning": "chồng",
+    "example": "They're in a stack over there.",
+    "translation": "Chúng nằm trong chồng đằng kia."
+  },
+  {
+    "word": "demand",
+    "type": "noun",
+    "meaning": "nhu cầu",
+    "example": "We are trying to meet customers' demand (= need).",
+    "translation": "Chúng tôi đang cố gắng đáp ứng nhu cầu của khách hàng."
+  },
+  {
+    "word": "vehicle",
+    "type": "noun",
+    "meaning": "xe cộ",
+    "example": "Well, the mechanic we spoke to said the vehicle will be fixed this evening.",
+    "translation": "Chà, thợ cơ khí của chúng tôi nói xe sẽ được sửa xong vào tối nay."
+  },
+  {
+    "word": "reward",
+    "type": "noun",
+    "meaning": "phần thưởng",
+    "example": "The company offers good rewards for good work.",
+    "translation": "Công ty cung cấp những phần thưởng tốt cho công việc tốt."
+  },
+  {
+    "word": "railing",
+    "type": "noun",
+    "meaning": "lan can",
+    "example": "The railing on the stairs is broken.",
+    "translation": "Lan can cầu thang bị hỏng."
+  },
+  {
+    "word": "property",
+    "type": "noun",
+    "meaning": "tài sản",
+    "example": "He is selling his property. In other words, he is selling his house.",
+    "translation": "Anh ta đang bán tài sản của mình. Nói cách khác, anh ta đang bán nhà của mình."
+  },
+  {
+    "word": "lean against",
+    "type": "phrasal verb",
+    "meaning": "tựa vào",
+    "example": "Do not lean against the railing",
+    "translation": "Đừng dựa vào lan can"
+  },
+  {
+    "word": "reduce",
+    "type": "verb",
+    "meaning": "giảm bớt",
+    "example": "They will reduce staff. In other words, they will cut down on staff.",
+    "translation": "Họ sẽ cắt giảm nhân viên."
+  },
+  {
+    "word": "luggage",
+    "type": "noun",
+    "meaning": "hành lý",
+    "example": "Personal luggage storage area",
+    "translation": "khu vực lưu trữ hành lý cá nhân"
+  },
+  {
+    "word": "sponsor",
+    "type": "verb",
+    "meaning": "tài trợ",
+    "example": "Hi, I'd like to place an order for 50 printed T-shirts for a race my company will sponsor.",
+    "translation": "Xin chào, tôi muốn đặt hàng 50 chiếc áo phông in cho cuộc đua mà công ty tôi sẽ tài trợ."
+  },
+  {
+    "word": "hang",
+    "type": "verb",
+    "meaning": "treo",
+    "example": "Can you help me hang this picture on the wall?",
+    "translation": "Bạn có thể giúp tôi treo bức tranh này lên tường không?"
+  }
+];
+
+const test1Vocabulary = [
+  {
+    "word": "increase",
+    "type": "verb",
+    "meaning": "tăng lên",
+    "example": "Will your rent increase next year, or will it stay the same?",
+    "translation": "Tiền thuê nhà của bạn sẽ tăng trong năm tới hay nó sẽ giữ nguyên?"
+  },
+  {
+    "word": "headquarters",
+    "type": "noun",
+    "meaning": "trụ sở chính",
+    "example": "Our company's headquarters is located in the city center.",
+    "translation": "Trụ sở chính của công ty chúng tôi nằm ở trung tâm thành phố."
+  },
+  {
+    "word": "complete",
+    "type": "adj",
+    "meaning": "hoàn thành",
+    "example": "The project is now complete.",
+    "translation": "Dự án này đã hoàn thành."
+  },
+  {
+    "word": "lower",
+    "type": "verb",
+    "meaning": "hạ thấp",
+    "example": "Lower the production costs",
+    "translation": "giảm chi phí sản xuất"
+  },
+  {
+    "word": "malfunction",
+    "type": "noun",
+    "meaning": "sự cố hoạt động",
+    "example": "The machine had a malfunction and stopped working.",
+    "translation": "Máy móc đã gặp sự cố và ngừng hoạt động."
+  },
+  {
+    "word": "consider",
+    "type": "verb",
+    "meaning": "cân nhắc",
+    "example": "After considering all the options, Della decided to buy a used car",
+    "translation": "Sau khi cân nhắc tất cả sự chọn lựa, Della đã quyết định mua chiếc xe cũ"
+  },
+  {
+    "word": "randomly",
+    "type": "adv",
+    "meaning": "ngẫu nhiên",
+    "example": "We randomly made our selections from the menu",
+    "translation": "Chúng tôi chọn đại (các món ăn) từ thực đơn"
+  },
+  {
+    "word": "addition",
+    "type": "noun",
+    "meaning": "sự bổ sung",
+    "example": "A valuable addition to the team",
+    "translation": "một sự bổ sung quý giá cho đội."
+  },
+  {
+    "word": "maintenance",
+    "type": "noun",
+    "meaning": "bảo trì",
+    "example": "The maintenance department.",
+    "translation": "Bộ phận bảo trì."
+  },
+  {
+    "word": "depend on",
+    "type": "phrasal verb",
+    "meaning": "phụ thuộc vào",
+    "example": "Project success will depend on funding",
+    "translation": "Thành công của dự án sẽ phụ thuộc vào nguồn tài trợ."
+  },
+  {
+    "word": "negotiate",
+    "type": "verb",
+    "meaning": "thương lượng",
+    "example": "We need to negotiate the terms of the contract.",
+    "translation": "Chúng tôi cần phải thương lượng về các điều khoản của hợp đồng."
+  },
+  {
+    "word": "available",
+    "type": "adj",
+    "meaning": "có sẵn",
+    "example": "The new product is available in three different colors.",
+    "translation": "Sản phẩm mới có sẵn trong ba màu khác nhau."
+  },
+  {
+    "word": "conduct",
+    "type": "noun",
+    "meaning": "cách ứng xử",
+    "example": "The company has a code of conduct.",
+    "translation": "Công ty có một bộ quy tắc ứng xử."
+  },
+  {
+    "word": "crew",
+    "type": "noun",
+    "meaning": "đội ngũ",
+    "example": "The entire project crew",
+    "translation": "toàn bộ đội ngũ dự án"
+  },
+  {
+    "word": "secure",
+    "type": "verb",
+    "meaning": "bảo đảm",
+    "example": "The hostess secured us another chair, so we could eat together",
+    "translation": "Bà chủ tiệc đã tìm được cho chúng tôi cái ghế khác, vì vậy chúng tôi có thể ăn cùng nhau"
+  },
+  {
+    "word": "in charge of",
+    "type": "prep phrase",
+    "meaning": "phụ trách",
+    "example": "Who's in charge of this department?",
+    "translation": "Ai phụ trách bộ phận này?"
+  },
+  {
+    "word": "issue",
+    "type": "noun",
+    "meaning": "vấn đề",
+    "example": "We need to address the issue quickly.",
+    "translation": "Chúng ta cần giải quyết vấn đề này nhanh chóng."
+  },
+  {
+    "word": "extra",
+    "type": "adjective",
+    "meaning": "thêm",
+    "example": "Request extra time for the report",
+    "translation": "Yêu cầu thêm thời gian để hoàn thành báo cáo."
+  },
+  {
+    "word": "release",
+    "type": "verb",
+    "meaning": "thả ra",
+    "example": "Please release the parachute (dù) when there is an emergency (khẩn cấp).",
+    "translation": "Hãy thả dù khi có trường hợp khẩn cấp."
+  },
+  {
+    "word": "cost",
+    "type": "verb",
+    "meaning": "tốn chi phí",
+    "example": "The new system will cost more",
+    "translation": "Hệ thống mới sẽ tốn kém hơn."
+  },
+  {
+    "word": "rental",
+    "type": "noun",
+    "meaning": "việc thuê",
+    "example": "Monthly equipment rental fees",
+    "translation": "phí thuê thiết bị hàng tháng"
+  },
+  {
+    "word": "device",
+    "type": "noun",
+    "meaning": "thiết bị",
+    "example": "An electronic office device",
+    "translation": "một thiết bị văn phòng điện tử"
+  },
+  {
+    "word": "advantage",
+    "type": "noun",
+    "meaning": "lợi thế",
+    "example": "Gain a competitive advantage",
+    "translation": "giành được lợi thế cạnh tranh"
+  },
+  {
+    "word": "charge",
+    "type": "noun",
+    "meaning": "khoản phí",
+    "example": "There is an extra charge for overnight delivery.",
+    "translation": "Có một khoản phí bổ sung cho giao hàng qua đêm."
+  },
+  {
+    "word": "local",
+    "type": "adj",
+    "meaning": "địa phương",
+    "example": "The local cafe has good coffee.",
+    "translation": "Quán cà phê địa phương có cà phê ngon."
+  },
+  {
+    "word": "demonstration",
+    "type": "noun",
+    "meaning": "sự trình diễn",
+    "example": "The company had a product demonstration.",
+    "translation": "Công ty đã có một sự trình diễn sản phẩm."
+  },
+  {
+    "word": "location",
+    "type": "noun",
+    "meaning": "địa điểm",
+    "example": "The new office is in a great location.",
+    "translation": "Văn phòng mới nằm ở một địa điểm tuyệt vời."
+  },
+  {
+    "word": "correct",
+    "type": "adj",
+    "meaning": "chính xác",
+    "example": "Please double-check the information to ensure it's correct.",
+    "translation": "Vui lòng kiểm tra lại thông tin để đảm bảo chính xác."
+  },
+  {
+    "word": "owner",
+    "type": "noun",
+    "meaning": "chủ sở hữu",
+    "example": "As the business grew, the owner paid back loans and owed less money",
+    "translation": "Vì kinh doanh tăng trưởng, người chủ đã hoàn trả các khoản vay và chỉ còn nợ ít hơn"
+  },
+  {
+    "word": "finance",
+    "type": "noun",
+    "meaning": "tài chính",
+    "example": "Annual company finance report",
+    "translation": "báo cáo tài chính thường niên của công ty"
+  },
+  {
+    "word": "directions",
+    "type": "noun",
+    "meaning": "chỉ đường",
+    "example": "Alright, but I’ve never made any deliveries to that store before, so I'll need some directions.",
+    "translation": "Được nhưng tôi chưa bao giờ giao hàng đến cửa hàng đó trước đây vì vậy tôi cần được chỉ đường."
+  },
+  {
+    "word": "expense",
+    "type": "noun",
+    "meaning": "chi phí",
+    "example": "We need to control our company's expenses.",
+    "translation": "Chúng tôi cần kiểm soát các khoản chi phí của công ty."
+  },
+  {
+    "word": "application",
+    "type": "noun",
+    "meaning": "hồ sơ xin việc",
+    "example": "I submitted my job application.",
+    "translation": "Tôi đã nộp đơn xin việc của tôi."
+  },
+  {
+    "word": "process",
+    "type": "noun",
+    "meaning": "quy trình",
+    "example": "We will review the process for this project.",
+    "translation": "Chúng tôi sẽ xem lại quy trình cho dự án này."
+  },
+  {
+    "word": "operation",
+    "type": "noun",
+    "meaning": "hoạt động",
+    "example": "The company has started a new operation.",
+    "translation": "Công ty đã bắt đầu một hoạt động mới."
+  },
+  {
+    "word": "confirmation",
+    "type": "noun",
+    "meaning": "sự xác nhận",
+    "example": "I need your confirmation for the meeting.",
+    "translation": "Tôi cần xác nhận của bạn về buổi họp."
+  },
+  {
+    "word": "unfortunately",
+    "type": "adv",
+    "meaning": "thật không may",
+    "example": "Unfortunately, the meeting was canceled due to bad weather.",
+    "translation": "Thật không may, cuộc họp đã bị hủy do thời tiết xấu."
+  },
+  {
+    "word": "brochure",
+    "type": "noun",
+    "meaning": "sách quảng cáo",
+    "example": "Read the new company brochure",
+    "translation": "Đọc cuốn tài liệu quảng cáo mới của công ty."
+  },
+  {
+    "word": "get rid of",
+    "type": "phrasal verb",
+    "meaning": "loại bỏ",
+    "example": "Get rid of old office equipment",
+    "translation": "Loại bỏ thiết bị văn phòng cũ"
+  },
+  {
+    "word": "borrow",
+    "type": "verb",
+    "meaning": "mượn",
+    "example": "Do you want to borrow a pen?",
+    "translation": "Anh có muốn mượn một cây viết không?"
+  },
+  {
+    "word": "budget",
+    "type": "noun",
+    "meaning": "ngân sách",
+    "example": "Should we make copies of the budget for the team or email it to them?",
+    "translation": "Chúng ta có nên photo / tạo bản sao ngân sách cho nhóm hay gửi email cho họ?"
+  },
+  {
+    "word": "appointment",
+    "type": "noun",
+    "meaning": "cuộc hẹn",
+    "example": "I have an important appointment today.",
+    "translation": "Tôi có một cuộc hẹn quan trọng hôm nay."
+  },
+  {
+    "word": "revise",
+    "type": "verb",
+    "meaning": "sửa đổi",
+    "example": "I need to revise my report before the meeting.",
+    "translation": "Tôi cần xem lại báo cáo của tôi trước cuộc họp."
+  },
+  {
+    "word": "retirement",
+    "type": "noun",
+    "meaning": "sự nghỉ hưu",
+    "example": "She plans to save money for her retirement.",
+    "translation": "Cô ấy lập kế hoạch tiết kiệm tiền cho sự nghỉ hưu của mình."
+  },
+  {
+    "word": "reserve",
+    "type": "verb",
+    "meaning": "đặt trước",
+    "example": "I would like to reserve a hotel room for my vacation.",
+    "translation": "Tôi muốn đặt phòng khách sạn cho kỳ nghỉ của mình."
+  },
+  {
+    "word": "introduction",
+    "type": "noun",
+    "meaning": "phần giới thiệu",
+    "example": "A brief introduction to the report",
+    "translation": "Lời giới thiệu ngắn gọn về báo cáo"
+  },
+  {
+    "word": "author",
+    "type": "noun",
+    "meaning": "tác giả",
+    "example": "J.K. Rowling is my favorite author. She wrote Harry Potter.",
+    "translation": "J.K. Rowling là tác giả yêu thích của tôi. Cô đã viết Harry Potter."
+  },
+  {
+    "word": "departure",
+    "type": "noun",
+    "meaning": "sự khởi hành",
+    "example": "Scheduled flight departure time",
+    "translation": "thời gian khởi hành chuyến bay theo lịch trình"
+  },
+  {
+    "word": "job opening",
+    "type": "noun phrase",
+    "meaning": "vị trí tuyển dụng",
+    "example": "A new job opening announcement",
+    "translation": "thông báo tuyển dụng việc làm mới"
+  },
+  {
+    "word": "solve",
+    "type": "verb",
+    "meaning": "giải quyết",
+    "example": "Researchers find that every time they solve one problem, two more result",
+    "translation": "Các nhà nghiên cứu thấy rằng mỗi lần họ giải quyết 1 vấn đề, (sẽ có) hơn 2 kết quả"
+  },
+  {
+    "word": "attendee",
+    "type": "noun",
+    "meaning": "người tham dự",
+    "example": "The event had a record number of attendees this year.",
+    "translation": "Sự kiện này có số lượng người tham dự kỷ lục trong năm nay."
+  },
+  {
+    "word": "retreat",
+    "type": "verb",
+    "meaning": "rút lui",
+    "example": "The team decided to retreat from the market due to low sales.",
+    "translation": "Đội nhóm đã quyết định rút lui khỏi thị trường do doanh số thấp."
+  },
+  {
+    "word": "take care of",
+    "type": "verb phrase",
+    "meaning": "giải quyết",
+    "example": "I'd like you and Donna to take care of this today, please.",
+    "translation": "Tôi muốn anh và Donna xử lý / giải quyết việc này trong hôm nay, làm ơn."
+  },
+  {
+    "word": "competent",
+    "type": "adj",
+    "meaning": "có năng lực",
+    "example": "Our new employee is very competent in their role.",
+    "translation": "Nhân viên mới của chúng tôi rất có năng lực trong vai trò của họ."
+  },
+  {
+    "word": "expand",
+    "type": "verb",
+    "meaning": "mở rộng",
+    "example": "The company plans to expand into new markets.",
+    "translation": "Công ty có kế hoạch mở rộng sang các thị trường mới."
+  },
+  {
+    "word": "decoration",
+    "type": "noun",
+    "meaning": "đồ trang trí",
+    "example": "Office decoration for the event",
+    "translation": "trang trí văn phòng cho sự kiện"
+  },
+  {
+    "word": "annual",
+    "type": "adj",
+    "meaning": "hàng năm",
+    "example": "The annual fundraising banquet.",
+    "translation": "Bữa tiệc gây quỹ hàng năm."
+  },
+  {
+    "word": "analyst",
+    "type": "noun",
+    "meaning": "nhà phân tích",
+    "example": "A skilled financial data analyst",
+    "translation": "một nhà phân tích dữ liệu tài chính lành nghề"
+  },
+  {
+    "word": "agree",
+    "type": "verb",
+    "meaning": "đồng ý",
+    "example": "Agree to the contract terms",
+    "translation": "đồng ý với các điều khoản hợp đồng"
+  },
+  {
+    "word": "account",
+    "type": "noun",
+    "meaning": "tài khoản",
+    "example": "I need an account to use this app.",
+    "translation": "Tôi cần một tài khoản để sử dụng ứng dụng này."
+  },
+  {
+    "word": "permit",
+    "type": "noun",
+    "meaning": "giấy phép",
+    "example": "The company needs to obtain a permit to start the project.",
+    "translation": "Công ty cần có giấy phép để bắt đầu dự án."
+  },
+  {
+    "word": "assistant",
+    "type": "noun",
+    "meaning": "trợ lý",
+    "example": "I need an assistant who can help me organize meetings and answer phone calls.",
+    "translation": "Tôi cần một trợ lý có thể giúp tôi tổ chức các cuộc họp và trả lời các cuộc điện thoại."
+  },
+  {
+    "word": "merchandise",
+    "type": "noun",
+    "meaning": "hàng hóa",
+    "example": "The driver who usually delivers our merchandise to the J.M. Cuisine store is out today.",
+    "translation": "Người lái xe thường giao hàng hóa của chúng ta đến cửa hàng ẩm thực J.M vắng mặt hôm nay."
+  },
+  {
+    "word": "accounting",
+    "type": "noun",
+    "meaning": "kế toán",
+    "example": "Good accounting is needed in all businesses",
+    "translation": "Việc kế toán tốt là cần thiết cho mọi công việc làm ăn"
+  },
+  {
+    "word": "competition",
+    "type": "noun",
+    "meaning": "sự cạnh tranh",
+    "example": "In the competition for afternoon dinners, Hector's has come out on top",
+    "translation": "Trong cuộc thi của các quán ăn chiều, của hàng Hector đã được xếp hạng nhất."
+  },
+  {
+    "word": "meeting minutes",
+    "type": "noun phrase",
+    "meaning": "biên bản cuộc họp",
+    "example": "Review the previous meeting minutes",
+    "translation": "Xem lại biên bản cuộc họp trước."
+  },
+  {
+    "word": "sign up for",
+    "type": "verb phrase",
+    "meaning": "đăng ký tham gia",
+    "example": "I need to sign up for the company's training program.",
+    "translation": "Tôi cần đăng ký tham gia chương trình đào tạo của công ty."
+  },
+  {
+    "word": "warehouse",
+    "type": "noun",
+    "meaning": "kho hàng",
+    "example": "The company stored goods in a large warehouse.",
+    "translation": "Công ty lưu giữ hàng hóa tại một kho hàng lớn."
+  },
+  {
+    "word": "required",
+    "type": "adj",
+    "meaning": "bắt buộc",
+    "example": "I didn't know it was required.",
+    "translation": "Tôi không biết là nó bắt buộc."
+  },
+  {
+    "word": "install",
+    "type": "verb",
+    "meaning": "cài đặt",
+    "example": "Install new office software",
+    "translation": "cài đặt phần mềm văn phòng mới"
+  },
+  {
+    "word": "payment",
+    "type": "noun",
+    "meaning": "khoản thanh toán",
+    "example": "Hasn't the payment arrived yet?",
+    "translation": "Thanh toán chưa đến sao?"
+  },
+  {
+    "word": "light fixture",
+    "type": "noun phrase",
+    "meaning": "thiết bị chiếu sáng",
+    "example": "The light fixture in the office is broken.",
+    "translation": "Đèn chiếu sáng trong văn phòng bị hỏng."
+  },
+  {
+    "word": "advance",
+    "type": "adjective",
+    "meaning": "trước",
+    "example": "Receive advance notice of the meeting",
+    "translation": "nhận được thông báo trước về cuộc họp"
+  },
+  {
+    "word": "beverage",
+    "type": "noun",
+    "meaning": "đồ uống",
+    "example": "The flight attendant offered all passenders a cold beverage during the flight",
+    "translation": "Tiếp viên hành không đã mời mọi hành khách một thức uống lạnh trong suốt chuyển bay."
+  },
+  {
+    "word": "performance",
+    "type": "noun",
+    "meaning": "buổi biểu diễn",
+    "example": "Which dance performance did you like the best?",
+    "translation": "Bạn thích nhất màn trình diễn nhảy nào?"
+  },
+  {
+    "word": "pour",
+    "type": "verb",
+    "meaning": "rót",
+    "example": "Pour coffee for the client",
+    "translation": "rót cà phê cho khách hàng"
+  },
+  {
+    "word": "regional",
+    "type": "adj",
+    "meaning": "thuộc về khu vực",
+    "example": "The company has a strong regional presence.",
+    "translation": "Công ty có sự hiện diện mạnh mẽ ở khu vực."
+  },
+  {
+    "word": "remove",
+    "type": "verb",
+    "meaning": "gỡ bỏ",
+    "example": "Please remove the sticker from the window.",
+    "translation": "Vui lòng gỡ bỏ tấm dán trên cửa sổ."
+  },
+  {
+    "word": "book",
+    "type": "verb",
+    "meaning": "đặt trước",
+    "example": "I need to book a hotel room for my business trip.",
+    "translation": "Tôi cần phải đặt phòng khách sạn cho chuyến công tác của mình."
+  },
+  {
+    "word": "carry",
+    "type": "verb",
+    "meaning": "mang theo",
+    "example": "Carry important office documents",
+    "translation": "mang theo các tài liệu văn phòng quan trọng"
+  }
+];
+
+const test3Vocabulary = [
+  {
+    "word": "reimbursement",
+    "type": "noun",
+    "meaning": "khoản hoàn trả",
+    "example": "Company expense reimbursement policy",
+    "translation": "Chính sách hoàn trả chi phí của công ty"
+  },
+  {
+    "word": "stand out",
+    "type": "phrasal verb",
+    "meaning": "nổi bật",
+    "example": "Company products stand out clearly",
+    "translation": "Sản phẩm của công ty nổi bật rõ ràng"
+  },
+  {
+    "word": "hygienist",
+    "type": "noun",
+    "meaning": "chuyên viên vệ sinh răng miệng",
+    "example": "Professional dental hygienist position",
+    "translation": "Vị trí chuyên viên vệ sinh răng miệng chuyên nghiệp"
+  },
+  {
+    "word": "drop",
+    "type": "verb",
+    "meaning": "giảm",
+    "example": "Company sales drop significantly",
+    "translation": "Doanh số của công ty giảm đáng kể"
+  },
+  {
+    "word": "reference",
+    "type": "noun",
+    "meaning": "tài liệu tham khảo",
+    "example": "Can you provide a reference for the new project?",
+    "translation": "Bạn có thể cung cấp tài liệu tham khảo cho dự án mới không?"
+  },
+  {
+    "word": "inventory",
+    "type": "noun",
+    "meaning": "hàng tồn kho",
+    "example": "We need to check the inventory levels.",
+    "translation": "Chúng tôi cần kiểm tra mức hàng tồn kho."
+  },
+  {
+    "word": "condition",
+    "type": "noun",
+    "meaning": "điều kiện",
+    "example": "Except for some minor repairs, the building is in very good condition",
+    "translation": "Trừ một vài tu chữa nhỏ, tòa nhà đang ở trong tình trạng rất tốt"
+  },
+  {
+    "word": "medication",
+    "type": "noun",
+    "meaning": "thuốc",
+    "example": "Access to necessary medication",
+    "translation": "tiếp cận thuốc cần thiết"
+  },
+  {
+    "word": "affect",
+    "type": "verb",
+    "meaning": "ảnh hưởng",
+    "example": "This problem will affect our business.",
+    "translation": "Vấn đề này sẽ ảnh hưởng đến công việc kinh doanh của chúng ta."
+  },
+  {
+    "word": "inconvenient",
+    "type": "adjective",
+    "meaning": "bất tiện",
+    "example": "An inconvenient meeting time",
+    "translation": "thời gian họp không thuận tiện"
+  },
+  {
+    "word": "relocate",
+    "type": "verb",
+    "meaning": "chuyển địa điểm",
+    "example": "The company decided to relocate their office to a new location.",
+    "translation": "Công ty đã quyết định di chuyển văn phòng của họ đến một vị trí mới."
+  },
+  {
+    "word": "prescription",
+    "type": "noun",
+    "meaning": "đơn thuốc",
+    "example": "The doctor gave me a prescription for the medicine.",
+    "translation": "Bác sĩ đã cho tôi một đơn thuốc."
+  },
+  {
+    "word": "participate in",
+    "type": "phrasal verb",
+    "meaning": "tham gia vào",
+    "example": "Participate in the annual meeting",
+    "translation": "tham gia cuộc họp thường niên"
+  },
+  {
+    "word": "reschedule",
+    "type": "verb",
+    "meaning": "lên lịch lại",
+    "example": "Can we reschedule tomorrow's meeting for some time next week?",
+    "translation": "Chúng ta có thể lên lịch lại cuộc họp ngày mai vào lúc nào đó trong tuần sau không?"
+  },
+  {
+    "word": "unavailable",
+    "type": "adj",
+    "meaning": "không có sẵn",
+    "example": "The product is unavailable for purchase at the moment.",
+    "translation": "Sản phẩm hiện không có sẵn để mua."
+  },
+  {
+    "word": "deposit",
+    "type": "noun",
+    "meaning": "tiền đặt cọc",
+    "example": "You have to pay a deposit of $2000 now and pay the rest when the car is delivered.",
+    "translation": "Bạn phải đặt cọc 2000 đô ngay bây giờ và thanh toán phần còn lại khi xe được giao."
+  },
+  {
+    "word": "charity",
+    "type": "noun",
+    "meaning": "tổ chức từ thiện",
+    "example": "The employees donated to a local charity.",
+    "translation": "Các nhân viên đã quyên góp cho một tổ chức từ thiện địa phương."
+  },
+  {
+    "word": "regular",
+    "type": "adj",
+    "meaning": "đều đặn",
+    "example": "I have a regular meeting with my team.",
+    "translation": "Tôi có một cuộc họp thường xuyên với nhóm của tôi."
+  },
+  {
+    "word": "donate",
+    "type": "verb",
+    "meaning": "quyên góp",
+    "example": "The company will donate to the charity.",
+    "translation": "Công ty sẽ quyên góp cho tổ chức từ thiện."
+  },
+  {
+    "word": "patron",
+    "type": "noun",
+    "meaning": "khách hàng quen",
+    "example": "We want to attract more patrons to our restaurant.",
+    "translation": "Chúng tôi muốn thu hút thêm khách hàng đến nhà hàng của chúng tôi."
+  },
+  {
+    "word": "investment",
+    "type": "noun",
+    "meaning": "khoản đầu tư",
+    "example": "The company made a new investment last month.",
+    "translation": "Công ty đã thực hiện một khoản đầu tư mới vào tháng trước."
+  },
+  {
+    "word": "recommendation",
+    "type": "noun",
+    "meaning": "sự tiến cử",
+    "example": "The manager gave a strong recommendation for the new employee.",
+    "translation": "Quản lý đã đưa ra một khuyến nghị mạnh mẽ cho nhân viên mới."
+  },
+  {
+    "word": "nutritional",
+    "type": "adj",
+    "meaning": "dinh dưỡng",
+    "example": "The nutritional value of this product is high.",
+    "translation": "Giá trị dinh dưỡng của sản phẩm này rất cao."
+  },
+  {
+    "word": "approximately",
+    "type": "adv",
+    "meaning": "khoảng",
+    "example": "The meeting will start approximately at 10 a.m.",
+    "translation": "Cuộc họp sẽ bắt đầu khoảng lúc 10 giờ sáng."
+  },
+  {
+    "word": "individual",
+    "type": "adj",
+    "meaning": "riêng lẻ",
+    "example": "We had the delivery man mark the contents of each individual order",
+    "translation": "Chúng tôi đã được người giao hàng đánh dấu nội dung cho mỗi đơn hàng riêng biệt"
+  },
+  {
+    "word": "inspect",
+    "type": "verb",
+    "meaning": "kiểm tra",
+    "example": "Please inspect these boxes.",
+    "translation": "Làm ơn hãy kiểm tra những cái hộp này."
+  },
+  {
+    "word": "entirely",
+    "type": "adv",
+    "meaning": "hoàn toàn",
+    "example": "She is entirely focused on her work.",
+    "translation": "Cô ấy hoàn toàn tập trung vào công việc của mình."
+  },
+  {
+    "word": "architect",
+    "type": "noun",
+    "meaning": "kiến trúc sư",
+    "example": "Consult with the project architect",
+    "translation": "Tham khảo ý kiến kiến trúc sư dự án."
+  },
+  {
+    "word": "organic",
+    "type": "adjective",
+    "meaning": "hữu cơ",
+    "example": "Purchase organic food products",
+    "translation": "mua các sản phẩm thực phẩm hữu cơ"
+  },
+  {
+    "word": "floor plan",
+    "type": "noun phrase",
+    "meaning": "sơ đồ mặt bằng",
+    "example": "Review the office floor plan",
+    "translation": "xem xét sơ đồ mặt bằng văn phòng"
+  },
+  {
+    "word": "regulation",
+    "type": "noun",
+    "meaning": "quy định",
+    "example": "The new regulation will be effective soon.",
+    "translation": "Quy định mới sẽ có hiệu lực sớm."
+  },
+  {
+    "word": "unexpected",
+    "type": "adj",
+    "meaning": "bất ngờ",
+    "example": "The client had an unexpected request during the meeting.",
+    "translation": "Khách hàng đã có một yêu cầu bất ngờ trong cuộc họp."
+  },
+  {
+    "word": "advertisement",
+    "type": "noun",
+    "meaning": "quảng cáo",
+    "example": "The new advertisement campaign aims to attract more customers.",
+    "translation": "Chiến dịch quảng cáo mới nhằm thu hút thêm khách hàng."
+  },
+  {
+    "word": "qualification",
+    "type": "noun",
+    "meaning": "năng lực chuyên môn",
+    "example": "The applicant had so many qualifications that the company created a new position for her",
+    "translation": "Người xin việc có nhiều văn bằng chứng nhận đến nỗi cty đã tạo ra chỗ làm mới cho cô ta"
+  },
+  {
+    "word": "significant",
+    "type": "adj",
+    "meaning": "đáng kể",
+    "example": "We've made a significant (= important) change to the policy (chính sách).",
+    "translation": "Chúng tôi đã thực hiện một thay đổi quan trọng đối với chính sách."
+  },
+  {
+    "word": "warranty",
+    "type": "noun",
+    "meaning": "bảo hành",
+    "example": "Do you have a warranty on this laptop?",
+    "translation": "Bạn có bảo hành cho máy tính xách tay này không?"
+  },
+  {
+    "word": "efficiently",
+    "type": "adverb",
+    "meaning": "một cách hiệu quả",
+    "example": "Process customer orders efficiently",
+    "translation": "xử lý đơn đặt hàng của khách hàng một cách hiệu quả"
+  },
+  {
+    "word": "extend",
+    "type": "verb",
+    "meaning": "mở rộng",
+    "example": "The company plans to extend its operations.",
+    "translation": "Công ty có kế hoạch mở rộng hoạt động của mình."
+  },
+  {
+    "word": "transaction",
+    "type": "noun",
+    "meaning": "giao dịch",
+    "example": "Banking transaction will appear on your monthly statement",
+    "translation": "Giao dịch ngân hàng sẽ xuất hiện trong thông báo tài khoản ngân hàng mỗi tháng"
+  },
+  {
+    "word": "appreciate",
+    "type": "verb",
+    "meaning": "cảm kích",
+    "example": "Thanks, I appreciate it.",
+    "translation": "Cảm ơn, tôi rất cảm kích / trân trọng."
+  },
+  {
+    "word": "authority",
+    "type": "noun",
+    "meaning": "thẩm quyền",
+    "example": "The manager has the authority to make decisions.",
+    "translation": "Người quản lý có thẩm quyền ra quyết định."
+  },
+  {
+    "word": "draft",
+    "type": "noun",
+    "meaning": "bản phác thảo",
+    "example": "Could you send me the draft contract for review?",
+    "translation": "Bạn có thể gửi cho tôi bản nháp hợp đồng để xem xét?"
+  },
+  {
+    "word": "goods",
+    "type": "noun",
+    "meaning": "hàng hóa",
+    "example": "Deliver the company goods",
+    "translation": "giao hàng hóa của công ty"
+  },
+  {
+    "word": "upstairs",
+    "type": "adv",
+    "meaning": "trên lầu",
+    "example": "Upstairs, to the right of the elevator.",
+    "translation": "Trên lầu, bên phải thang máy."
+  },
+  {
+    "word": "refund",
+    "type": "noun",
+    "meaning": "khoản tiền hoàn lại",
+    "example": "And I'll refund the delivery fee to your credit card to compensate you for the inconvenience.",
+    "translation": "Và tôi sẽ hoàn (tiền) phí giao hàng vào thẻ tín dụng của anh để đền bù cho sự bất tiện."
+  },
+  {
+    "word": "success",
+    "type": "noun",
+    "meaning": "sự thành công",
+    "example": "The director's success came after years of hiring the right people at the right time",
+    "translation": "Thành công của giám đốc đã đến sau hàng năm trời thuê đúng người vào đúng thời điểm"
+  },
+  {
+    "word": "nominate",
+    "type": "verb",
+    "meaning": "đề cử",
+    "example": "The company will nominate a new manager.",
+    "translation": "Công ty sẽ đề cử một quản lý mới."
+  },
+  {
+    "word": "measure",
+    "type": "noun",
+    "meaning": "biện pháp",
+    "example": "Take necessary safety measures",
+    "translation": "thực hiện các biện pháp an toàn cần thiết"
+  },
+  {
+    "word": "appear",
+    "type": "verb",
+    "meaning": "xuất hiện",
+    "example": "Appear at the annual meeting",
+    "translation": "xuất hiện tại cuộc họp thường niên"
+  },
+  {
+    "word": "manufacturer",
+    "type": "noun",
+    "meaning": "nhà sản xuất",
+    "example": "This product is made by a famous manufacturer.",
+    "translation": "Sản phẩm này được sản xuất bởi một nhà sản xuất nổi tiếng."
+  },
+  {
+    "word": "subscription",
+    "type": "noun",
+    "meaning": "dịch vụ đăng ký mua",
+    "example": "I have a monthly subscription to the business magazine.",
+    "translation": "Tôi có đăng ký tháng báo kinh doanh."
+  },
+  {
+    "word": "storage",
+    "type": "noun",
+    "meaning": "kho lưu trữ",
+    "example": "We need more space for storage in the office.",
+    "translation": "Chúng tôi cần thêm không gian để lưu trữ trong văn phòng."
+  },
+  {
+    "word": "renew",
+    "type": "verb",
+    "meaning": "gia hạn",
+    "example": "I need to renew my contract next month.",
+    "translation": "Tôi cần gia hạn hợp đồng của tôi vào tháng tới."
+  },
+  {
+    "word": "supply",
+    "type": "noun",
+    "meaning": "văn phòng phẩm",
+    "example": "Order new office supplies",
+    "translation": "đặt mua đồ dùng văn phòng mới"
+  },
+  {
+    "word": "apply for",
+    "type": "verb phrase",
+    "meaning": "nộp đơn xin",
+    "example": "I will apply for the job next week.",
+    "translation": "Tôi sẽ nộp đơn xin việc vào tuần tới."
+  },
+  {
+    "word": "award winning",
+    "type": "adjective",
+    "meaning": "đoạt giải thưởng",
+    "example": "An award winning company",
+    "translation": "một công ty đoạt giải thưởng"
+  },
+  {
+    "word": "deadline",
+    "type": "noun",
+    "meaning": "hạn chót",
+    "example": "The project deadline is next Friday.",
+    "translation": "Thời hạn cuối cùng của dự án là vào thứ Sáu tuần tới."
+  },
+  {
+    "word": "lead",
+    "type": "verb",
+    "meaning": "dẫn dắt",
+    "example": "Who's going to lead the merger negotiations?",
+    "translation": "Ai sẽ dẫn đầu các cuộc đàm phán sáp nhập?"
+  },
+  {
+    "word": "confirm",
+    "type": "verb",
+    "meaning": "xác nhận",
+    "example": "Well, I still have to confirm the exact date with the shipping company.",
+    "translation": "Chà, tôi cần phải xác nhận ngày chính xác với công ty vận chuyển."
+  },
+  {
+    "word": "replace",
+    "type": "verb",
+    "meaning": "thay thế",
+    "example": "Why can't we replace the computers?",
+    "translation": "Tại sao chúng ta không thể thay máy tính?"
+  },
+  {
+    "word": "verify",
+    "type": "verb",
+    "meaning": "xác minh",
+    "example": "I need to verify the information before sending it.",
+    "translation": "Tôi cần xác minh thông tin trước khi gửi."
+  },
+  {
+    "word": "be supposed to",
+    "type": "phrasal verb",
+    "meaning": "có nghĩa vụ phải",
+    "example": "Employees are supposed to arrive early",
+    "translation": "Nhân viên phải đến sớm."
+  },
+  {
+    "word": "archive",
+    "type": "noun",
+    "meaning": "kho lưu trữ",
+    "example": "Store documents in the archive",
+    "translation": "lưu trữ tài liệu trong kho lưu trữ"
+  },
+  {
+    "word": "directory",
+    "type": "noun",
+    "meaning": "danh bạ",
+    "example": "We consulted the directory to see where the train station was located",
+    "translation": "Chúng tôi đã tham khảo danh bạ điện thoại để xem ga xe lửa nằm ở chỗ nào"
+  },
+  {
+    "word": "expire",
+    "type": "verb",
+    "meaning": "hết hạn",
+    "example": "The warranty on this product will expire next month.",
+    "translation": "Bảo hành của sản phẩm này sẽ hết hạn vào tháng tới."
+  },
+  {
+    "word": "quarter",
+    "type": "noun",
+    "meaning": "quý",
+    "example": "No, it's not in the budget this quarter.",
+    "translation": "Không, nó không có trong ngân sách trong quý này."
+  },
+  {
+    "word": "public",
+    "type": "adjective",
+    "meaning": "công khai",
+    "example": "Make a public announcement",
+    "translation": "đưa ra thông báo công khai"
+  },
+  {
+    "word": "weigh",
+    "type": "verb",
+    "meaning": "nặng",
+    "example": "The shipment weighs exactly five pounds",
+    "translation": "Lô hàng này nặng chính xác năm pound."
+  },
+  {
+    "word": "feature",
+    "type": "noun",
+    "meaning": "tính năng",
+    "example": "Our new product has a great feature.",
+    "translation": "Sản phẩm mới của chúng tôi có một tính năng tuyệt vời."
+  },
+  {
+    "word": "press conference",
+    "type": "noun phrase",
+    "meaning": "họp báo",
+    "example": "The CEO will hold a press conference tomorrow.",
+    "translation": "Giám đốc điều hành sẽ tổ chức họp báo vào ngày mai."
+  },
+  {
+    "word": "understaffed",
+    "type": "adj",
+    "meaning": "thiếu nhân sự",
+    "example": "Our department is understaffed this month.",
+    "translation": "Bộ phận của chúng tôi đang thiếu nhân lực trong tháng này."
+  },
+  {
+    "word": "certificate",
+    "type": "noun",
+    "meaning": "chứng chỉ",
+    "example": "I need to renew my business certificate soon.",
+    "translation": "Tôi cần phải gia hạn chứng chỉ kinh doanh của mình sớm."
+  },
+  {
+    "word": "faulty",
+    "type": "adjective",
+    "meaning": "bị lỗi",
+    "example": "Report a faulty office equipment",
+    "translation": "báo cáo thiết bị văn phòng bị lỗi"
+  },
+  {
+    "word": "face",
+    "type": "verb",
+    "meaning": "đối mặt",
+    "example": "Face a difficult business challenge",
+    "translation": "đối mặt với một thách thức kinh doanh khó khăn"
+  },
+  {
+    "word": "consult",
+    "type": "verb",
+    "meaning": "hỏi ý kiến",
+    "example": "If the pain continues, consult your doctor.",
+    "translation": "Nếu cơn đau vẫn tiếp tục, thì bạn tham khảo ý kiến bác sĩ của bạn."
+  },
+  {
+    "word": "attend",
+    "type": "verb",
+    "meaning": "tham dự",
+    "example": "We expect more than 100 members to attend the annual meeting",
+    "translation": "Chúng tôi hy vọng hơn 100 thành viên đến tham dự cuộc họp thường niên"
+  },
+  {
+    "word": "athlete",
+    "type": "noun",
+    "meaning": "vận động viên",
+    "example": "She is a professional athlete who trains hard.",
+    "translation": "Cô ấy là một vận động viên chuyên nghiệp và tập luyện rất chăm chỉ."
+  },
+  {
+    "word": "pedestrian",
+    "type": "noun",
+    "meaning": "người đi bộ",
+    "example": "The pedestrian carefully crossed the street.",
+    "translation": "Người đi bộ cẩn thận băng qua đường."
+  },
+  {
+    "word": "input",
+    "type": "noun",
+    "meaning": "ý kiến đóng góp",
+    "example": "Provide valuable input on the project",
+    "translation": "đóng góp ý kiến có giá trị cho dự án"
+  },
+  {
+    "word": "fix",
+    "type": "verb",
+    "meaning": "sửa chữa",
+    "example": "Let me help you fix the scanner.",
+    "translation": "Hãy để tôi giúp bạn sửa máy quét."
+  }
+];
+
+const test4Vocabulary = [
+  {
+    "word": "persuade",
+    "type": "verb",
+    "meaning": "thuyết phục",
+    "example": "The manager had to persuade the team to work overtime.",
+    "translation": "Quản lý phải thuyết phục đội của họ làm thêm giờ."
+  },
+  {
+    "word": "fill",
+    "type": "verb",
+    "meaning": "điền vào",
+    "example": "Fill out the application form",
+    "translation": "điền vào mẫu đơn đăng ký"
+  },
+  {
+    "word": "prospective",
+    "type": "adj",
+    "meaning": "tiềm năng",
+    "example": "We are looking for a prospective candidate.",
+    "translation": "Chúng tôi đang tìm kiếm một ứng viên tiềm năng."
+  },
+  {
+    "word": "act",
+    "type": "verb",
+    "meaning": "hành động",
+    "example": "Act quickly to resolve issues",
+    "translation": "Hành động nhanh chóng để giải quyết vấn đề."
+  },
+  {
+    "word": "unfavorable",
+    "type": "adjective",
+    "meaning": "bất lợi",
+    "example": "Face unfavorable market conditions",
+    "translation": "đối mặt với điều kiện thị trường không thuận lợi"
+  },
+  {
+    "word": "appearance",
+    "type": "noun",
+    "meaning": "sự xuất hiện",
+    "example": "Her new clothes make a good appearance.",
+    "translation": "Bộ quần áo mới của cô ấy tạo ra một sự xuất hiện tốt."
+  },
+  {
+    "word": "challenging",
+    "type": "adj",
+    "meaning": "đầy thử thách",
+    "example": "The project is very challenging for our team.",
+    "translation": "Dự án này rất thách thức với nhóm của chúng tôi."
+  },
+  {
+    "word": "timeline",
+    "type": "noun",
+    "meaning": "mốc thời gian",
+    "example": "Review the project timeline",
+    "translation": "xem xét lại tiến độ dự án"
+  },
+  {
+    "word": "recruit",
+    "type": "verb",
+    "meaning": "tuyển dụng",
+    "example": "We need to recruit more staff. In other words, we need to hire more staff.",
+    "translation": "Chúng ta cần tuyển thêm nhân sự."
+  },
+  {
+    "word": "vendor",
+    "type": "noun",
+    "meaning": "nhà cung cấp",
+    "example": "The company chose a reliable vendor for the project.",
+    "translation": "Công ty đã chọn một nhà cung cấp đáng tin cậy cho dự án."
+  },
+  {
+    "word": "authentic",
+    "type": "adj",
+    "meaning": "đích thực",
+    "example": "This is authentic Indian cooking. In other words, this is real Indian cooking.",
+    "translation": "Đây là cách nấu ăn Ấn Độ đích thực."
+  },
+  {
+    "word": "overseas",
+    "type": "adv",
+    "meaning": "ở nước ngoài",
+    "example": "My company has offices overseas.",
+    "translation": "Công ty tôi có văn phòng ở nước ngoài."
+  },
+  {
+    "word": "restore",
+    "type": "verb",
+    "meaning": "khôi phục",
+    "example": "We need to restore the broken computer.",
+    "translation": "Chúng tôi cần phục hồi lại chiếc máy tính bị hư hỏng."
+  },
+  {
+    "word": "detail",
+    "type": "noun",
+    "meaning": "chi tiết",
+    "example": "Review the important meeting details",
+    "translation": "Xem lại các chi tiết quan trọng của cuộc họp"
+  },
+  {
+    "word": "discover",
+    "type": "verb",
+    "meaning": "phát hiện",
+    "example": "Discover a new market opportunity",
+    "translation": "khám phá cơ hội thị trường mới"
+  },
+  {
+    "word": "skilled",
+    "type": "adj",
+    "meaning": "lành nghề",
+    "example": "Our team is highly skilled in problem-solving.",
+    "translation": "Đội ngũ của chúng tôi rất có kỹ năng trong giải quyết vấn đề."
+  },
+  {
+    "word": "multiple",
+    "type": "adj",
+    "meaning": "nhiều",
+    "example": "We need to consider multiple options for the project.",
+    "translation": "Chúng ta cần xem xét nhiều lựa chọn cho dự án."
+  },
+  {
+    "word": "pharmaceutical",
+    "type": "adj",
+    "meaning": "dược phẩm",
+    "example": "The pharmaceutical company is launching a new product.",
+    "translation": "Công ty dược phẩm đang ra mắt một sản phẩm mới."
+  },
+  {
+    "word": "disruption",
+    "type": "noun",
+    "meaning": "sự gián đoạn",
+    "example": "If there are no disruptions, the office renovations will be finished this week",
+    "translation": "Nếu không có gián đoạn, việc làm mới văn phòng sẽ hoàn thành trong tuần này"
+  },
+  {
+    "word": "textile",
+    "type": "noun",
+    "meaning": "vải dệt",
+    "example": "Modern textile production facility",
+    "translation": "cơ sở sản xuất dệt may hiện đại"
+  },
+  {
+    "word": "irrigation",
+    "type": "noun",
+    "meaning": "sự tưới tiêu",
+    "example": "Irrigation is important to farming (canh tác).",
+    "translation": "Thủy lợi quan trọng đối với canh tác."
+  },
+  {
+    "word": "industrial",
+    "type": "adjective",
+    "meaning": "công nghiệp",
+    "example": "Annual industrial production growth",
+    "translation": "tăng trưởng sản xuất công nghiệp hàng năm"
+  },
+  {
+    "word": "tolerant",
+    "type": "adjective",
+    "meaning": "khoan dung",
+    "example": "Employees tolerant of change",
+    "translation": "nhân viên sẵn sàng thích ứng với sự thay đổi"
+  },
+  {
+    "word": "household",
+    "type": "adjective",
+    "meaning": "gia đình",
+    "example": "Manage household expenses budget",
+    "translation": "quản lý ngân sách chi tiêu gia đình"
+  },
+  {
+    "word": "fertilizer",
+    "type": "noun",
+    "meaning": "phân bón",
+    "example": "Agricultural fertilizer products",
+    "translation": "sản phẩm phân bón nông nghiệp"
+  },
+  {
+    "word": "forward",
+    "type": "verb",
+    "meaning": "chuyển tiếp",
+    "example": "Forward the important client email",
+    "translation": "Chuyển tiếp email quan trọng của khách hàng"
+  },
+  {
+    "word": "resource",
+    "type": "noun",
+    "meaning": "tài nguyên",
+    "example": "The company's most valuable resource was its staff",
+    "translation": "Nguồn tài nguyên đáng giá nhất của công ty là đội ngũ nhân viên của nó"
+  },
+  {
+    "word": "guarantee",
+    "type": "noun",
+    "meaning": "sự bảo hành",
+    "example": "The product comes with a one-year guarantee.",
+    "translation": "Sản phẩm được bảo đảm trong một năm."
+  },
+  {
+    "word": "clarify",
+    "type": "verb",
+    "meaning": "làm rõ",
+    "example": "Clarify the new policy details",
+    "translation": "Làm rõ chi tiết chính sách mới"
+  },
+  {
+    "word": "fairly",
+    "type": "adverb",
+    "meaning": "khá",
+    "example": "Fairly common business practice",
+    "translation": "một thông lệ kinh doanh khá phổ biến"
+  },
+  {
+    "word": "abroad",
+    "type": "adverb",
+    "meaning": "ở nước ngoài",
+    "example": "Travel abroad for business",
+    "translation": "đi công tác nước ngoài"
+  },
+  {
+    "word": "ingredient",
+    "type": "noun",
+    "meaning": "thành phần",
+    "example": "The cake recipe has many healthy ingredients.",
+    "translation": "Công thức bánh có nhiều thành phần lành mạnh."
+  },
+  {
+    "word": "statement",
+    "type": "noun",
+    "meaning": "sự bày tỏ",
+    "example": "My bank sends me monthly statement",
+    "translation": "Ngân hàng gởi cho tôi bản trình bày vào mỗi tháng."
+  },
+  {
+    "word": "temporarily",
+    "type": "adv",
+    "meaning": "tạm thời",
+    "example": "The museum is closed temporarily for redecoration (trang trí lại). We will reopen it soon.",
+    "translation": "Bảo tàng tạm thời đóng cửa để trang trí lại. Chúng tôi sẽ sớm mở lại."
+  },
+  {
+    "word": "concerned",
+    "type": "adj",
+    "meaning": "lo lắng",
+    "example": "I'm concerned about the changes in the company.",
+    "translation": "Tôi quan tâm đến những thay đổi trong công ty."
+  },
+  {
+    "word": "congested",
+    "type": "adjective",
+    "meaning": "bị tắc nghẽn",
+    "example": "Avoid congested city roads",
+    "translation": "tránh các tuyến đường thành phố tắc nghẽn"
+  },
+  {
+    "word": "temporary",
+    "type": "adj",
+    "meaning": "tạm thời",
+    "example": "We hired (tuyển dụng) two temporary workers last week. They will work for us for a short time.",
+    "translation": "Chúng tôi đã thuê hai công nhân tạm thời vào tuần trước. Họ sẽ làm việc cho chúng tôi trong một thời gian ngắn."
+  },
+  {
+    "word": "routinely",
+    "type": "adv",
+    "meaning": "thường xuyên",
+    "example": "We routinely check our stock levels.",
+    "translation": "Chúng tôi thường xuyên kiểm tra mức tồn kho."
+  },
+  {
+    "word": "illustrator",
+    "type": "noun",
+    "meaning": "họa sĩ minh họa",
+    "example": "Hire a professional illustrator",
+    "translation": "thuê một họa sĩ minh họa chuyên nghiệp"
+  },
+  {
+    "word": "district",
+    "type": "noun",
+    "meaning": "khu vực",
+    "example": "Central business district area",
+    "translation": "khu vực trung tâm thương mại"
+  },
+  {
+    "word": "stock",
+    "type": "noun",
+    "meaning": "hàng tồn kho",
+    "example": "The company has a large stock of products.",
+    "translation": "Công ty có một lượng lớn sản phẩm tồn kho."
+  },
+  {
+    "word": "particular",
+    "type": "adj",
+    "meaning": "đặc biệt",
+    "example": "This client has a particular requirement.",
+    "translation": "Khách hàng này có một yêu cầu đặc biệt."
+  },
+  {
+    "word": "own",
+    "type": "verb",
+    "meaning": "sở hữu",
+    "example": "Own a company car",
+    "translation": "sở hữu một chiếc xe công ty"
+  },
+  {
+    "word": "tenant",
+    "type": "noun",
+    "meaning": "người thuê nhà",
+    "example": "The tenant paid the rent on time.",
+    "translation": "Người thuê nhà đã trả tiền thuê nhà đúng hạn."
+  },
+  {
+    "word": "knowledgeable",
+    "type": "adj",
+    "meaning": "am hiểu",
+    "example": "The manager is very knowledgeable about the industry.",
+    "translation": "Người quản lý rất có kiến thức về ngành công nghiệp."
+  },
+  {
+    "word": "in person",
+    "type": "adv phrase",
+    "meaning": "trực tiếp",
+    "example": "Do you want to attend classes in person or online?",
+    "translation": "Bạn muốn tham gia các lớp học trực tiếp hay trực tuyến?"
+  },
+  {
+    "word": "entire",
+    "type": "adj",
+    "meaning": "toàn bộ",
+    "example": "The company invested the entire budget on marketing.",
+    "translation": "Công ty đã đầu tư toàn bộ ngân sách vào tiếp thị."
+  },
+  {
+    "word": "in time",
+    "type": "adv phrase",
+    "meaning": "kịp giờ",
+    "example": "We need to finish the report in time.",
+    "translation": "Chúng tôi cần hoàn thành báo cáo kịp thời."
+  },
+  {
+    "word": "definitely",
+    "type": "adverb",
+    "meaning": "chắc chắn",
+    "example": "Definitely approve the project proposal",
+    "translation": "Chắc chắn chấp thuận đề xuất dự án."
+  },
+  {
+    "word": "transfer",
+    "type": "verb",
+    "meaning": "chuyển",
+    "example": "Transfer company funds to another account",
+    "translation": "chuyển tiền của công ty sang tài khoản khác"
+  },
+  {
+    "word": "focus on",
+    "type": "phrasal verb",
+    "meaning": "tập trung vào",
+    "example": "Focus on improving customer service",
+    "translation": "tập trung vào việc cải thiện dịch vụ khách hàng"
+  },
+  {
+    "word": "post",
+    "type": "verb",
+    "meaning": "đăng tải",
+    "example": "I need to post this letter today.",
+    "translation": "Tôi cần phải gửi thư này hôm nay."
+  },
+  {
+    "word": "encourage",
+    "type": "verb",
+    "meaning": "khuyến khích",
+    "example": "Encourage employee participation in projects",
+    "translation": "khuyến khích sự tham gia của nhân viên vào các dự án"
+  },
+  {
+    "word": "identification",
+    "type": "noun",
+    "meaning": "giấy tờ tùy thân",
+    "example": "Please bring two forms (loại) of identification, such as a passport or driver's license (bằng lái xe).",
+    "translation": "Vui lòng mang theo hai loại giấy tờ tùy thân, chẳng hạn như hộ chiếu hoặc bằng lái xe."
+  },
+  {
+    "word": "outcome",
+    "type": "noun",
+    "meaning": "kết quả",
+    "example": "We are waiting for the final outcome of the meeting.",
+    "translation": "Chúng tôi đang chờ đợi kết quả cuối cùng của cuộc họp."
+  },
+  {
+    "word": "valid",
+    "type": "adj",
+    "meaning": "có hiệu lực",
+    "example": "This coupon is still valid for another month.",
+    "translation": "Phiếu giảm giá này vẫn còn hợp lệ trong một tháng nữa."
+  },
+  {
+    "word": "accurate",
+    "type": "adj",
+    "meaning": "chính xác",
+    "example": "The financial report must be accurate to avoid mistakes.",
+    "translation": "Báo cáo tài chính phải chính xác để tránh sai lầm."
+  },
+  {
+    "word": "shift",
+    "type": "noun",
+    "meaning": "ca làm việc",
+    "example": "Because they just finished their shift.",
+    "translation": "Bởi vì họ vừa hoàn thành ca làm việc của họ."
+  },
+  {
+    "word": "criticism",
+    "type": "noun",
+    "meaning": "sự phê bình",
+    "example": "The revered artist's criticism of the piece was particularly insightful",
+    "translation": "Lời phê bình về tác phẩm của một họa sĩ được kính trọng là đặc biệt sâu sắc"
+  },
+  {
+    "word": "review",
+    "type": "noun",
+    "meaning": "sự xem xét lại",
+    "example": "The terms of the contract are under review.",
+    "translation": "Các điều khoản của hợp đồng đang được xem xét."
+  },
+  {
+    "word": "exceptional",
+    "type": "adjective",
+    "meaning": "xuất sắc",
+    "example": "Demonstrate exceptional work performance",
+    "translation": "thể hiện năng lực làm việc xuất sắc"
+  },
+  {
+    "word": "council",
+    "type": "noun",
+    "meaning": "hội đồng",
+    "example": "Attend the city council meeting",
+    "translation": "tham dự cuộc họp hội đồng thành phố"
+  },
+  {
+    "word": "priority",
+    "type": "noun",
+    "meaning": "sự ưu tiên",
+    "example": "Finishing the project on time is our top priority.",
+    "translation": "Hoàn thành dự án đúng hạn là ưu tiên hàng đầu của chúng tôi."
+  },
+  {
+    "word": "job posting",
+    "type": "noun phrase",
+    "meaning": "tin tuyển dụng",
+    "example": "Review a new job posting",
+    "translation": "xem xét tin tuyển dụng mới"
+  },
+  {
+    "word": "recognize",
+    "type": "verb",
+    "meaning": "ghi nhận",
+    "example": "Recognize outstanding employee achievements",
+    "translation": "ghi nhận những thành tích xuất sắc của nhân viên"
+  },
+  {
+    "word": "negative",
+    "type": "adjective",
+    "meaning": "tiêu cực",
+    "example": "Receive negative feedback from customers",
+    "translation": "nhận phản hồi tiêu cực từ khách hàng"
+  },
+  {
+    "word": "contribution",
+    "type": "noun",
+    "meaning": "sự đóng góp",
+    "example": "Make a significant contribution to the team",
+    "translation": "Đóng góp đáng kể cho đội."
+  },
+  {
+    "word": "usually",
+    "type": "adv",
+    "meaning": "thường",
+    "example": "I'm usually home by 6 o'clock.",
+    "translation": "Tôi thường về nhà lúc 6 giờ"
+  },
+  {
+    "word": "positive",
+    "type": "adj",
+    "meaning": "tích cực",
+    "example": "We mainly received positive feedback from customers though there are still a few negative comments.",
+    "translation": "Chúng tôi chủ yếu nhận được phản hồi tích cực từ khách hàng mặc dù vẫn còn một số ý kiến ​​tiêu cực."
+  },
+  {
+    "word": "commute",
+    "type": "noun",
+    "meaning": "quãng đường đi làm",
+    "example": "I have a long commute to work every day.",
+    "translation": "Tôi phải di chuyển rất xa để đến nơi làm việc mỗi ngày."
+  },
+  {
+    "word": "collection",
+    "type": "noun",
+    "meaning": "bộ sưu tập",
+    "example": "The museum's collection contained many works donated by famous collectors",
+    "translation": "Bộ sưu tập của viện bảo tàng có nhiều tác phẩm được tặng bởi các nhà sưu tập nổi tiếng"
+  },
+  {
+    "word": "reservation",
+    "type": "noun",
+    "meaning": "sự đặt chỗ trước",
+    "example": "There's a limited (giới hạn) number of seats. You should make a reservation early.",
+    "translation": "Số lượng chỗ ngồi có giới hạn. Bạn nên đặt chỗ sớm."
+  },
+  {
+    "word": "in advance",
+    "type": "adv phrase",
+    "meaning": "trước",
+    "example": "Yes, but we have to put in the order for the restaurant in advance.",
+    "translation": "Vâng, nhưng chúng tôi phải đặt món trước với nhà hàng."
+  },
+  {
+    "word": "empty",
+    "type": "adj",
+    "meaning": "trống rỗng",
+    "example": "The store room is completely empty.",
+    "translation": "Kho hàng hoàn toàn trống rỗng."
+  },
+  {
+    "word": "unpredictability",
+    "type": "noun",
+    "meaning": "tính khó đoán",
+    "example": "Manage the unpredictability of project timelines",
+    "translation": "Quản lý tính không thể dự đoán được của tiến độ dự án."
+  },
+  {
+    "word": "put together",
+    "type": "phrasal verb",
+    "meaning": "lắp ráp",
+    "example": "Put together the new office furniture",
+    "translation": "lắp ráp đồ nội thất văn phòng mới"
+  },
+  {
+    "word": "workstation",
+    "type": "noun",
+    "meaning": "vị trí làm việc",
+    "example": "Maintain a clean office workstation",
+    "translation": "Duy trì khu vực làm việc văn phòng sạch sẽ."
+  },
+  {
+    "word": "traffic",
+    "type": "noun",
+    "meaning": "lưu lượng giao thông",
+    "example": "Heavy morning traffic conditions",
+    "translation": "tình trạng giao thông buổi sáng đông đúc"
+  },
+  {
+    "word": "revised",
+    "type": "adj",
+    "meaning": "được sửa đổi",
+    "example": "The brochure was revised several times before it was sent to the printer",
+    "translation": "Tờ bướm được duyệt lại vài lần trước khi nó được gửi đi in."
+  },
+  {
+    "word": "cross",
+    "type": "verb",
+    "meaning": "băng qua",
+    "example": "Cross the company's main road",
+    "translation": "băng qua con đường chính của công ty."
+  }
+];
+
+const test5Vocabulary = [
+  {
+    "word": "income",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɪnkʌm",
+    "meaning": "thu nhập",
+    "example": "Her monthly income covers all her expenses."
+  },
+  {
+    "word": "bid",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "bɪd",
+    "meaning": "hồ sơ dự thầu",
+    "example": "We need to submit our bid before the deadline."
+  },
+  {
+    "word": "unique",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "juːˈniːk",
+    "meaning": "độc đáo",
+    "example": "The company offers a unique service in the market."
+  },
+  {
+    "word": "avoid",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈvɔɪd",
+    "meaning": "tránh",
+    "example": "I try to avoid late deliveries."
+  },
+  {
+    "word": "applicant",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈæplɪkənt",
+    "meaning": "người nộp đơn",
+    "example": "I interviewed an applicant this morning. I think he is suitable for the job."
+  },
+  {
+    "word": "miss",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "mɪs",
+    "meaning": "bỏ lỡ",
+    "example": "miss an important meeting"
+  },
+  {
+    "word": "qualified",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkwɒlɪfaɪd",
+    "meaning": "đủ năng lực",
+    "example": "The company only hires qualified candidates."
+  },
+  {
+    "word": "organization",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˌɔːɡᵊnaɪˈzeɪʃᵊn",
+    "meaning": "tổ chức",
+    "example": "He requested a presentation on the summer sports program my organization is planning."
+  },
+  {
+    "word": "lack",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "læk",
+    "meaning": "sự thiếu hụt",
+    "example": "The company suffers from a lack of skilled workers."
+  },
+  {
+    "word": "catch up",
+    "type": "verb phrase",
+    "level": "B1",
+    "pronunciation": "kæʧ ʌp",
+    "meaning": "làm bù",
+    "example": "The dental assistant caught up on her paperwork in between patients"
+  },
+  {
+    "word": "outstanding",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "aʊtˈstændɪŋ",
+    "meaning": "xuất sắc",
+    "example": "Her work on the project was outstanding."
+  },
+  {
+    "word": "highlight",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈhaɪlaɪt",
+    "meaning": "nhấn mạnh",
+    "example": "highlight important project details"
+  },
+  {
+    "word": "founder",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfaʊndə",
+    "meaning": "người sáng lập",
+    "example": "the original company founder"
+  },
+  {
+    "word": "associate",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈsəʊʃiət",
+    "meaning": "cộng sự",
+    "example": "We are hiring some sales associates to help sell goods in our store."
+  },
+  {
+    "word": "popularity",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌpɒpjəˈlærəti",
+    "meaning": "sự phổ biến",
+    "example": "increase product market popularity"
+  },
+  {
+    "word": "suggestion",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "səˈʤɛsʧᵊn",
+    "meaning": "gợi ý",
+    "example": "Can I make a suggestion about what to order?"
+  },
+  {
+    "word": "focus",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfəʊkəs",
+    "meaning": "trọng tâm",
+    "example": "the main focus of the meeting"
+  },
+  {
+    "word": "doubtful",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈdaʊtfʊl",
+    "meaning": "hoài nghi",
+    "example": "be doubtful about the outcome"
+  },
+  {
+    "word": "original",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "əˈrɪʤᵊnᵊl",
+    "meaning": "ban đầu",
+    "example": "the original project proposal"
+  },
+  {
+    "word": "challenge",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈʧælɪnʤ",
+    "meaning": "thử thách",
+    "example": "face a new business challenge"
+  },
+  {
+    "word": "a variety of",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ə vəˈraɪəti ɒv",
+    "meaning": "nhiều loại",
+    "example": "a variety of business services"
+  },
+  {
+    "word": "launch",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "lɔːnʧ",
+    "meaning": "ra mắt",
+    "example": "The company proudly announced (thông báo) the launch of its new products."
+  },
+  {
+    "word": "culinary",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkʌlɪnᵊri",
+    "meaning": "ẩm thực",
+    "example": "The chef was widely known for his culinary artistry"
+  },
+  {
+    "word": "develop",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɪˈvɛləp",
+    "meaning": "phát triển",
+    "example": "The company plans to develop new products."
+  },
+  {
+    "word": "designated",
+    "type": "adj",
+    "level": "B2",
+    "pronunciation": "ˈdɛzɪɡneɪtɪd",
+    "meaning": "được chỉ định",
+    "example": "Smoking is allowed in designated areas. You can smoke in areas with a sign that allows smoking."
+  },
+  {
+    "word": "target audience",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ˈtɑːɡɪt ˈɔːdiəns",
+    "meaning": "đối tượng mục tiêu",
+    "example": "identify the target audience"
+  },
+  {
+    "word": "emphasize",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛmfəsaɪz",
+    "meaning": "nhấn mạnh",
+    "example": "We need to emphasize the key points in the presentation."
+  },
+  {
+    "word": "supplier",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "səˈplaɪə",
+    "meaning": "nhà cung cấp",
+    "example": "Mr. Sasaki, I recently received some new fabric from my supplier in India."
+  },
+  {
+    "word": "submission",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "səbˈmɪʃᵊn",
+    "meaning": "việc nộp tài liệu",
+    "example": "timely submission of documents"
+  },
+  {
+    "word": "meet",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "mˈit",
+    "meaning": "đáp ứng",
+    "example": "meet the project requirements"
+  },
+  {
+    "word": "certification",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˌsɜːtɪfɪˈkeɪʃᵊn",
+    "meaning": "chứng chỉ",
+    "example": "He received his certification as a high school English teacher."
+  },
+  {
+    "word": "previous",
+    "type": "adj",
+    "level": "A2",
+    "pronunciation": "ˈpriːviəs",
+    "meaning": "trước đó",
+    "example": "The previous page is the one that came immediately (ngay) before the one you are reading."
+  },
+  {
+    "word": "achieve",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈʧiːv",
+    "meaning": "đạt được",
+    "example": "I will work hard to achieve these goals (mục tiêu)."
+  },
+  {
+    "word": "institution",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪnstɪˈtjuːʃᵊn",
+    "meaning": "tổ chức",
+    "example": "a reputable financial institution"
+  },
+  {
+    "word": "branch",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "brɑːnʧ",
+    "meaning": "chi nhánh",
+    "example": "Our company has a new branch in the city."
+  },
+  {
+    "word": "onboarding",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɒnˈbɔːdɪŋ",
+    "meaning": "quá trình hội nhập",
+    "example": "We have a strong onboarding process for new employees."
+  },
+  {
+    "word": "figure",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfɪɡə",
+    "meaning": "con số",
+    "example": "The sales team reported the monthly sales figure."
+  },
+  {
+    "word": "contract",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈkɒntrækt",
+    "meaning": "hợp đồng",
+    "example": "Would you like me to write up the contract now?"
+  },
+  {
+    "word": "trim",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "trɪm",
+    "meaning": "trang trí",
+    "example": "I need to trim the edges of the curtains."
+  },
+  {
+    "word": "estimate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛstɪmeɪt",
+    "meaning": "ước tính",
+    "example": "We estimated our losses this year at about five thousand dollars"
+  },
+  {
+    "word": "summary",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈsʌmᵊri",
+    "meaning": "bản tóm tắt",
+    "example": "Please provide a brief summary of the meeting."
+  },
+  {
+    "word": "current",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkʌrᵊnt",
+    "meaning": "hiện tại",
+    "example": "The current temperature in San Francisco is 54°F."
+  },
+  {
+    "word": "attract",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈtrækt",
+    "meaning": "thu hút",
+    "example": "The new product can attract more customers."
+  },
+  {
+    "word": "greet",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɡriːt",
+    "meaning": "chào hỏi",
+    "example": "I always greet my colleagues in the morning."
+  },
+  {
+    "word": "assemble",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈsɛmbᵊl",
+    "meaning": "lắp ráp",
+    "example": "The team will assemble the new product today."
+  },
+  {
+    "word": "analysis",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈnæləsɪs",
+    "meaning": "sự phân tích",
+    "example": "conduct a thorough market analysis"
+  },
+  {
+    "word": "resolve",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈzɒlv",
+    "meaning": "giải quyết",
+    "example": "We need to resolve this issue quickly."
+  },
+  {
+    "word": "pitch",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pɪʧ",
+    "meaning": "lời chào hàng",
+    "example": "deliver a successful sales pitch"
+  },
+  {
+    "word": "attempt",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ʌtˈɛmpt",
+    "meaning": "nỗ lực thực hiện",
+    "example": "attempt a new company strategy"
+  },
+  {
+    "word": "adjust",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈʤʌst",
+    "meaning": "điều chỉnh",
+    "example": "I need to adjust my work schedule."
+  },
+  {
+    "word": "explain",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪkˈspleɪn",
+    "meaning": "giải thích",
+    "example": "explain the new company policy"
+  },
+  {
+    "word": "include",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪnˈkluːd",
+    "meaning": "bao gồm",
+    "example": "Would you like to include breakfast in your room reservation?"
+  },
+  {
+    "word": "expedite",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛkspədaɪt",
+    "meaning": "đẩy nhanh",
+    "example": "Let's expedite the process to meet the deadline."
+  },
+  {
+    "word": "quarterly",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkwɔːtəli",
+    "meaning": "hằng quý",
+    "example": "We hold a quarterly review meeting to discuss performance."
+  },
+  {
+    "word": "progress",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈprəʊɡrɛs",
+    "meaning": "tiến độ",
+    "example": "The project is making good progress according to the schedule."
+  },
+  {
+    "word": "registration",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌrɛʤɪˈstreɪʃᵊn",
+    "meaning": "việc đăng ký",
+    "example": "The registration deadline is on Friday."
+  },
+  {
+    "word": "management",
+    "type": "noun",
+    "level": "C1",
+    "pronunciation": "ˈmænɪʤmənt",
+    "meaning": "ban quản lý",
+    "example": "Management manages a company or organization."
+  },
+  {
+    "word": "promote",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "pɹʌmˈoʊt",
+    "meaning": "thăng chức",
+    "example": "The manager decided to promote the employee."
+  },
+  {
+    "word": "match",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "mæʧ",
+    "meaning": "người phù hợp",
+    "example": "It is difficult to make a decision when both candidates seem to be a perfect match"
+  },
+  {
+    "word": "representative",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌrɛprɪˈzɛntətɪv",
+    "meaning": "người đại diện",
+    "example": "The company sent a representative to the meeting."
+  },
+  {
+    "word": "recent",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɹˈisʌnt",
+    "meaning": "gần đây",
+    "example": "review the recent sales report"
+  },
+  {
+    "word": "fund raising",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "fʌnd ˈreɪzɪŋ",
+    "meaning": "gây quỹ",
+    "example": "organize a successful fund raising event"
+  },
+  {
+    "word": "recycling",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌriːˈsaɪklɪŋ",
+    "meaning": "tái chế",
+    "example": "promote office recycling initiatives"
+  },
+  {
+    "word": "bill",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "bɪl",
+    "meaning": "hóa đơn",
+    "example": "pay the monthly utility bill"
+  },
+  {
+    "word": "reception",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈsɛpʃᵊn",
+    "meaning": "tiệc chiêu đãi",
+    "example": "attend a welcome reception for new staff"
+  },
+  {
+    "word": "due",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "djuː",
+    "meaning": "đến hạn",
+    "example": "When is the rent due?"
+  },
+  {
+    "word": "take down",
+    "type": "phrasal verb",
+    "level": "B1",
+    "pronunciation": "teɪk daʊn",
+    "meaning": "tháo dỡ",
+    "example": "take down the old sign"
+  },
+  {
+    "word": "exterior",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪkˈstɪəriə",
+    "meaning": "bề ngoài",
+    "example": "The exterior of the building looks clean."
+  },
+  {
+    "word": "enlarge",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪnˈlɑːʤ",
+    "meaning": "mở rộng",
+    "example": "enlarge the office space"
+  },
+  {
+    "word": "inspector",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪnˈspɛktə",
+    "meaning": "thanh tra viên",
+    "example": "a government safety inspector"
+  },
+  {
+    "word": "complaint",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəmˈpleɪnt",
+    "meaning": "khiếu nại",
+    "example": "handle a customer complaint"
+  },
+  {
+    "word": "crowded",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkraʊdɪd",
+    "meaning": "đông đúc",
+    "example": "A dock is crowded with boats."
+  },
+  {
+    "word": "recurring",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "rɪˈkɜːrɪŋ",
+    "meaning": "định kỳ",
+    "example": "manage recurring monthly expenses"
+  },
+  {
+    "word": "rack",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ræk",
+    "meaning": "giá đỡ",
+    "example": "Can you put the books on the rack?"
+  },
+  {
+    "word": "comment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈkɒmɛnt",
+    "meaning": "ý kiến đóng góp",
+    "example": "submit a written comment"
+  },
+  {
+    "word": "seal",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "siːl",
+    "meaning": "niêm phong",
+    "example": "seal the package securely for shipping"
+  },
+  {
+    "word": "compile",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "kəmˈpaɪl",
+    "meaning": "thu thập và biên soạn",
+    "example": "The clerk is responsible for compiling the orders at the end of the day"
+  },
+  {
+    "word": "information",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪnfəˈmeɪʃᵊn",
+    "meaning": "thông tin",
+    "example": "important business information for clients"
+  },
+  {
+    "word": "renovate",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "ˈrɛnəveɪt",
+    "meaning": "cải tạo",
+    "example": "I will renovate my house. In other words, I will fix it to make it new again."
+  },
+  {
+    "word": "container",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kʌntˈeɪnɝ",
+    "meaning": "vật chứa",
+    "example": "large storage container for supplies"
+  }
+];
+
+const test6Vocabulary = [
+  {
+    "word": "shortage",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈʃɔːtɪʤ",
+    "meaning": "sự thiếu hụt",
+    "example": "The company faces a shortage of supplies."
+  },
+  {
+    "word": "inquire",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪnˈkwaɪə",
+    "meaning": "hỏi",
+    "example": "inquire about the shipping details"
+  },
+  {
+    "word": "restoration",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌrɛstəˈreɪʃᵊn",
+    "meaning": "sự phục hồi",
+    "example": "The office is undergoing restoration after the fire."
+  },
+  {
+    "word": "initiative",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪˈnɪʃətɪv",
+    "meaning": "sáng kiến",
+    "example": "The manager praised the team's initiative."
+  },
+  {
+    "word": "afford",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈfɔːd",
+    "meaning": "đủ khả năng chi trả",
+    "example": "I ca n't afford to pay the bills now because I have n't received my salary this month yet."
+  },
+  {
+    "word": "expansion",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪkˈspænʃᵊn",
+    "meaning": "sự mở rộng",
+    "example": "The company plans an expansion into new markets."
+  },
+  {
+    "word": "transport",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈtrænspɔːt",
+    "meaning": "vận chuyển",
+    "example": "I need to find a way to transport the goods."
+  },
+  {
+    "word": "resident",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈrɛzɪdᵊnt",
+    "meaning": "cư dân",
+    "example": "The hotel has many resident guests."
+  },
+  {
+    "word": "distribute",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "dɪˈstrɪbjuːt",
+    "meaning": "phân bổ",
+    "example": "We are trying to distribute the workload more evenly (đồng đều)."
+  },
+  {
+    "word": "funding",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfʌndɪŋ",
+    "meaning": "kinh phí tài trợ",
+    "example": "I received state (nhà nước) funding for the project. In other words, I received money from them."
+  },
+  {
+    "word": "consumer",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kənˈsjuːmə",
+    "meaning": "người tiêu dùng",
+    "example": "understand consumer buying behavior"
+  },
+  {
+    "word": "cover",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈkʌvə",
+    "meaning": "che phủ",
+    "example": "Sure, I'll cover the furniture."
+  },
+  {
+    "word": "supervisor",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈsuːpəvaɪzə",
+    "meaning": "người giám sát",
+    "example": "You have to ask the supervisor."
+  },
+  {
+    "word": "pack",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "pæk",
+    "meaning": "đóng gói",
+    "example": "pack the products for shipment"
+  },
+  {
+    "word": "managerial",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˌmænəˈʤɪəriəl",
+    "meaning": "thuộc về quản lý",
+    "example": "develop strong managerial skills"
+  },
+  {
+    "word": "abstract",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈæbstrækt",
+    "meaning": "trừu tượng",
+    "example": "discuss abstract business concepts"
+  },
+  {
+    "word": "definition",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌdɛfɪˈnɪʃᵊn",
+    "meaning": "định nghĩa",
+    "example": "provide a clear definition of terms"
+  },
+  {
+    "word": "co-worker",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌkə-ʊˈwɜːkə",
+    "meaning": "đồng nghiệp",
+    "example": "My co-worker helps me with the project."
+  },
+  {
+    "word": "profession",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "prəˈfɛʃᵊn",
+    "meaning": "nghề nghiệp",
+    "example": "Cooking is considered as much a profession as is law or medicine"
+  },
+  {
+    "word": "list",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "lɪst",
+    "meaning": "danh sách",
+    "example": "We keep a list of all the restaurants in this area that deliver"
+  },
+  {
+    "word": "inaccurate",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɪnˈækjərət",
+    "meaning": "không chính xác",
+    "example": "inaccurate financial data in the report"
+  },
+  {
+    "word": "facility",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "fəˈsɪləti",
+    "meaning": "cơ sở vật chất",
+    "example": "modern office facilities for employees"
+  },
+  {
+    "word": "professional",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "pɹʌfˈɛʃʌnʌl",
+    "meaning": "chuyên nghiệp",
+    "example": "She is a professional with many years of experience."
+  },
+  {
+    "word": "celebrate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈsɛləbreɪt",
+    "meaning": "kỷ niệm",
+    "example": "We always celebrate our wedding anniversary by going out to dinner."
+  },
+  {
+    "word": "term",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "tˈɝm",
+    "meaning": "điều khoản",
+    "example": "The terms of payment were clearly listed at the bottom of the invoice"
+  },
+  {
+    "word": "attention",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈtɛnʃᵊn",
+    "meaning": "sự chú ý",
+    "example": "pay close attention to details"
+  },
+  {
+    "word": "claim",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kleɪm",
+    "meaning": "yêu cầu bồi thường",
+    "example": "She made a claim for compensation."
+  },
+  {
+    "word": "honor",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɒnə",
+    "meaning": "vinh dự",
+    "example": "receive a special company honor"
+  },
+  {
+    "word": "exhibit",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪɡˈzɪbɪt",
+    "meaning": "triển lãm",
+    "example": "The company will exhibit its new products at the trade show."
+  },
+  {
+    "word": "deserve",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɪˈzɜːv",
+    "meaning": "xứng đáng",
+    "example": "deserve a promotion for hard work"
+  },
+  {
+    "word": "accommodate",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "əˈkɒmədeɪt",
+    "meaning": "đáp ứng",
+    "example": "We are trying to accommodate customers ' needs. In other words, we are trying to meet customers ' needs."
+  },
+  {
+    "word": "vote",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "vəʊt",
+    "meaning": "bỏ phiếu",
+    "example": "vote for the new manager"
+  },
+  {
+    "word": "destination",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌdɛstɪˈneɪʃᵊn",
+    "meaning": "điểm đến",
+    "example": "The Great Barrier Reef is a popular tourist destination this year"
+  },
+  {
+    "word": "reminder",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈmaɪndə",
+    "meaning": "lời nhắc nhở",
+    "example": "Please send me a reminder about the meeting."
+  },
+  {
+    "word": "host",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "hˈoʊst",
+    "meaning": "chủ trì",
+    "example": "The CEO will host the meeting this afternoon."
+  },
+  {
+    "word": "landscaping",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈlændskeɪpɪŋ",
+    "meaning": "thiết kế cảnh quan",
+    "example": "Our company offers professional landscaping services."
+  },
+  {
+    "word": "announcement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈnaʊnsmənt",
+    "meaning": "thông báo",
+    "example": "Did you hear an announcement about our new departure time?"
+  },
+  {
+    "word": "exit",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛksɪt",
+    "meaning": "rời khỏi",
+    "example": "exit the office building quickly"
+  },
+  {
+    "word": "banquet",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbæŋkwɪt",
+    "meaning": "tiệc chiêu đãi",
+    "example": "The company is hosting a banquet to celebrate the launch of their new product."
+  },
+  {
+    "word": "approve",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "əˈpruːv",
+    "meaning": "phê duyệt",
+    "example": "We can approve (= allow) team members to work from home tomorrow."
+  },
+  {
+    "word": "anniversary",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌænɪˈvɜːsᵊri",
+    "meaning": "ngày kỷ niệm",
+    "example": "We are celebrating the company's 10th anniversary."
+  },
+  {
+    "word": "exploration",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɛkspləˈreɪʃᵊn",
+    "meaning": "sự thăm dò",
+    "example": "an exploration of new markets"
+  },
+  {
+    "word": "contain",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "kənˈteɪn",
+    "meaning": "chứa",
+    "example": "This magazine contains only scandal and gossip. That means it only has these kinds of news."
+  },
+  {
+    "word": "advertising",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈædvətaɪzɪŋ",
+    "meaning": "quảng cáo",
+    "example": "company's new advertising campaign"
+  },
+  {
+    "word": "day off",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "deɪ ɒf",
+    "meaning": "ngày nghỉ",
+    "example": "a scheduled company day off"
+  },
+  {
+    "word": "commercial",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "kəˈmɜːʃᵊl",
+    "meaning": "quảng cáo thương mại",
+    "example": "Who came up with the idea for the new commercial?"
+  },
+  {
+    "word": "additional",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "əˈdɪʃᵊnᵊl",
+    "meaning": "bổ sung",
+    "example": "The company made additional investments in new technology."
+  },
+  {
+    "word": "protocol",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈprəʊtəkɒl",
+    "meaning": "quy trình",
+    "example": "We must follow the company's protocol for this event."
+  },
+  {
+    "word": "unusually",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ʌnˈjuːʒuəli",
+    "meaning": "bất thường",
+    "example": "unusually high sales figures"
+  },
+  {
+    "word": "store",
+    "type": "noun",
+    "level": "A1",
+    "pronunciation": "stɔː",
+    "meaning": "cửa hàng",
+    "example": "The store is close to my house."
+  },
+  {
+    "word": "rush",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "rʌʃ",
+    "meaning": "khẩn cấp",
+    "example": "a rush delivery service"
+  },
+  {
+    "word": "open position",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ˈəʊpᵊn pəˈzɪʃᵊn",
+    "meaning": "vị trí tuyển dụng",
+    "example": "fill an open position quickly"
+  },
+  {
+    "word": "translate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "trænzˈleɪt",
+    "meaning": "dịch",
+    "example": "translate documents into English"
+  },
+  {
+    "word": "research",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈsɜːʧ",
+    "meaning": "sự nghiên cứu",
+    "example": "For toy manufacturers, research can be pure fun"
+  },
+  {
+    "word": "fabric",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfæbrɪk",
+    "meaning": "vải",
+    "example": "order new fabric for production"
+  },
+  {
+    "word": "mayor",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "meə",
+    "meaning": "thị trưởng",
+    "example": "The mayor is the person who leads the government (chính quyền) of a city."
+  },
+  {
+    "word": "temperature",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈtɛmprəʧə",
+    "meaning": "nhiệt độ",
+    "example": "office temperature control system"
+  },
+  {
+    "word": "elect",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪˈlɛkt",
+    "meaning": "bầu chọn",
+    "example": "elect a new board member"
+  },
+  {
+    "word": "freezing",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈfriːzɪŋ",
+    "meaning": "lạnh giá",
+    "example": "freezing office air conditioning"
+  },
+  {
+    "word": "recently",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ɹˈisʌntli",
+    "meaning": "gần đây",
+    "example": "recently updated the company policy"
+  },
+  {
+    "word": "coordinator",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəʊˈɔːdɪneɪtə",
+    "meaning": "điều phối viên",
+    "example": "The project coordinator will schedule the team meeting."
+  },
+  {
+    "word": "replacement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈpleɪsmənt",
+    "meaning": "vật thay thế",
+    "example": "We need to find a suitable replacement for the broken printer."
+  },
+  {
+    "word": "route",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ruːt",
+    "meaning": "tuyến đường",
+    "example": "plan the delivery route"
+  },
+  {
+    "word": "lease",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "liːs",
+    "meaning": "hợp đồng thuê",
+    "example": "Many people choose to lease a car instead of buying one."
+  },
+  {
+    "word": "disagree",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˌdɪsəˈɡriː",
+    "meaning": "không đồng ý",
+    "example": "disagree with the new proposal"
+  },
+  {
+    "word": "signature",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈsɪɡnɪʧə",
+    "meaning": "chữ ký",
+    "example": "The customer's signature was kept on file for identification purposes"
+  },
+  {
+    "word": "rent",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "ɹˈɛnt",
+    "meaning": "tiền thuê",
+    "example": "Will your rent increase next year, or will it stay the same?"
+  },
+  {
+    "word": "voucher",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈvaʊʧə",
+    "meaning": "phiếu mua hàng",
+    "example": "I received a voucher for a free lunch at the company cafeteria."
+  },
+  {
+    "word": "overnight",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˌəʊvəˈnaɪt",
+    "meaning": "qua đêm",
+    "example": "work overnight on the project"
+  },
+  {
+    "word": "ship",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ʃɪp",
+    "meaning": "vận chuyển",
+    "example": "Eva shipped the package carefully, since she knew the contents were made of glass"
+  },
+  {
+    "word": "expedition",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɛkspəˈdɪʃᵊn",
+    "meaning": "cuộc thám hiểm",
+    "example": "organize a research expedition"
+  },
+  {
+    "word": "thorough",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈθʌrə",
+    "meaning": "kỹ lưỡng",
+    "example": "The manager did a thorough inspection of the office."
+  },
+  {
+    "word": "accountant",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "əˈkaʊntᵊnt",
+    "meaning": "nhân viên kế toán",
+    "example": "Who's the new accountant?"
+  },
+  {
+    "word": "doorway",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈdɔːweɪ",
+    "meaning": "lối đi cửa",
+    "example": "enter through the main doorway"
+  },
+  {
+    "word": "mechanic",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "məˈkænɪk",
+    "meaning": "thợ cơ khí",
+    "example": "hire a skilled mechanic"
+  },
+  {
+    "word": "board",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "bɔːd",
+    "meaning": "hội đồng quản trị",
+    "example": "Mr. Smith is a member of the board and he is very powerful."
+  },
+  {
+    "word": "source",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "sˈɔɹs",
+    "meaning": "nguồn",
+    "example": "I ca n't tell you the source of this information"
+  },
+  {
+    "word": "tie",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "taɪ",
+    "meaning": "buộc",
+    "example": "tie the documents together securely"
+  },
+  {
+    "word": "specification",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌspɛsɪfɪˈkeɪʃᵊn",
+    "meaning": "thông số kỹ thuật",
+    "example": "review the product specifications carefully"
+  },
+  {
+    "word": "repair",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈpeə",
+    "meaning": "sửa chữa",
+    "example": "The car is under repair. In other words, the car is being fixed."
+  }
+];
+
+const test7Vocabulary = [
+  {
+    "word": "organization",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˌɔːɡᵊnaɪˈzeɪʃᵊn",
+    "meaning": "tổ chức",
+    "example": "He requested a presentation on the summer sports program my organization is planning."
+  },
+  {
+    "word": "press",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pɹˈɛs",
+    "meaning": "báo chí",
+    "example": "respond to press inquiries"
+  },
+  {
+    "word": "rating",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈreɪtɪŋ",
+    "meaning": "mức đánh giá",
+    "example": "customer satisfaction rating improvement"
+  },
+  {
+    "word": "substantial",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "səbˈstænʃᵊl",
+    "meaning": "đáng kể",
+    "example": "The company made a substantial profit last quarter."
+  },
+  {
+    "word": "suburban",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "sʌbˈɝbʌn",
+    "meaning": "thuộc ngoại ô",
+    "example": "suburban office location"
+  },
+  {
+    "word": "invest",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪnˈvɛst",
+    "meaning": "đầu tư",
+    "example": "Do n't invest all of your time in just one project"
+  },
+  {
+    "word": "urban",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈɜːbᵊn",
+    "meaning": "thuộc đô thị",
+    "example": "urban development planning initiatives"
+  },
+  {
+    "word": "involvement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪnˈvɒlvmənt",
+    "meaning": "sự tham gia",
+    "example": "employee involvement in company projects"
+  },
+  {
+    "word": "catering",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈkeɪtᵊrɪŋ",
+    "meaning": "dịch vụ ăn uống",
+    "example": "office event catering services"
+  },
+  {
+    "word": "demolition",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌdɛməˈlɪʃᵊn",
+    "meaning": "sự phá dỡ",
+    "example": "building demolition project schedule"
+  },
+  {
+    "word": "conservation",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌkɒnsəˈveɪʃᵊn",
+    "meaning": "sự bảo tồn",
+    "example": "The company focuses on energy conservation."
+  },
+  {
+    "word": "fair",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "fˈɛɹ",
+    "meaning": "hội chợ",
+    "example": "attend the annual job fair"
+  },
+  {
+    "word": "caution",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈkɔːʃᵊn",
+    "meaning": "sự cảnh báo",
+    "example": "display a caution sign"
+  },
+  {
+    "word": "immediately",
+    "type": "adv",
+    "level": "B1",
+    "pronunciation": "ɪˈmiːdiətli",
+    "meaning": "ngay lập tức",
+    "example": "I wrote him an answer immediately (= right away)."
+  },
+  {
+    "word": "express",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ɪkˈsprɛs",
+    "meaning": "hỏa tốc",
+    "example": "It's important that this document be there tomorrow, so please send it express mail."
+  },
+  {
+    "word": "memorable",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈmɛmᵊrəbᵊl",
+    "meaning": "đáng nhớ",
+    "example": "The company party was a memorable event."
+  },
+  {
+    "word": "connection",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəˈnɛkʃᵊn",
+    "meaning": "sự kết nối",
+    "example": "I need to make a strong connection with my clients."
+  },
+  {
+    "word": "expertise",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɛkspɜːˈtiːz",
+    "meaning": "kiến thức chuyên môn",
+    "example": "demonstrate strong technical expertise"
+  },
+  {
+    "word": "landmark",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈlændmɑːk",
+    "meaning": "địa danh nổi tiếng",
+    "example": "a famous city landmark building"
+  },
+  {
+    "word": "last minute",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "lɑːst ˈmɪnɪt",
+    "meaning": "vào phút chót",
+    "example": "She made a last - minute decision to attend the meeting."
+  },
+  {
+    "word": "architectural",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˌɑːkɪˈtɛkʧᵊrᵊl",
+    "meaning": "thuộc kiến trúc",
+    "example": "architectural features of the building"
+  },
+  {
+    "word": "civilization",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌsɪvᵊlaɪˈzeɪʃᵊn",
+    "meaning": "nền văn minh",
+    "example": "ancient civilizations ' trade routes"
+  },
+  {
+    "word": "inconvenience",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪnkənˈviːniəns",
+    "meaning": "sự bất tiện",
+    "example": "And I'll refund the delivery fee to your credit card to compensate you for the inconvenience."
+  },
+  {
+    "word": "ancient",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈeɪnʃᵊnt",
+    "meaning": "cổ đại",
+    "example": "study ancient business management practices"
+  },
+  {
+    "word": "renowned",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "rɪˈnaʊnd",
+    "meaning": "nổi tiếng",
+    "example": "a renowned expert in the field"
+  },
+  {
+    "word": "receipt",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "rɪˈsiːt",
+    "meaning": "hóa đơn",
+    "example": "Would you like your receipt now, or shall I put it in the bag?"
+  },
+  {
+    "word": "aboard",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ʌbˈɔɹd",
+    "meaning": "trên tàu xe",
+    "example": "all passengers are safely aboard"
+  },
+  {
+    "word": "exchange",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪksˈʧeɪnʤ",
+    "meaning": "trao đổi",
+    "example": "exchange business cards at meeting"
+  },
+  {
+    "word": "disappointment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌdɪsəˈpɔɪntmənt",
+    "meaning": "sự thất vọng",
+    "example": "express deep disappointment with results"
+  },
+  {
+    "word": "overtime",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈəʊvətaɪm",
+    "meaning": "ngoài giờ",
+    "example": "overtime work hours"
+  },
+  {
+    "word": "excuse",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪkˈskjuːz",
+    "meaning": "lời biện minh",
+    "example": "make a poor excuse"
+  },
+  {
+    "word": "extension",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪkˈstɛnʃᵊn",
+    "meaning": "sự gia hạn",
+    "example": "We requested an extension on the project deadline."
+  },
+  {
+    "word": "feedback",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfiːdbæk",
+    "meaning": "ý kiến phản hồi",
+    "example": "provide valuable customer feedback"
+  },
+  {
+    "word": "expert",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈɛkspɜːt",
+    "meaning": "chuyên gia",
+    "example": "Our department head is an expert in financing"
+  },
+  {
+    "word": "achievement",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "əˈʧiːvmənt",
+    "meaning": "thành tựu",
+    "example": "Joseph's achievements in R&D will go down in company history"
+  },
+  {
+    "word": "flavor",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfleɪvə",
+    "meaning": "hương vị",
+    "example": "The company is introducing a new flavor of their product."
+  },
+  {
+    "word": "policy",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈpɒləsi",
+    "meaning": "chính sách",
+    "example": "No smoking is company policy. According to (theo) the rules, staff ca n't smoke inside the office or building."
+  },
+  {
+    "word": "distracting",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "dɪˈstræktɪŋ",
+    "meaning": "gây xao lãng",
+    "example": "The noise outside is very distracting, can we move to a quieter room?"
+  },
+  {
+    "word": "certainly",
+    "type": "adv",
+    "level": "B1",
+    "pronunciation": "ˈsɜːtᵊnli",
+    "meaning": "chắc chắn",
+    "example": "I will certainly finish the report today."
+  },
+  {
+    "word": "realize",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈrɪəlaɪz",
+    "meaning": "nhận ra",
+    "example": "realize the importance of training"
+  },
+  {
+    "word": "present",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "pɹˈɛzʌnt",
+    "meaning": "trình bày",
+    "example": "I present the new product to the team."
+  },
+  {
+    "word": "itinerary",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "aɪˈtɪnᵊrᵊri",
+    "meaning": "lịch trình",
+    "example": "I had to change my itinerary when I decided to add two more countries to my vacation"
+  },
+  {
+    "word": "broadcast",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈbrɔːdkɑːst",
+    "meaning": "phát sóng",
+    "example": "broadcast the company announcement"
+  },
+  {
+    "word": "demonstrate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈdɛmənstreɪt",
+    "meaning": "chứng minh",
+    "example": "The sales team needs to demonstrate the new product."
+  },
+  {
+    "word": "adjustment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈʤʌstmənt",
+    "meaning": "sự điều chỉnh",
+    "example": "I've made a few adjustments to the design."
+  },
+  {
+    "word": "analyze",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈænᵊlaɪz",
+    "meaning": "phân tích",
+    "example": "analyze market data carefully"
+  },
+  {
+    "word": "margin",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈmɑːʤɪn",
+    "meaning": "biên độ dự phòng",
+    "example": "allow a margin for error"
+  },
+  {
+    "word": "vacant",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈveɪkᵊnt",
+    "meaning": "bỏ trống",
+    "example": "a vacant office space available"
+  },
+  {
+    "word": "authorize",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɔːθᵊraɪz",
+    "meaning": "ủy quyền",
+    "example": "Can you authorize this document for me?"
+  },
+  {
+    "word": "storefront",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "storefront",
+    "meaning": "mặt tiền cửa hàng",
+    "example": "the store's attractive storefront display"
+  },
+  {
+    "word": "assembly",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈsɛmbli",
+    "meaning": "sự lắp ráp",
+    "example": "A car assembly plant is a place where cars are put together from parts."
+  },
+  {
+    "word": "short staffed",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ʃɔːt stɑːft",
+    "meaning": "thiếu nhân sự",
+    "example": "a short staffed department"
+  },
+  {
+    "word": "yield",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "jiːld",
+    "meaning": "mang lại",
+    "example": "The company's investment yielded high returns"
+  },
+  {
+    "word": "depart",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɪˈpɑːt",
+    "meaning": "khởi hành",
+    "example": "Flights for Rome depart from Terminal 3."
+  },
+  {
+    "word": "approach",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈprəʊʧ",
+    "meaning": "cách tiếp cận",
+    "example": "We need to find a new approach to this problem."
+  },
+  {
+    "word": "forecast",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "ˈfɔːkɑːst",
+    "meaning": "dự báo",
+    "example": "They're forecasting rain."
+  },
+  {
+    "word": "represent",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˌrɛprɪˈzɛnt",
+    "meaning": "đại diện",
+    "example": "represent the company at meetings"
+  },
+  {
+    "word": "supervise",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈsuːpəvaɪz",
+    "meaning": "giám sát",
+    "example": "supervise daily office operations"
+  },
+  {
+    "word": "protective",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "prəˈtɛktɪv",
+    "meaning": "bảo vệ",
+    "example": "The company has a protective policy for its employees."
+  },
+  {
+    "word": "agreement",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "əˈɡriːmənt",
+    "meaning": "hợp đồng",
+    "example": "According to the agreement, the caterer will also supply the flowers for the event"
+  },
+  {
+    "word": "determine",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "dɪˈtɜːmɪn",
+    "meaning": "xác định",
+    "example": "No one can determine (= calculate exactly) the amount of money we waste in a year."
+  },
+  {
+    "word": "cookware",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "cookware",
+    "meaning": "dụng cụ nấu ăn",
+    "example": "supplier of quality restaurant cookware"
+  },
+  {
+    "word": "disposal",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "dɪˈspəʊzᵊl",
+    "meaning": "việc xử lý",
+    "example": "the disposal of old equipment"
+  },
+  {
+    "word": "fit",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "fɪt",
+    "meaning": "vừa vặn",
+    "example": "This size shirt fits me perfectly."
+  },
+  {
+    "word": "practical",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈpræktɪkᵊl",
+    "meaning": "thực tế",
+    "example": "gain practical work experience"
+  },
+  {
+    "word": "astronaut",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈæstrənɔːt",
+    "meaning": "phi hành gia",
+    "example": "become a professional astronaut"
+  },
+  {
+    "word": "guideline",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈɡaɪdlaɪn",
+    "meaning": "hướng dẫn",
+    "example": "Follow the guidelines for printers to print documents."
+  },
+  {
+    "word": "astronomy",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈstrɒnəmi",
+    "meaning": "thiên văn học",
+    "example": "advanced studies in astronomy"
+  },
+  {
+    "word": "specific",
+    "type": "adj",
+    "level": "B2",
+    "pronunciation": "spəˈsɪfɪk",
+    "meaning": "cụ thể",
+    "example": "I want a specific answer. What you said is still very general."
+  },
+  {
+    "word": "layover",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈleɪˈəʊvə",
+    "meaning": "điểm dừng chân quá cảnh",
+    "example": "a long layover in Dubai"
+  },
+  {
+    "word": "misunderstanding",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌmɪsʌndəˈstændɪŋ",
+    "meaning": "sự hiểu lầm",
+    "example": "resolve a serious misunderstanding"
+  },
+  {
+    "word": "committee",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "kəˈmɪti",
+    "meaning": "ủy ban",
+    "example": "The committee had a meeting yesterday. In other words, the board had a meeting yesterday."
+  },
+  {
+    "word": "reassurance",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌriːəˈʃʊərᵊns",
+    "meaning": "sự trấn an",
+    "example": "provide reassurance to employees"
+  },
+  {
+    "word": "occupied",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈɒkjəpaɪd",
+    "meaning": "đang có người sử dụng",
+    "example": "They're all occupied right now."
+  },
+  {
+    "word": "motivate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈməʊtɪveɪt",
+    "meaning": "thúc đẩy",
+    "example": "I need to motivate my team to work harder."
+  },
+  {
+    "word": "bulletin board",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ˈbʊlətɪn bɔːd",
+    "meaning": "bảng thông báo",
+    "example": "Check the bulletin board for any new announcements."
+  },
+  {
+    "word": "partial",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈpɑːʃᵊl",
+    "meaning": "một phần",
+    "example": "partial payment for the order"
+  },
+  {
+    "word": "liquid",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈlɪkwɪd",
+    "meaning": "ở dạng lỏng",
+    "example": "The company needs to manage its liquid assets."
+  },
+  {
+    "word": "improve",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪmˈpruːv",
+    "meaning": "cải thiện",
+    "example": "We need to improve our customer service skills."
+  },
+  {
+    "word": "garage",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɡærɑːʒ",
+    "meaning": "nhà để xe",
+    "example": "secure company parking garage"
+  }
+];
+
+const test8Vocabulary = [
+  {
+    "word": "officially",
+    "type": "adv",
+    "level": "B1",
+    "pronunciation": "əˈfɪʃᵊli",
+    "meaning": "một cách chính thức",
+    "example": "The company officially opened a new office."
+  },
+  {
+    "word": "script",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "skrɪpt",
+    "meaning": "kịch bản",
+    "example": "review the meeting script"
+  },
+  {
+    "word": "bulk",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "bˈʌlk",
+    "meaning": "số lượng lớn",
+    "example": "place a bulk order"
+  },
+  {
+    "word": "improvement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪmˈpruːvmənt",
+    "meaning": "sự cải thiện",
+    "example": "The new process led to an improvement."
+  },
+  {
+    "word": "alternative",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɔltˈɝnʌtɪv",
+    "meaning": "phương án thay thế",
+    "example": "The way was blocked, should we take another one? - Okay, let's go by the alternative road."
+  },
+  {
+    "word": "curious",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈkjʊəriəs",
+    "meaning": "tò mò",
+    "example": "curious about market trends"
+  },
+  {
+    "word": "clinical",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈklɪnɪkᵊl",
+    "meaning": "lâm sàng",
+    "example": "review clinical trial results"
+  },
+  {
+    "word": "agriculture",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈæɡrɪkʌlʧə",
+    "meaning": "nông nghiệp",
+    "example": "modern agriculture development strategies"
+  },
+  {
+    "word": "allow",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈlaʊ",
+    "meaning": "cho phép",
+    "example": "Can you allow me to leave early today?"
+  },
+  {
+    "word": "soil",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "sɔɪl",
+    "meaning": "đất",
+    "example": "company soil analysis report"
+  },
+  {
+    "word": "control",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "kənˈtrəʊl",
+    "meaning": "kiểm soát",
+    "example": "Please take your medication every day to control your high blood pressure"
+  },
+  {
+    "word": "construction",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kənˈstrʌkʃᵊn",
+    "meaning": "việc xây dựng",
+    "example": "The construction project is delayed."
+  },
+  {
+    "word": "respond",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈspɒnd",
+    "meaning": "phản hồi",
+    "example": "I asked him his name, but he did n't respond."
+  },
+  {
+    "word": "official",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "əˈfɪʃᵊl",
+    "meaning": "chính thức",
+    "example": "The official announcement will be made next week."
+  },
+  {
+    "word": "responsibility",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "rɪˌspɒnsɪˈbɪləti",
+    "meaning": "trách nhiệm",
+    "example": "Which is great to hear, because we'd like you to take on more responsibility."
+  },
+  {
+    "word": "create",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "kriˈeɪt",
+    "meaning": "tạo ra",
+    "example": "We need to create a new marketing strategy."
+  },
+  {
+    "word": "standard",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈstændəd",
+    "meaning": "tiêu chuẩn",
+    "example": "Our products meet the industry standard for quality."
+  },
+  {
+    "word": "city hall",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "sˈɪti hˈɔl",
+    "meaning": "tòa thị chính",
+    "example": "visit the city hall office"
+  },
+  {
+    "word": "exceed",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪkˈsiːd",
+    "meaning": "vượt quá",
+    "example": "The sales figures exceeded the target this quarter."
+  },
+  {
+    "word": "wing",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "wɪŋ",
+    "meaning": "chái nhà",
+    "example": "the new office building wing"
+  },
+  {
+    "word": "primarily",
+    "type": "adv",
+    "level": "B2",
+    "pronunciation": "praɪˈmɛrᵊli",
+    "meaning": "chủ yếu",
+    "example": "The developers are thinking primarily of how to enter the South American market"
+  },
+  {
+    "word": "publicity",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pʌˈblɪsəti",
+    "meaning": "sự quảng bá",
+    "example": "The company needs more publicity for its products."
+  },
+  {
+    "word": "compliance",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəmˈplaɪəns",
+    "meaning": "sự tuân thủ",
+    "example": "ensure full regulatory compliance"
+  },
+  {
+    "word": "practice",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈpræktɪs",
+    "meaning": "phòng khám",
+    "example": "She is working as a dentist (nha sĩ) at a dental practice."
+  },
+  {
+    "word": "administer",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ədˈmɪnɪstə",
+    "meaning": "thi hành",
+    "example": "administer a new company policy"
+  },
+  {
+    "word": "rare",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "reə",
+    "meaning": "hiếm",
+    "example": "a rare opportunity for promotion"
+  },
+  {
+    "word": "maintain",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "meɪnˈteɪn",
+    "meaning": "duy trì",
+    "example": "I've been maintaining a list of office supplies that are in greatest demand"
+  },
+  {
+    "word": "equipment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪˈkwɪpmənt",
+    "meaning": "thiết bị",
+    "example": "Did you turn off the equipment?"
+  },
+  {
+    "word": "operate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɒpᵊreɪt",
+    "meaning": "vận hành",
+    "example": "The company needs to operate the new machine."
+  },
+  {
+    "word": "insufficient",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˌɪnsəˈfɪʃᵊnt",
+    "meaning": "không đủ",
+    "example": "insufficient funds for the project"
+  },
+  {
+    "word": "remotely",
+    "type": "adv",
+    "level": "B1",
+    "pronunciation": "rɪˈməʊtli",
+    "meaning": "từ xa",
+    "example": "I can work remotely during the pandemic."
+  },
+  {
+    "word": "incomplete",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˌɪnkəmˈpliːt",
+    "meaning": "chưa hoàn thành",
+    "example": "The report is still incomplete."
+  },
+  {
+    "word": "autonomous",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɔːˈtɒnəməs",
+    "meaning": "tự chủ",
+    "example": "an autonomous work team"
+  },
+  {
+    "word": "monitor",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "ˈmɒnɪtə",
+    "meaning": "giám sát",
+    "example": "Your doctor will monitor your blood pressure (huyết áp). He will regularly check your blood pressure."
+  },
+  {
+    "word": "paperwork",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈpeɪpəwɜːk",
+    "meaning": "thủ tục giấy tờ",
+    "example": "I've got a lot of paperwork to do, such as writing letters and reports."
+  },
+  {
+    "word": "degree",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "dɪˈɡriː",
+    "meaning": "mức độ",
+    "example": "assess the degree of risk"
+  },
+  {
+    "word": "objection",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əbˈʤɛkʃᵊn",
+    "meaning": "sự phản đối",
+    "example": "raise an objection to the proposal"
+  },
+  {
+    "word": "calculate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈkælkjəleɪt",
+    "meaning": "tính toán",
+    "example": "calculate project costs accurately"
+  },
+  {
+    "word": "pain",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "peɪn",
+    "meaning": "sự đau đớn",
+    "example": "report workplace pain"
+  },
+  {
+    "word": "apply",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈplaɪ",
+    "meaning": "nộp đơn",
+    "example": "The college graduate applied for three jobs and received three offers."
+  },
+  {
+    "word": "firm",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "fˈɝm",
+    "meaning": "vững chắc",
+    "example": "a firm commitment to quality"
+  },
+  {
+    "word": "worth",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "wɜːθ",
+    "meaning": "đáng giá",
+    "example": "a project worth investing in"
+  },
+  {
+    "word": "position",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "pəˈzɪʃᵊn",
+    "meaning": "tư thế",
+    "example": "Let me tilt your head to a more comfortable position for you"
+  },
+  {
+    "word": "laboratory",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ləˈbɒrətᵊri",
+    "meaning": "phòng thí nghiệm",
+    "example": "a research laboratory facility"
+  },
+  {
+    "word": "assist",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈsɪst",
+    "meaning": "hỗ trợ",
+    "example": "I'm happy to assist you with this project."
+  },
+  {
+    "word": "comfortable",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈkʌmfᵊtəbᵊl",
+    "meaning": "thoải mái",
+    "example": "It's a very comfortable chair."
+  },
+  {
+    "word": "pillow",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈpɪləʊ",
+    "meaning": "gối",
+    "example": "comfortable hotel room pillow"
+  },
+  {
+    "word": "productive",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "prəˈdʌktɪv",
+    "meaning": "năng suất",
+    "example": "We had a very productive meeting, a lot of problems were solved."
+  },
+  {
+    "word": "compliment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈkɒmplɪmənt",
+    "meaning": "lời khen ngợi",
+    "example": "The client gave me a nice compliment on my work."
+  },
+  {
+    "word": "assignment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈsaɪnmənt",
+    "meaning": "nhiệm vụ được giao",
+    "example": "Marie had a very important work last week. The boss gave her that assignment."
+  },
+  {
+    "word": "misinformation",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌmɪsˌɪnfəˈmeɪʃᵊn",
+    "meaning": "thông tin sai lệch",
+    "example": "correct any company misinformation"
+  },
+  {
+    "word": "predict",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "prɪˈdɪkt",
+    "meaning": "dự đoán",
+    "example": "I predicted this restaurant would become popuplar and I was right"
+  },
+  {
+    "word": "rebook",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˌriːˈbʊk",
+    "meaning": "đặt lại lịch",
+    "example": "rebook the client meeting"
+  },
+  {
+    "word": "satisfaction",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌsætɪsˈfækʃᵊn",
+    "meaning": "sự hài lòng",
+    "example": "The customers expressed their satisfaction with the service."
+  },
+  {
+    "word": "organizer",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɔːɡᵊnaɪzə",
+    "meaning": "người tổ chức",
+    "example": "the annual conference organizer"
+  },
+  {
+    "word": "informational",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˌɪnfəˈmeɪʃᵊnᵊl",
+    "meaning": "mang tính thông tin",
+    "example": "provide informational materials to clients"
+  },
+  {
+    "word": "doubt",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "daʊt",
+    "meaning": "nghi ngờ",
+    "example": "doubt the accuracy of the report"
+  },
+  {
+    "word": "agenda",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈʤɛndə",
+    "meaning": "chương trình nghị sự",
+    "example": "The agenda for the meeting includes several important topics."
+  },
+  {
+    "word": "inclement weather",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ɪnˈklɛmənt ˈwɛðə",
+    "meaning": "thời tiết khắc nghiệt",
+    "example": "postpone the event due to inclement weather"
+  },
+  {
+    "word": "alert",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈlɜːt",
+    "meaning": "sự báo động",
+    "example": "The fire alarm went off, causing an alert."
+  },
+  {
+    "word": "amazement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈmeɪzmənt",
+    "meaning": "sự kinh ngạc",
+    "example": "to the management's amazement"
+  },
+  {
+    "word": "rake",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɹˈeɪk",
+    "meaning": "thu về",
+    "example": "rake in substantial annual profits"
+  },
+  {
+    "word": "handle",
+    "type": "verb",
+    "level": "A1",
+    "pronunciation": "hˈændʌl",
+    "meaning": "xử lý",
+    "example": "Can you handle this client's complaint?"
+  },
+  {
+    "word": "climb",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "klaɪm",
+    "meaning": "tăng lên",
+    "example": "sales figures climb steadily"
+  },
+  {
+    "word": "transplant",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "trænˈsplɑːnt",
+    "meaning": "cấy ghép",
+    "example": "The surgery to transplant the organ was successful."
+  },
+  {
+    "word": "unload",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ʌnˈləʊd",
+    "meaning": "dỡ hàng",
+    "example": "quickly unload the new shipment"
+  },
+  {
+    "word": "automated",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈɔːtəmeɪtɪd",
+    "meaning": "tự động hóa",
+    "example": "The new system has an automated process for ordering supplies."
+  },
+  {
+    "word": "ceiling",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "ˈsiːlɪŋ",
+    "meaning": "trần nhà",
+    "example": "The lights are hanging from the ceiling above us."
+  },
+  {
+    "word": "machinery",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "məˈʃiːnᵊri",
+    "meaning": "máy móc",
+    "example": "new office machinery installation"
+  },
+  {
+    "word": "flyer",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈflaɪə",
+    "meaning": "tờ rơi",
+    "example": "I got a flyer about the new product launch."
+  },
+  {
+    "word": "varied",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈveərɪd",
+    "meaning": "đa dạng",
+    "example": "a varied range of products"
+  },
+  {
+    "word": "intersection",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪntəˈsɛkʃᵊn",
+    "meaning": "giao lộ",
+    "example": "There is a stop sign at the intersection."
+  },
+  {
+    "word": "flat rate",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "flæt reɪt",
+    "meaning": "mức giá cố định",
+    "example": "charge a flat rate for services"
+  },
+  {
+    "word": "patio",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈpætiəʊ",
+    "meaning": "sân hiên",
+    "example": "a spacious outdoor patio area"
+  },
+  {
+    "word": "outdoor",
+    "type": "adj",
+    "level": "A2",
+    "pronunciation": "ˈaʊtˌdɔː",
+    "meaning": "ngoài trời",
+    "example": "Would you like indoor or outdoor seating?"
+  },
+  {
+    "word": "covered",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "kˈʌvɝd",
+    "meaning": "có mái che",
+    "example": "a covered parking area"
+  },
+  {
+    "word": "performer",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pəˈfɔːmə",
+    "meaning": "người làm việc",
+    "example": "recognize the best company performer"
+  },
+  {
+    "word": "rug",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rʌɡ",
+    "meaning": "thảm trải sàn",
+    "example": "new office rug for lobby"
+  },
+  {
+    "word": "broadcast",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbrɔːdkɑːst",
+    "meaning": "chương trình phát sóng",
+    "example": "review the latest broadcast"
+  },
+  {
+    "word": "flowerpot",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈflaʊəpɒt",
+    "meaning": "chậu hoa",
+    "example": "decorative office flowerpot on desk"
+  }
+];
+
+const test9Vocabulary = [
+  {
+    "word": "pursue",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "pəˈsjuː",
+    "meaning": "theo đuổi",
+    "example": "He can now pursue his dream of becoming a painter (họa sĩ)."
+  },
+  {
+    "word": "decrease",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɪˈkriːs",
+    "meaning": "giảm bớt",
+    "example": "The company will decrease my salary (lương). In other words, the company will cut down on my salary."
+  },
+  {
+    "word": "procedure",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "prəˈsiːʤə",
+    "meaning": "quy trình",
+    "example": "The new procedure will be implemented next week."
+  },
+  {
+    "word": "eventually",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ɪvˈɛntʃʌwʌli",
+    "meaning": "cuối cùng",
+    "example": "eventually reach our business goals"
+  },
+  {
+    "word": "handbook",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈhændbʊk",
+    "meaning": "sổ tay hướng dẫn",
+    "example": "review the company policy handbook"
+  },
+  {
+    "word": "leftover",
+    "type": "adj",
+    "level": "A2",
+    "pronunciation": "ˈlɛftˈəʊvə",
+    "meaning": "còn thừa",
+    "example": "My mom told me to put leftover food in the refrigerator."
+  },
+  {
+    "word": "comprehensive",
+    "type": "adj",
+    "level": "B2",
+    "pronunciation": "ˌkɒmprɪˈhɛnsɪv",
+    "meaning": "toàn diện",
+    "example": "Our travel agent gave us a comprehensive travel package, including rail passes"
+  },
+  {
+    "word": "unnecessary",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ʌnˈnɛsəsɛri",
+    "meaning": "không cần thiết",
+    "example": "avoid unnecessary company expenses this quarter"
+  },
+  {
+    "word": "immediate",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɪˈmiːdiət",
+    "meaning": "ngay lập tức",
+    "example": "take immediate action on the report"
+  },
+  {
+    "word": "mixture",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈmɪksʧə",
+    "meaning": "hỗn hợp",
+    "example": "The chef added a mixture of spices to the dish."
+  },
+  {
+    "word": "publication",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˌpʌblɪˈkeɪʃᵊn",
+    "meaning": "ấn phẩm",
+    "example": "A publication is a printed work (as a book or magazine) made for sale or distribution (phân phối)."
+  },
+  {
+    "word": "watery",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈwɔːtᵊri",
+    "meaning": "loãng",
+    "example": "watery consistency of the product"
+  },
+  {
+    "word": "lane",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "leɪn",
+    "meaning": "làn đường",
+    "example": "construction in the right lane"
+  },
+  {
+    "word": "discarded",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "dɪskˈɑɹdɪd",
+    "meaning": "bị loại bỏ",
+    "example": "proper disposal of discarded equipment"
+  },
+  {
+    "word": "installation",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪnstəˈleɪʃᵊn",
+    "meaning": "việc cài đặt",
+    "example": "complete the software installation process"
+  },
+  {
+    "word": "shred",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ʃrɛd",
+    "meaning": "hủy bằng máy",
+    "example": "shred confidential company documents"
+  },
+  {
+    "word": "exercise",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɛksəsaɪz",
+    "meaning": "bài tập",
+    "example": "The employees do exercises every morning."
+  },
+  {
+    "word": "intrigued",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɪnˈtriːɡd",
+    "meaning": "bị thu hút",
+    "example": "employees were intrigued by the proposal"
+  },
+  {
+    "word": "form",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "fˈɔɹm",
+    "meaning": "biểu mẫu",
+    "example": "complete the required company form"
+  },
+  {
+    "word": "decision",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "dɪˈsɪʒᵊn",
+    "meaning": "quyết định",
+    "example": "The manager made the final decision."
+  },
+  {
+    "word": "enrollment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪnˈrəʊlmənt",
+    "meaning": "sự đăng ký",
+    "example": "manage employee training enrollment numbers"
+  },
+  {
+    "word": "praise",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "preɪz",
+    "meaning": "khen ngợi",
+    "example": "praise employees for their efforts"
+  },
+  {
+    "word": "register",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈrɛʤɪstə",
+    "meaning": "sổ đăng ký",
+    "example": "According to the register, more than 250 people attended the afternoon seminar"
+  },
+  {
+    "word": "encouragement",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɪnˈkʌrɪʤmənt",
+    "meaning": "sự khuyến khích",
+    "example": "Let me offer you some encouragement about your crooked teeth"
+  },
+  {
+    "word": "exclusive",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ɪkˈskluːsɪv",
+    "meaning": "độc quyền",
+    "example": "The company has an exclusive contract with the supplier."
+  },
+  {
+    "word": "intensive",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɪntˈɛnsɪv",
+    "meaning": "chuyên sâu",
+    "example": "intensive training program for employees"
+  },
+  {
+    "word": "belongings",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "bɪˈlɒŋɪŋz",
+    "meaning": "đồ dùng cá nhân",
+    "example": "Some of my belongings are a book, a wallet, a headset, a pair of sunglasses and a tablet."
+  },
+  {
+    "word": "opening",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈoʊpʌnɪŋ",
+    "meaning": "vị trí tuyển dụng",
+    "example": "current job opening for manager"
+  },
+  {
+    "word": "obtain",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əbˈteɪn",
+    "meaning": "có được",
+    "example": "We need to obtain the necessary documents."
+  },
+  {
+    "word": "retire",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈtaɪə",
+    "meaning": "nghỉ hưu",
+    "example": "plan to retire next year"
+  },
+  {
+    "word": "refer",
+    "type": "verb",
+    "level": "B2",
+    "pronunciation": "rɪˈfɜː",
+    "meaning": "nhắc đến",
+    "example": "As soon as Agnes referred to the failed treatment, everyone's mood soured"
+  },
+  {
+    "word": "publish",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈpʌblɪʃ",
+    "meaning": "xuất bản",
+    "example": "The magazine will publish the article next month."
+  },
+  {
+    "word": "promotion",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "prəˈməʊʃᵊn",
+    "meaning": "sự thăng chức",
+    "example": "Who received the promotion to department director?"
+  },
+  {
+    "word": "reassign",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˌriːəˈsaɪn",
+    "meaning": "phân công lại",
+    "example": "reassign employees to new tasks"
+  },
+  {
+    "word": "sturdy",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈstɜːdi",
+    "meaning": "chắc chắn",
+    "example": "a sturdy office desk"
+  },
+  {
+    "word": "inadequate",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɪˈnædɪkwət",
+    "meaning": "không đầy đủ",
+    "example": "inadequate training for employees"
+  },
+  {
+    "word": "admission",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ədˈmɪʃᵊn",
+    "meaning": "quyền vào cửa",
+    "example": "Admission to the museum is free. That means you do n't have to pay money to enter the museum."
+  },
+  {
+    "word": "attractive",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "əˈtræktɪv",
+    "meaning": "hấp dẫn",
+    "example": "an attractive job offer"
+  },
+  {
+    "word": "ongoing",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˌɒŋˈɡəʊɪŋ",
+    "meaning": "đang diễn ra",
+    "example": "The company is dealing with an ongoing project."
+  },
+  {
+    "word": "attendance",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈtɛndᵊns",
+    "meaning": "sự tham dự",
+    "example": "Good attendance is important for your job performance."
+  },
+  {
+    "word": "sustainable",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "səˈsteɪnəbᵊl",
+    "meaning": "bền vững",
+    "example": "We need a sustainable business model for the future."
+  },
+  {
+    "word": "cleanliness",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈklɛnlɪnəs",
+    "meaning": "sự sạch sẽ",
+    "example": "maintain office cleanliness standards"
+  },
+  {
+    "word": "method",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈmɛθəd",
+    "meaning": "phương pháp",
+    "example": "What is the best method to solve this problem?"
+  },
+  {
+    "word": "consideration",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kənˌsɪdəˈreɪʃᵊn",
+    "meaning": "yếu tố cần xem xét",
+    "example": "important consideration for the project"
+  },
+  {
+    "word": "measure",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈmɛʒə",
+    "meaning": "đo lường",
+    "example": "Can you measure the length of the table?"
+  },
+  {
+    "word": "sourcing",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈsɔːsɪŋ",
+    "meaning": "tìm nguồn cung ứng",
+    "example": "strategic sourcing of raw materials"
+  },
+  {
+    "word": "intend",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪnˈtɛnd",
+    "meaning": "dự định",
+    "example": "Do you intend to return the car to this location or to another location?"
+  },
+  {
+    "word": "sanitize",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈsænɪtaɪz",
+    "meaning": "khử trùng",
+    "example": "sanitize all shared office equipment"
+  },
+  {
+    "word": "recipe",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈrɛsɪpi",
+    "meaning": "công thức",
+    "example": "Here's a copy of the recipe."
+  },
+  {
+    "word": "previously",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "pɹˈiviʌsli",
+    "meaning": "trước đây",
+    "example": "previously discussed project details"
+  },
+  {
+    "word": "combine",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "kəmˈbaɪn",
+    "meaning": "kết hợp",
+    "example": "combine two departments effectively"
+  },
+  {
+    "word": "nutrition",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "njuːˈtrɪʃᵊn",
+    "meaning": "dinh dưỡng",
+    "example": "A balanced diet provides good nutrition."
+  },
+  {
+    "word": "inspiration",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌɪnspɪˈreɪʃᵊn",
+    "meaning": "nguồn cảm hứng",
+    "example": "His work is an inspiration to the marketing department."
+  },
+  {
+    "word": "personalized",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "pˈɝsʌnʌlˌaɪzd",
+    "meaning": "cá nhân hóa",
+    "example": "personalized customer service experience"
+  },
+  {
+    "word": "contemporary",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "kʌntˈɛmpɝˌɛɹi",
+    "meaning": "hiện đại",
+    "example": "contemporary business management practices"
+  },
+  {
+    "word": "treatment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈtriːtmənt",
+    "meaning": "sự đối xử",
+    "example": "ensure fair employee treatment"
+  },
+  {
+    "word": "unusual",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ʌnˈjuːʒuəl",
+    "meaning": "bất thường",
+    "example": "There was an unusual delay in the delivery of our order."
+  },
+  {
+    "word": "question",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈkwɛsʧən",
+    "meaning": "nghi ngờ",
+    "example": "question a company decision"
+  },
+  {
+    "word": "traditional",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "trəˈdɪʃᵊnᵊl",
+    "meaning": "truyền thống",
+    "example": "follow traditional business methods"
+  },
+  {
+    "word": "athletic",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "æθˈlɛtɪk",
+    "meaning": "thể thao",
+    "example": "promote company athletic activities"
+  },
+  {
+    "word": "retrieve",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈtriːv",
+    "meaning": "lấy lại",
+    "example": "Can you please retrieve the file I left on the desk?"
+  },
+  {
+    "word": "pass",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pˈæs",
+    "meaning": "thẻ ra vào",
+    "example": "obtain an employee access pass"
+  },
+  {
+    "word": "relevant",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ɹˈɛlʌvʌnt",
+    "meaning": "có liên quan",
+    "example": "provide relevant business information"
+  },
+  {
+    "word": "purchase",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "pˈɝtʃʌs",
+    "meaning": "mua",
+    "example": "purchase new office equipment"
+  },
+  {
+    "word": "availability",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˌveɪləˈbɪləti",
+    "meaning": "tình trạng sẵn có",
+    "example": "check product availability for customers"
+  },
+  {
+    "word": "damaged",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈdæmɪʤd",
+    "meaning": "bị hư hại",
+    "example": "report damaged office equipment"
+  },
+  {
+    "word": "limited",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ˈlɪmɪtɪd",
+    "meaning": "bị giới hạn",
+    "example": "We have limited time. In other words, we do n't have much time."
+  },
+  {
+    "word": "payroll",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈpeɪrəʊl",
+    "meaning": "bảng lương",
+    "example": "process the monthly payroll"
+  },
+  {
+    "word": "spokesperson",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈspəʊksˌpɜːsᵊn",
+    "meaning": "người phát ngôn",
+    "example": "appoint a new company spokesperson"
+  },
+  {
+    "word": "select",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "sɪˈlɛkt",
+    "meaning": "tuyển chọn",
+    "example": "The winners were a select group"
+  },
+  {
+    "word": "presence",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈprɛzᵊns",
+    "meaning": "sự hiện diện",
+    "example": "The presence of our CEO at the meeting is important."
+  },
+  {
+    "word": "grocery",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɡrəʊsᵊri",
+    "meaning": "hàng tạp hóa",
+    "example": "order office groceries online"
+  },
+  {
+    "word": "confident",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈkɒnfɪdᵊnt",
+    "meaning": "tự tin",
+    "example": "feel confident about the project"
+  },
+  {
+    "word": "dentist",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈdɛntɪst",
+    "meaning": "nha sĩ",
+    "example": "schedule an appointment with the dentist"
+  },
+  {
+    "word": "adopt",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈdɒpt",
+    "meaning": "áp dụng",
+    "example": "We will adopt a new method for teaching kids. We will start using it next month."
+  },
+  {
+    "word": "frame",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "freɪm",
+    "meaning": "khung",
+    "example": "a sturdy office picture frame"
+  },
+  {
+    "word": "acquire",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈkwaɪə",
+    "meaning": "thu được",
+    "example": "The company plans to acquire a new competitor."
+  },
+  {
+    "word": "bin",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "bɪn",
+    "meaning": "thùng rác",
+    "example": "empty the office waste bin"
+  },
+  {
+    "word": "morale",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "məˈrɑːl",
+    "meaning": "tinh thần",
+    "example": "boost employee morale"
+  },
+  {
+    "word": "shade",
+    "type": "noun",
+    "level": "A2",
+    "pronunciation": "ʃeɪd",
+    "meaning": "bóng râm",
+    "example": "An umbrella has been opened to provide shade."
+  }
+];
+
+const test10Vocabulary = [
+  {
+    "word": "recipient",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈsɪpiənt",
+    "meaning": "người nhận",
+    "example": "The package was delivered to the right recipient."
+  },
+  {
+    "word": "cause",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "kɔːz",
+    "meaning": "gây ra",
+    "example": "cause a delay in the project"
+  },
+  {
+    "word": "inappropriate",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˌɪnəˈprəʊpriət",
+    "meaning": "không phù hợp",
+    "example": "inappropriate behavior at the office"
+  },
+  {
+    "word": "alternate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɒltəneɪt",
+    "meaning": "luân phiên",
+    "example": "The company will alternate between two suppliers."
+  },
+  {
+    "word": "informal",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ɪnˈfɔːmᵊl",
+    "meaning": "không chính thức",
+    "example": "We had an informal meeting yesterday."
+  },
+  {
+    "word": "correction",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəˈrɛkʃᵊn",
+    "meaning": "sự sửa đổi",
+    "example": "request a quick document correction"
+  },
+  {
+    "word": "trend",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "trɛnd",
+    "meaning": "xu hướng",
+    "example": "The clothing store tries to stay on top of all the new trends"
+  },
+  {
+    "word": "bypass",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbaɪpɑːs",
+    "meaning": "đường tránh",
+    "example": "a new bypass road project"
+  },
+  {
+    "word": "enter",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛntə",
+    "meaning": "tham gia",
+    "example": "enter the annual company competition"
+  },
+  {
+    "word": "passenger",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "pˈæsʌndʒɝ",
+    "meaning": "hành khách",
+    "example": "The passenger boarded the train on time."
+  },
+  {
+    "word": "talented",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "tˈælʌntʌd",
+    "meaning": "tài năng",
+    "example": "highly talented new employee"
+  },
+  {
+    "word": "negotiation",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "nəˌɡəʊʃiˈeɪʃᵊn",
+    "meaning": "sự đàm phán",
+    "example": "successful contract negotiation process"
+  },
+  {
+    "word": "showcase",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈʃəʊkeɪs",
+    "meaning": "trưng bày",
+    "example": "Let's showcase our new products to customers."
+  },
+  {
+    "word": "anticipate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ænˈtɪsɪpeɪt",
+    "meaning": "dự đoán",
+    "example": "We need to anticipate any potential problems before they arise."
+  },
+  {
+    "word": "remain",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "rɪˈmeɪn",
+    "meaning": "ở lại",
+    "example": "The manager will remain in the office."
+  },
+  {
+    "word": "durability",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˌdjʊərəˈbɪləti",
+    "meaning": "độ bền",
+    "example": "ensure product durability and quality"
+  },
+  {
+    "word": "assure",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əˈʃɔː",
+    "meaning": "cam đoan",
+    "example": "I can assure you that the product is of good quality."
+  },
+  {
+    "word": "walkway",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "wˈɔkwˌeɪ",
+    "meaning": "đường đi bộ",
+    "example": "Please use the walkway to reach the building."
+  },
+  {
+    "word": "fulfill",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "fʊlˈfɪl",
+    "meaning": "hoàn thành",
+    "example": "Her expectations were so high, we knew they would be hard to fulfill"
+  },
+  {
+    "word": "benefit",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbɛnɪfɪt",
+    "meaning": "chế độ phúc lợi",
+    "example": "offer competitive employee benefits"
+  },
+  {
+    "word": "virtually",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˈvɜːʧuəli",
+    "meaning": "trực tuyến",
+    "example": "virtually attend the company meeting"
+  },
+  {
+    "word": "describe",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɪˈskraɪb",
+    "meaning": "mô tả",
+    "example": "describe the project details clearly"
+  },
+  {
+    "word": "compartment",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəmˈpɑːtmənt",
+    "meaning": "ngăn chứa đồ",
+    "example": "place items in the compartment"
+  },
+  {
+    "word": "locate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "lˈoʊkˌeɪt",
+    "meaning": "tìm ra vị trí",
+    "example": "The manager needs to locate the missing documents."
+  },
+  {
+    "word": "overhead",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈəʊvəhɛd",
+    "meaning": "ở phía trên đầu",
+    "example": "use the overhead storage compartment"
+  },
+  {
+    "word": "boarding pass",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ˈbɔːdɪŋ pɑːs",
+    "meaning": "thẻ lên máy bay",
+    "example": "present your boarding pass for flight"
+  },
+  {
+    "word": "fasten",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈfɑːsᵊn",
+    "meaning": "thắt chặt",
+    "example": "fasten your seatbelt securely now"
+  },
+  {
+    "word": "accidentally",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˌæksʌdˈɛntʌli",
+    "meaning": "vô tình",
+    "example": "accidentally deleted the important file"
+  },
+  {
+    "word": "takeoff",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈteɪkɒf",
+    "meaning": "sự cất cánh",
+    "example": "scheduled takeoff time for flights"
+  },
+  {
+    "word": "custom",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈkʌstəm",
+    "meaning": "được thiết kế riêng",
+    "example": "custom service for all clients"
+  },
+  {
+    "word": "status",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈsteɪtəs",
+    "meaning": "trạng thái",
+    "example": "Her high status in the company is impressive."
+  },
+  {
+    "word": "fade",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "feɪd",
+    "meaning": "phai màu",
+    "example": "product colors fade quickly"
+  },
+  {
+    "word": "identity",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "aɪˈdɛntəti",
+    "meaning": "danh tính",
+    "example": "The company protects the employees ' identity."
+  },
+  {
+    "word": "craft",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kɹˈæft",
+    "meaning": "đồ thủ công",
+    "example": "produce high quality craft items"
+  },
+  {
+    "word": "distance",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈdɪstᵊns",
+    "meaning": "khoảng cách",
+    "example": "reduce the travel distance"
+  },
+  {
+    "word": "private",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈpraɪvət",
+    "meaning": "riêng tư",
+    "example": "discuss private client details"
+  },
+  {
+    "word": "factor",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfæktə",
+    "meaning": "nhân tố",
+    "example": "Could my cat be a factor contributing to my asthma?"
+  },
+  {
+    "word": "retail",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈriːteɪl",
+    "meaning": "bán lẻ",
+    "example": "manage a retail business operation"
+  },
+  {
+    "word": "direct",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "daɪˈrɛkt",
+    "meaning": "chỉ đường",
+    "example": "direct clients to the office"
+  },
+  {
+    "word": "outdoors",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˈaʊtdˈɔɹz",
+    "meaning": "ngoài trời",
+    "example": "conduct business meetings outdoors"
+  },
+  {
+    "word": "enable",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ɪˈneɪbᵊl",
+    "meaning": "cho phép",
+    "example": "enable faster project completion"
+  },
+  {
+    "word": "indoors",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˌɪnˈdɔːz",
+    "meaning": "trong nhà",
+    "example": "conduct all training indoors"
+  },
+  {
+    "word": "grain",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ɡreɪn",
+    "meaning": "ngũ cốc",
+    "example": "export large quantities of grain"
+  },
+  {
+    "word": "luncheon",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈlʌnʧən",
+    "meaning": "bữa tiệc trưa",
+    "example": "Let's have a quick luncheon together."
+  },
+  {
+    "word": "hands on",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "hændz ɒn",
+    "meaning": "thực hành trực tiếp",
+    "example": "hands on training session"
+  },
+  {
+    "word": "bookkeeping",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbʊkˌkiːpɪŋ",
+    "meaning": "việc ghi sổ kế toán",
+    "example": "maintain accurate company bookkeeping records"
+  },
+  {
+    "word": "feed",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "fiːd",
+    "meaning": "nguồn cấp dữ liệu",
+    "example": "data feed for the system"
+  },
+  {
+    "word": "technical",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈtɛknɪkᵊl",
+    "meaning": "chuyên môn kỹ thuật",
+    "example": "technical skills for the job"
+  },
+  {
+    "word": "harvest",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈhɑːvɪst",
+    "meaning": "thu hoạch",
+    "example": "The farmers will harvest the crops next month."
+  },
+  {
+    "word": "inspiring",
+    "type": "adj",
+    "level": "B1",
+    "pronunciation": "ɪnˈspaɪərɪŋ",
+    "meaning": "truyền cảm hứng",
+    "example": "The CEO's speech was really inspiring."
+  },
+  {
+    "word": "decorative",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈdɛkᵊrətɪv",
+    "meaning": "để trang trí",
+    "example": "select decorative office items"
+  },
+  {
+    "word": "keynote speech",
+    "type": "noun phrase",
+    "level": "B1",
+    "pronunciation": "ˈkiːnəʊt spiːʧ",
+    "meaning": "bài phát biểu chủ đạo",
+    "example": "The CEO delivered a keynote speech at the conference."
+  },
+  {
+    "word": "completion",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kəmˈpliːʃᵊn",
+    "meaning": "sự hoàn thành",
+    "example": "ensure project completion date"
+  },
+  {
+    "word": "pharmacy",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈfɑːməsi",
+    "meaning": "hiệu thuốc",
+    "example": "visit the office pharmacy"
+  },
+  {
+    "word": "mark",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "mɑːk",
+    "meaning": "đánh dấu",
+    "example": "The company needs to mark their products to prevent counterfeiting."
+  },
+  {
+    "word": "result",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "rɪˈzʌlt",
+    "meaning": "kết quả",
+    "example": "The scientific results prove that the new procedure is not significantly safer than the traditional one"
+  },
+  {
+    "word": "observe",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "əbˈzɜːv",
+    "meaning": "kỷ niệm",
+    "example": "observe the company anniversary"
+  },
+  {
+    "word": "advanced",
+    "type": "adj",
+    "level": "B2",
+    "pronunciation": "ədˈvɑːnst",
+    "meaning": "tiên tiến",
+    "example": "Since the hotel installed an advanced computer system, all operations have been functioning more smoothly"
+  },
+  {
+    "word": "arrangement",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "əˈreɪnʤmənt",
+    "meaning": "sự sắp xếp",
+    "example": "The travel arrangements were taken care of by Sara, Mr. Billing's capable assistant"
+  },
+  {
+    "word": "edit",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈɛdɪt",
+    "meaning": "biên tập",
+    "example": "edit the final report document"
+  },
+  {
+    "word": "getaway",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈɡɛtəweɪ",
+    "meaning": "chuyến đi nghỉ ngắn",
+    "example": "plan a short weekend getaway"
+  },
+  {
+    "word": "sales",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "seɪlz",
+    "meaning": "doanh số",
+    "example": "increase company's annual sales"
+  },
+  {
+    "word": "drawing",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "dɹˈɔɪŋ",
+    "meaning": "sự bốc thăm",
+    "example": "attend the annual prize drawing"
+  },
+  {
+    "word": "lightweight",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "lˈaɪtwˈeɪt",
+    "meaning": "nhẹ",
+    "example": "a lightweight design for easy transport"
+  },
+  {
+    "word": "donation",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "dəʊˈneɪʃᵊn",
+    "meaning": "khoản quyên góp",
+    "example": "make a generous charity donation"
+  },
+  {
+    "word": "cuisine",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "kwɪˈziːn",
+    "meaning": "ẩm thực",
+    "example": "catering service offers diverse local cuisine"
+  },
+  {
+    "word": "raffle",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈræfᵊl",
+    "meaning": "xổ số từ thiện",
+    "example": "annual company charity raffle event"
+  },
+  {
+    "word": "downtown",
+    "type": "adverb",
+    "level": "B1",
+    "pronunciation": "ˈdaʊntaʊn",
+    "meaning": "ở trung tâm thành phố",
+    "example": "our main office is located downtown"
+  },
+  {
+    "word": "go toward",
+    "type": "phrasal verb",
+    "level": "B1",
+    "pronunciation": "ɡəʊ təˈwɔːd",
+    "meaning": "được dùng cho",
+    "example": "profits go toward employee training programs"
+  },
+  {
+    "word": "shore",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ʃɔː",
+    "meaning": "bờ biển",
+    "example": "coastal development project near the shore"
+  },
+  {
+    "word": "proceeds",
+    "type": "noun",
+    "level": "B2",
+    "pronunciation": "ˈprəʊsiːdz",
+    "meaning": "tiền thu được",
+    "example": "All the proceeds from the sale of the book will go to charity."
+  },
+  {
+    "word": "dock",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "dɒk",
+    "meaning": "cập bến",
+    "example": "dock the cargo ship safely"
+  },
+  {
+    "word": "radius",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈreɪdiəs",
+    "meaning": "bán kính",
+    "example": "within a five mile delivery radius"
+  },
+  {
+    "word": "tow",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "təʊ",
+    "meaning": "kéo",
+    "example": "tow a broken company vehicle"
+  },
+  {
+    "word": "separate",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "ˈsɛpᵊrət",
+    "meaning": "phân tách",
+    "example": "We need to separate the documents."
+  },
+  {
+    "word": "hand",
+    "type": "noun",
+    "level": "A1",
+    "pronunciation": "hænd",
+    "meaning": "bàn tay",
+    "example": "Can you lend me a hand with this?"
+  },
+  {
+    "word": "sterile",
+    "type": "adjective",
+    "level": "B1",
+    "pronunciation": "ˈstɛraɪl",
+    "meaning": "vô trùng",
+    "example": "ensure sterile laboratory conditions"
+  },
+  {
+    "word": "stroll",
+    "type": "verb",
+    "level": "B1",
+    "pronunciation": "strəʊl",
+    "meaning": "đi dạo",
+    "example": "stroll through the company garden"
+  },
+  {
+    "word": "attendant",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "əˈtɛndᵊnt",
+    "meaning": "nhân viên phục vụ",
+    "example": "ask the helpful event attendant"
+  },
+  {
+    "word": "bucket",
+    "type": "noun",
+    "level": "B1",
+    "pronunciation": "ˈbʌkɪt",
+    "meaning": "cái xô",
+    "example": "fill the office cleaning bucket"
+  }
+];
+
+const vocabularyDecks = { test1: test1Vocabulary, test2: test2Vocabulary, test3: test3Vocabulary, test4: test4Vocabulary, test5: test5Vocabulary, test6: test6Vocabulary, test7: test7Vocabulary, test8: test8Vocabulary, test9: test9Vocabulary, test10: test10Vocabulary };

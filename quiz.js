@@ -1,0 +1,165 @@
+"use strict";
+
+const quizDialog = document.querySelector("#quiz");
+const quizOpen = document.querySelector("#quiz-open");
+const quizDeck = document.querySelector("#quiz-deck");
+const quizSetup = document.querySelector("#quiz-setup");
+const quizQuestion = document.querySelector("#quiz-question");
+const quizResult = document.querySelector("#quiz-result");
+const quizResultTitle = document.querySelector("#quiz-result-title");
+const quizPosition = document.querySelector("#quiz-position");
+const quizLiveScore = document.querySelector("#quiz-live-score");
+const quizInstruction = document.querySelector("#quiz-instruction");
+const quizPrompt = document.querySelector("#quiz-prompt");
+const quizOptions = document.querySelector("#quiz-options");
+const quizFeedback = document.querySelector("#quiz-feedback");
+const quizNext = document.querySelector("#quiz-next");
+const quizFinalScore = document.querySelector("#quiz-final-score");
+const quizError = document.querySelector("#quiz-error");
+const quizModes = [...quizDialog.querySelectorAll("[data-quiz-mode]")];
+const quizLength = 10;
+let quizSession;
+
+function shuffled(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const other = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[other]] = [copy[other], copy[i]];
+  }
+  return copy;
+}
+
+function blankExample(entry) {
+  const word = entry.word.replace(/[.*+?^$(){}|[\]\\]/g, "\\$&");
+  const match = new RegExp(`(?<![\\p{L}\\p{N}])${word}(?![\\p{L}\\p{N}])`, "giu");
+  if (!match.test(entry.example)) return null;
+  return entry.example.replace(match, "____");
+}
+
+function quizType(type) {
+  return ({ adjective: "adj", adverb: "adv", "adj phrase": "adj", "verb phrase": "verb", "phrasal verb": "verb" })[type] ?? type;
+}
+
+function makeQuestion(entry, deck, mode) {
+  const field = mode === "meaning" ? "meaning" : "word";
+  const answer = entry[field];
+  const sameType = quizType(entry.type);
+  const candidates = shuffled(deck);
+  const options = new Map([[answer.normalize("NFC").toLowerCase(), answer]]);
+  // Prefer similar word types while keeping answer labels unique.
+  for (const candidate of [...candidates.filter((item) => quizType(item.type) === sameType), ...candidates]) {
+    const text = candidate[field];
+    const key = text.normalize("NFC").toLowerCase();
+    if (!options.has(key)) options.set(key, text);
+    if (options.size === 4) break;
+  }
+  return {
+    prompt: mode === "meaning" ? entry.word : blankExample(entry),
+    answer,
+    entry,
+    options: shuffled(options.values()),
+  };
+}
+
+function showQuizView(view) {
+  for (const section of [quizSetup, quizQuestion, quizResult]) section.hidden = section !== view;
+}
+
+function showQuizSetup() {
+  showQuizView(quizSetup);
+  quizError.hidden = true;
+  quizModes[0].focus();
+}
+
+function startQuiz(mode) {
+  const deck = vocabularyDecks[deckSelect.value];
+  const pool = mode === "meaning" ? deck : deck.filter((entry) => blankExample(entry) !== null);
+  const questions = shuffled(pool).slice(0, quizLength).map((entry) => makeQuestion(entry, deck, mode));
+  if (!questions.length || questions.some((question) => question.options.length !== 4)) {
+    showQuizSetup();
+    quizError.textContent = "Bộ này chưa đủ từ để tạo câu hỏi.";
+    quizError.hidden = false;
+    return;
+  }
+  quizSession = { mode, questions, index: 0, correct: 0, answered: false };
+  showQuizView(quizQuestion);
+  renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+  const { index, questions, mode } = quizSession;
+  const question = questions[index];
+  quizSession.answered = false;
+  quizPosition.textContent = `Câu ${index + 1} / ${questions.length}`;
+  quizLiveScore.textContent = `Đúng ${quizSession.correct}`;
+  quizInstruction.textContent = mode === "meaning" ? "Từ sau có nghĩa là gì?" : "Chọn từ điền vào chỗ trống.";
+  quizPrompt.textContent = question.prompt;
+  quizPrompt.classList.toggle("quiz-cloze", mode === "cloze");
+  quizNext.hidden = true;
+  quizFeedback.hidden = true;
+  quizFeedback.textContent = "";
+
+  quizOptions.replaceChildren(...question.options.map((option, index) => {
+    const button = document.createElement("button");
+    const letter = document.createElement("span");
+    const label = document.createElement("span");
+    button.type = "button";
+    button.className = "quiz-option";
+    letter.className = "quiz-letter";
+    letter.textContent = "ABCD"[index];
+    label.textContent = option;
+    if (mode === "cloze") label.lang = "en";
+    button.append(letter, label);
+    button.addEventListener("click", () => answerQuiz(question, option, index));
+    return button;
+  }));
+  quizPrompt.focus();
+}
+
+function answerQuiz(question, option, index) {
+  if (quizSession.answered) return;
+  quizSession.answered = true;
+  const correct = option === question.answer;
+  if (correct) quizSession.correct++;
+  for (const [number, button] of [...quizOptions.children].entries()) {
+    button.disabled = true;
+    if (question.options[number] === question.answer) button.dataset.result = "correct";
+    else if (number === index) button.dataset.result = "wrong";
+  }
+  quizLiveScore.textContent = `Đúng ${quizSession.correct}`;
+  const feedback = document.createElement("strong");
+  feedback.textContent = correct ? "Chính xác!" : `Đáp án đúng: ${question.answer}`;
+  quizFeedback.dataset.result = correct ? "correct" : "wrong";
+  quizFeedback.replaceChildren(feedback);
+  if (quizSession.mode === "cloze") {
+    const example = document.createElement("p");
+    example.lang = "en";
+    example.textContent = question.entry.example;
+    quizFeedback.append(example);
+  }
+  quizFeedback.hidden = false;
+  quizNext.textContent = quizSession.index === quizSession.questions.length - 1 ? "Xem kết quả" : "Tiếp theo";
+  quizNext.hidden = false;
+  quizNext.focus();
+}
+
+quizOpen.addEventListener("click", () => {
+  quizSession = undefined;
+  quizDeck.textContent = deckSelect.selectedOptions[0].textContent;
+  if (!quizDialog.open) quizDialog.showModal();
+  showQuizSetup();
+});
+for (const button of quizModes) button.addEventListener("click", () => startQuiz(button.dataset.quizMode));
+quizNext.addEventListener("click", () => {
+  if (!quizSession?.answered || quizSession.index >= quizSession.questions.length) return;
+  quizSession.index++;
+  if (quizSession.index < quizSession.questions.length) {
+    renderQuizQuestion();
+    return;
+  }
+  showQuizView(quizResult);
+  quizFinalScore.textContent = `${quizSession.correct} / ${quizSession.questions.length} câu đúng`;
+  quizResultTitle.focus();
+});
+document.querySelector("#quiz-retry").addEventListener("click", () => startQuiz(quizSession.mode));
+document.querySelector("#quiz-change-mode").addEventListener("click", showQuizSetup);
