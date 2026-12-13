@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2fb">
+  <title>Ôn tập ngữ pháp TOEIC</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="grammar.css">
+  <script defer src="grammar-data.js"></script>
+  <script defer src="grammar.js"></script>
+</head>
+<body>
+  <main class="grammar-page">
+    <nav class="section-nav" aria-label="Nội dung ôn tập">
+      <a href="index.html">Từ vựng</a>
+      <a href="grammar.html" aria-current="page">Ngữ pháp</a>
+    </nav>
+
+    <header class="page-header">
+      <h1>Ngữ pháp TOEIC</h1>
+      <div class="page-actions">
+        <button class="button" id="pdf-quiz" type="button" aria-haspopup="dialog">Bài tập PDF</button>
+        <button class="button button-next" id="mixed-quiz" type="button" aria-haspopup="dialog">Kiểm tra tổng hợp</button>
+      </div>
+    </header>
+
+    <div class="page-layout">
+      <aside class="page-sidebar content-panel list-panel grammar-topics" aria-labelledby="grammar-topics-title">
+        <div class="list-heading"><h2 id="grammar-topics-title">Chủ điểm</h2></div>
+        <ol id="grammar-topic-list"></ol>
+      </aside>
+
+      <article class="page-content content-panel grammar-lesson" aria-labelledby="grammar-title">
+        <header class="grammar-lesson-header">
+          <div>
+            <h2 id="grammar-title" tabindex="-1"></h2>
+            <p id="grammar-summary"></p>
+          </div>
+          <button class="button" id="chapter-quiz" type="button" aria-haspopup="dialog">Kiểm tra chương</button>
+        </header>
+        <div class="grammar-rules" id="grammar-rules"></div>
+      </article>
+    </div>
+    <noscript><p class="no-script">Hãy bật JavaScript để học và làm bài kiểm tra.</p></noscript>
+  </main>
+
+  <dialog class="quiz-dialog" id="grammar-quiz" aria-labelledby="grammar-quiz-title">
+    <header class="quiz-header">
+      <div>
+        <p class="quiz-deck" id="grammar-quiz-scope"></p>
+        <h2 id="grammar-quiz-title">Kiểm tra ngữ pháp</h2>
+      </div>
+      <form method="dialog">
+        <button class="quiz-close" type="submit" aria-label="Đóng bài kiểm tra">×</button>
+      </form>
+    </header>
+    <div class="quiz-body">
+      <section id="grammar-question" aria-labelledby="grammar-prompt">
+        <div class="quiz-status">
+          <span id="grammar-quiz-position"></span>
+          <span id="grammar-quiz-score"></span>
+        </div>
+        <h3 class="quiz-prompt quiz-compact-prompt" id="grammar-prompt" lang="en" tabindex="-1"></h3>
+        <div class="quiz-options" id="grammar-options" role="group" aria-label="Các đáp án"></div>
+        <div class="quiz-feedback" id="grammar-feedback" role="status" hidden>
+          <strong id="grammar-feedback-title"></strong>
+          <p id="grammar-explanation"></p>
+        </div>
+        <div class="quiz-actions">
+          <button class="button button-next" id="grammar-next" type="button" hidden>Tiếp theo</button>
+        </div>
+      </section>
+      <section id="grammar-result" aria-labelledby="grammar-result-title" hidden>
+        <h3 id="grammar-result-title" tabindex="-1">Kết quả</h3>
+        <p class="quiz-final-score" id="grammar-final-score"></p>
+        <div class="quiz-actions">
+          <button class="button" id="grammar-retry" type="button">Làm lại toàn bộ</button>
+          <button class="button button-next" id="grammar-retry-missed" type="button" hidden>Ôn lại câu sai</button>
+        </div>
+      </section>
+    </div>
+  </dialog>
+</body>
+</html>

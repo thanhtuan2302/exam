@@ -23,7 +23,7 @@ const quizModes = [...quizDialog.querySelectorAll("[data-quiz-mode]")];
 const quizInstructions = {
   meaning: "Từ sau có nghĩa là gì?",
   cloze: "Chọn từ điền vào chỗ trống.",
-  listening: "Bấm Nghe để phát hoặc nghe lại.",
+  listening: "",
 };
 let quizSession;
 
@@ -136,6 +136,7 @@ function renderQuizQuestion() {
   quizPosition.textContent = `Câu ${index + 1} / ${questions.length}`;
   quizLiveScore.textContent = `Đúng ${quizSession.correct}`;
   quizInstruction.textContent = quizInstructions[mode];
+  quizInstruction.hidden = !quizInstructions[mode];
   quizPrompt.textContent = question.prompt;
   quizPrompt.lang = isListening ? "vi" : "en";
   quizPrompt.classList.toggle("quiz-compact-prompt", mode !== "meaning");

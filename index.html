@@ -12,8 +12,12 @@
 </head>
 <body>
   <main id="top">
-    <header class="intro">
-      <h1>Học từ vựng TOEIC</h1>
+    <nav class="section-nav" aria-label="Nội dung ôn tập">
+      <a href="index.html" aria-current="page">Từ vựng</a>
+      <a href="grammar.html">Ngữ pháp</a>
+    </nav>
+    <header class="page-header">
+      <h1>Từ vựng TOEIC</h1>
       <div class="deck-overview">
         <div class="deck-field">
           <label for="deck-select">Bộ từ vựng</label>
@@ -37,8 +41,8 @@
       </div>
     </header>
 
-    <div class="study-layout">
-      <section class="study-panel" aria-labelledby="study-title" id="study-panel">
+    <div class="page-layout">
+      <section class="page-content content-panel study-panel" aria-labelledby="study-title" id="study-panel">
         <h2 class="visually-hidden" id="study-title">Thẻ từ vựng</h2>
         <div class="panel-top">
           <span id="position" class="position" aria-live="polite"></span>
@@ -53,11 +57,10 @@
               <button class="sound" id="sound" type="button" aria-label="Nghe phát âm"><i class="speaker" aria-hidden="true"></i><span class="sound-label">Nghe</span></button>
             </div>
             <p id="pronunciation" class="pronunciation" hidden></p>
-            <button class="reveal" id="reveal" type="button" aria-controls="answer" aria-expanded="false">Hiện nghĩa và ví dụ <span aria-hidden="true">↓</span></button>
+            <button class="reveal" id="reveal" type="button" aria-controls="answer" aria-expanded="false">Xem nghĩa và ví dụ <span aria-hidden="true">↓</span></button>
             <div class="answer" id="answer" hidden>
               <p id="meaning" class="meaning"></p>
               <div class="example-block">
-                <p class="example-label">Câu ví dụ</p>
                 <p id="example" class="example" lang="en"></p>
                 <button class="example-audio" id="example-audio" type="button"><i class="speaker" aria-hidden="true"></i> Nghe câu ví dụ</button>
                 <button class="translation-toggle" id="translation-toggle" type="button" aria-controls="translation" aria-expanded="false" hidden>Hiện bản dịch</button>
@@ -74,7 +77,7 @@
         <p class="notice" id="notice" role="status" hidden></p>
       </section>
 
-      <section class="list-panel" aria-labelledby="list-title">
+      <section class="page-sidebar content-panel list-panel" aria-labelledby="list-title">
         <div class="list-heading">
           <h2 id="list-title" tabindex="-1">Danh sách từ</h2>
           <span id="list-count" class="list-count"></span>
@@ -110,20 +113,11 @@
     </header>
     <div class="quiz-body">
       <section id="quiz-setup" aria-labelledby="quiz-setup-title">
-        <h3 id="quiz-setup-title">Chọn dạng câu hỏi</h3>
+        <h3 class="visually-hidden" id="quiz-setup-title">Dạng câu hỏi</h3>
         <div class="quiz-modes">
-          <button class="quiz-mode" type="button" data-quiz-mode="meaning">
-            <strong>Chọn nghĩa</strong>
-            <span>Chọn nghĩa tiếng Việt đúng của từ.</span>
-          </button>
-          <button class="quiz-mode" type="button" data-quiz-mode="cloze">
-            <strong>Điền từ</strong>
-            <span>Chọn từ tiếng Anh phù hợp với chỗ trống.</span>
-          </button>
-          <button class="quiz-mode" type="button" data-quiz-mode="listening">
-            <strong>Nghe và chọn từ</strong>
-            <span>Nghe phát âm rồi chọn từ bạn nghe được.</span>
-          </button>
+          <button class="quiz-mode" type="button" data-quiz-mode="meaning">Chọn nghĩa</button>
+          <button class="quiz-mode" type="button" data-quiz-mode="cloze">Điền từ</button>
+          <button class="quiz-mode" type="button" data-quiz-mode="listening">Nghe và chọn từ</button>
         </div>
         <p id="quiz-error" class="notice" role="status" hidden></p>
       </section>
@@ -133,7 +127,7 @@
           <span id="quiz-live-score"></span>
         </div>
         <p id="quiz-instruction" class="quiz-instruction"></p>
-        <h3 id="quiz-prompt" lang="en" tabindex="-1"></h3>
+        <h3 class="quiz-prompt" id="quiz-prompt" lang="en" tabindex="-1"></h3>
         <div class="quiz-audio" id="quiz-audio" hidden>
           <button class="button quiz-listen" id="quiz-listen" type="button"><i class="speaker" aria-hidden="true"></i> Nghe</button>
           <p class="notice" id="quiz-audio-notice" role="status" hidden></p>

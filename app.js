@@ -70,7 +70,7 @@ function normalize(text) {
 function setAnswerVisible(isVisible) {
   answer.hidden = !isVisible;
   reveal.setAttribute("aria-expanded", String(isVisible));
-  reveal.firstChild.textContent = isVisible ? "Ẩn nghĩa và ví dụ " : "Hiện nghĩa và ví dụ ";
+  reveal.firstChild.textContent = isVisible ? "Ẩn nghĩa và ví dụ " : "Xem nghĩa và ví dụ ";
   reveal.querySelector("span").textContent = isVisible ? "↑" : "↓";
   if (!isVisible) {
     if (audioPlayer?.getAttribute("src") === exampleAudioPath(deckSelect.value, vocabulary[currentIndex].word)) stopAudio();

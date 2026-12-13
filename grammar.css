@@ -1,0 +1,20 @@
+.grammar-topics ol { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.grammar-topic-button { font-size: 14px; }
+.grammar-lesson { overflow: hidden; }
+.grammar-lesson-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: clamp(15px, 3vw, 22px); border-bottom: 1px solid #e5d8f4; background: #f7f0ff; }
+#grammar-title { color: #392353; font-size: clamp(21px, 4vw, 28px); line-height: 1.25; scroll-margin-top: 16px; }
+#grammar-summary { margin-top: 6px; color: #594b66; font-size: 14px; line-height: 1.5; }
+.grammar-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: clamp(13px, 3vw, 20px); }
+.grammar-rule { min-width: 0; padding: 13px; border: 1px solid #e6def0; border-radius: 10px; background: #fefcff; }
+.grammar-rule h3 { margin-bottom: 7px; color: #422661; font-size: 16px; line-height: 1.32; }
+.grammar-formula { width: fit-content; padding: 4px 7px; border-radius: 5px; background: #fff0c9; color: #66471d; font-size: 13px; font-weight: 750; line-height: 1.5; }
+.grammar-rule-note { margin-top: 8px; color: #534860; font-size: 14px; line-height: 1.55; }
+.grammar-example { margin-top: 9px; padding: 7px 9px; border-left: 2px solid #79bfaa; border-radius: 0 6px 6px 0; background: #eaf7f1; color: #234e40; font-size: 14px; line-height: 1.48; }
+.grammar-example-translation { margin-top: 4px; color: #486458; font-size: 13px; }
+@media (max-width: 760px) {
+  .grammar-page .page-layout { grid-template-areas: "sidebar" "content"; }
+  .grammar-topics ol { grid-auto-flow: column; grid-auto-columns: max-content; overflow: auto; padding: 3px; }
+}
+@media (max-width: 590px) {
+  .grammar-rules { grid-template-columns: minmax(0, 1fr); }
+}
