@@ -50,7 +50,7 @@
             <p class="word-type" id="word-type"></p>
             <div class="word-line">
               <h3 id="word" lang="en" tabindex="-1"></h3>
-              <button class="sound" id="sound" type="button" aria-label="Nghe phát âm"><i class="speaker" aria-hidden="true"></i></button>
+              <button class="sound" id="sound" type="button" aria-label="Nghe phát âm"><i class="speaker" aria-hidden="true"></i><span class="sound-label">Nghe</span></button>
             </div>
             <p id="pronunciation" class="pronunciation" hidden></p>
             <button class="reveal" id="reveal" type="button" aria-controls="answer" aria-expanded="false">Hiện nghĩa và ví dụ <span aria-hidden="true">↓</span></button>
@@ -61,6 +61,7 @@
                 <p id="example" class="example" lang="en"></p>
                 <button class="translation-toggle" id="translation-toggle" type="button" aria-controls="translation" aria-expanded="false" hidden>Hiện bản dịch</button>
                 <p id="translation" class="translation" lang="vi" hidden></p>
+                <button class="translation-audio" id="translation-audio" type="button" hidden><i class="speaker" aria-hidden="true"></i> Nghe bản dịch</button>
               </div>
             </div>
           </div>
@@ -119,6 +120,10 @@
             <strong>Điền từ</strong>
             <span>Chọn từ tiếng Anh phù hợp với chỗ trống.</span>
           </button>
+          <button class="quiz-mode" type="button" data-quiz-mode="listening">
+            <strong>Nghe và chọn từ</strong>
+            <span>Nghe phát âm rồi chọn từ bạn nghe được.</span>
+          </button>
         </div>
         <p id="quiz-error" class="notice" role="status" hidden></p>
       </section>
@@ -129,6 +134,10 @@
         </div>
         <p id="quiz-instruction" class="quiz-instruction"></p>
         <h3 id="quiz-prompt" lang="en" tabindex="-1"></h3>
+        <div class="quiz-audio" id="quiz-audio" hidden>
+          <button class="button quiz-listen" id="quiz-listen" type="button"><i class="speaker" aria-hidden="true"></i> Nghe</button>
+          <p class="notice" id="quiz-audio-notice" role="status" hidden></p>
+        </div>
         <div id="quiz-options" class="quiz-options" role="group" aria-label="Các đáp án"></div>
         <div id="quiz-feedback" class="quiz-feedback" role="status" hidden></div>
         <div class="quiz-actions">

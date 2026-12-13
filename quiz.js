@@ -11,6 +11,9 @@ const quizPosition = document.querySelector("#quiz-position");
 const quizLiveScore = document.querySelector("#quiz-live-score");
 const quizInstruction = document.querySelector("#quiz-instruction");
 const quizPrompt = document.querySelector("#quiz-prompt");
+const quizAudio = document.querySelector("#quiz-audio");
+const quizListen = document.querySelector("#quiz-listen");
+const quizAudioNotice = document.querySelector("#quiz-audio-notice");
 const quizOptions = document.querySelector("#quiz-options");
 const quizFeedback = document.querySelector("#quiz-feedback");
 const quizNext = document.querySelector("#quiz-next");
@@ -18,6 +21,11 @@ const quizFinalScore = document.querySelector("#quiz-final-score");
 const quizError = document.querySelector("#quiz-error");
 const quizModes = [...quizDialog.querySelectorAll("[data-quiz-mode]")];
 const quizLength = 10;
+const quizInstructions = {
+  meaning: "Từ sau có nghĩa là gì?",
+  cloze: "Chọn từ điền vào chỗ trống.",
+  listening: "Bấm Nghe để phát hoặc nghe lại.",
+};
 let quizSession;
 
 function shuffled(items) {
@@ -54,7 +62,7 @@ function makeQuestion(entry, deck, mode) {
     if (options.size === 4) break;
   }
   return {
-    prompt: mode === "meaning" ? entry.word : blankExample(entry),
+    prompt: mode === "listening" ? "Từ nào vừa được đọc?" : mode === "meaning" ? entry.word : blankExample(entry),
     answer,
     entry,
     options: shuffled(options.values()),
@@ -62,6 +70,7 @@ function makeQuestion(entry, deck, mode) {
 }
 
 function showQuizView(view) {
+  stopAudio();
   for (const section of [quizSetup, quizQuestion, quizResult]) section.hidden = section !== view;
 }
 
@@ -73,7 +82,7 @@ function showQuizSetup() {
 
 function startQuiz(mode) {
   const deck = vocabularyDecks[deckSelect.value];
-  const pool = mode === "meaning" ? deck : deck.filter((entry) => blankExample(entry) !== null);
+  const pool = mode === "cloze" ? deck.filter((entry) => blankExample(entry) !== null) : deck;
   const questions = shuffled(pool).slice(0, quizLength).map((entry) => makeQuestion(entry, deck, mode));
   if (!questions.length || questions.some((question) => question.options.length !== 4)) {
     showQuizSetup();
@@ -89,12 +98,17 @@ function startQuiz(mode) {
 function renderQuizQuestion() {
   const { index, questions, mode } = quizSession;
   const question = questions[index];
+  const isListening = mode === "listening";
+  stopAudio();
   quizSession.answered = false;
   quizPosition.textContent = `Câu ${index + 1} / ${questions.length}`;
   quizLiveScore.textContent = `Đúng ${quizSession.correct}`;
-  quizInstruction.textContent = mode === "meaning" ? "Từ sau có nghĩa là gì?" : "Chọn từ điền vào chỗ trống.";
+  quizInstruction.textContent = quizInstructions[mode];
   quizPrompt.textContent = question.prompt;
-  quizPrompt.classList.toggle("quiz-cloze", mode === "cloze");
+  quizPrompt.lang = isListening ? "vi" : "en";
+  quizPrompt.classList.toggle("quiz-compact-prompt", mode !== "meaning");
+  quizAudio.hidden = !isListening;
+  quizAudioNotice.hidden = true;
   quizNext.hidden = true;
   quizFeedback.hidden = true;
   quizFeedback.textContent = "";
@@ -108,12 +122,12 @@ function renderQuizQuestion() {
     letter.className = "quiz-letter";
     letter.textContent = "ABCD"[index];
     label.textContent = option;
-    if (mode === "cloze") label.lang = "en";
+    if (mode !== "meaning") label.lang = "en";
     button.append(letter, label);
     button.addEventListener("click", () => answerQuiz(question, option, index));
     return button;
   }));
-  quizPrompt.focus();
+  (isListening ? quizListen : quizPrompt).focus();
 }
 
 function answerQuiz(question, option, index) {
@@ -128,7 +142,7 @@ function answerQuiz(question, option, index) {
   }
   quizLiveScore.textContent = `Đúng ${quizSession.correct}`;
   const feedback = document.createElement("strong");
-  feedback.textContent = correct ? "Chính xác!" : `Đáp án đúng: ${question.answer}`;
+  feedback.textContent = correct ? "Chính xác!" : quizSession.mode === "listening" ? "Chưa chính xác." : `Đáp án đúng: ${question.answer}`;
   quizFeedback.dataset.result = correct ? "correct" : "wrong";
   quizFeedback.replaceChildren(feedback);
   if (quizSession.mode === "cloze") {
@@ -136,6 +150,14 @@ function answerQuiz(question, option, index) {
     example.lang = "en";
     example.textContent = question.entry.example;
     quizFeedback.append(example);
+  }
+  if (quizSession.mode === "listening") {
+    const details = document.createElement("p");
+    const heardWord = document.createElement("span");
+    heardWord.lang = "en";
+    heardWord.textContent = question.entry.word;
+    details.append(heardWord, ` · ${question.entry.meaning}`);
+    quizFeedback.append(details);
   }
   quizFeedback.hidden = false;
   quizNext.textContent = quizSession.index === quizSession.questions.length - 1 ? "Xem kết quả" : "Tiếp theo";
@@ -148,6 +170,15 @@ quizOpen.addEventListener("click", () => {
   quizDeck.textContent = deckSelect.selectedOptions[0].textContent;
   if (!quizDialog.open) quizDialog.showModal();
   showQuizSetup();
+});
+quizDialog.addEventListener("close", stopAudio);
+quizListen.addEventListener("click", () => {
+  const { questions, index } = quizSession;
+  quizAudioNotice.hidden = true;
+  playAudio(pronunciationPath(questions[index].entry.word), (message) => {
+    quizAudioNotice.textContent = message;
+    quizAudioNotice.hidden = false;
+  });
 });
 for (const button of quizModes) button.addEventListener("click", () => startQuiz(button.dataset.quizMode));
 quizNext.addEventListener("click", () => {

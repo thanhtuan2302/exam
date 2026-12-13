@@ -9,6 +9,7 @@ const meaning = document.querySelector("#meaning");
 const example = document.querySelector("#example");
 const translation = document.querySelector("#translation");
 const translationToggle = document.querySelector("#translation-toggle");
+const translationAudioButton = document.querySelector("#translation-audio");
 const position = document.querySelector("#position");
 const reveal = document.querySelector("#reveal");
 const answer = document.querySelector("#answer");
@@ -71,7 +72,12 @@ function setAnswerVisible(isVisible) {
 }
 
 function setTranslationVisible(isVisible) {
+  if (!isVisible && !translation.hidden &&
+      audioPlayer?.getAttribute("src") === translationAudioPath(deckSelect.value, vocabulary[currentIndex].word)) {
+    stopAudio();
+  }
   translation.hidden = !isVisible;
+  translationAudioButton.hidden = !isVisible;
   translationToggle.setAttribute("aria-expanded", String(isVisible));
   translationToggle.textContent = isVisible ? "Ẩn bản dịch" : "Hiện bản dịch";
 }
@@ -85,7 +91,7 @@ function renderListSelection() {
 }
 
 function showWord(index) {
-  window.speechSynthesis?.cancel();
+  stopAudio();
   notice.hidden = true;
   currentIndex = index;
   const entry = vocabulary[index];
@@ -171,21 +177,41 @@ function showNotice(message) {
   notice.hidden = false;
 }
 
-function speakWord() {
-  if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-    showNotice("Trình duyệt này chưa hỗ trợ phát âm.");
-    return;
-  }
-  window.speechSynthesis.cancel();
-  const speech = new SpeechSynthesisUtterance(vocabulary[currentIndex].word);
-  speech.lang = "en-US";
-  speech.rate = 0.85;
-  speech.addEventListener("error", ({ error }) => {
-    if (error !== "canceled" && error !== "interrupted") {
-      showNotice("Không phát được âm thanh. Hãy kiểm tra giọng đọc tiếng Anh của trình duyệt.");
-    }
+let audioPlayer;
+let audioRequest = 0;
+
+function audioFilename(word) {
+  return word.normalize("NFC").toLowerCase()
+    .replace(/[^a-z0-9-]/gu, (letter) => `_${letter.codePointAt(0).toString(16)}_`);
+}
+
+function pronunciationPath(word) {
+  return `assets/audio/${audioFilename(word)}.wav`;
+}
+
+function translationAudioPath(deckId, word) {
+  return `assets/audio/vi/${deckId}/${audioFilename(word)}.wav`;
+}
+
+function stopAudio() {
+  audioRequest++;
+  audioPlayer?.pause();
+}
+
+function playAudio(source, reportError) {
+  stopAudio();
+  const request = audioRequest;
+  const player = audioPlayer ??= new Audio();
+  if (player.getAttribute("src") !== source) player.src = source;
+  else if (player.readyState > 0) player.currentTime = 0;
+  player.play().catch(() => {
+    if (request === audioRequest) reportError("Không tải được âm thanh. Hãy kiểm tra kết nối rồi bấm Nghe lại.");
   });
-  window.speechSynthesis.speak(speech);
+}
+
+function speakWord() {
+  notice.hidden = true;
+  playAudio(pronunciationPath(vocabulary[currentIndex].word), showNotice);
 }
 
 function moveCard(step) {
@@ -212,6 +238,10 @@ previous.addEventListener("click", () => moveCard(-1));
 next.addEventListener("click", () => moveCard(1));
 reveal.addEventListener("click", () => setAnswerVisible(answer.hidden));
 translationToggle.addEventListener("click", () => setTranslationVisible(translation.hidden));
+translationAudioButton.addEventListener("click", () => {
+  notice.hidden = true;
+  playAudio(translationAudioPath(deckSelect.value, vocabulary[currentIndex].word), showNotice);
+});
 sound.addEventListener("click", speakWord);
 deckSelect.addEventListener("change", showDeck);
 search.addEventListener("input", () => renderWordList());
