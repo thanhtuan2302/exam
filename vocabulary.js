@@ -37,7 +37,7 @@ const test2Vocabulary = [
   {
     "word": "decline",
     "type": "verb",
-    "meaning": "suy giảm",
+    "meaning": "từ chối",
     "example": "The company had to decline the project.",
     "translation": "Công ty buộc phải từ chối dự án."
   },
@@ -282,9 +282,9 @@ const test2Vocabulary = [
   {
     "word": "typically",
     "type": "adv",
-    "meaning": "điển hình",
+    "meaning": "thường, thông thường",
     "example": "Office expenses typically include such things as salaries, rent, and office supplies",
-    "translation": "Các chi phí văn phòng bao gồm tiêu biểu những thứ như là: tiền lương, tiền thuê và đồ dùng dự trữ văn phòng"
+    "translation": "Chi phí văn phòng thường bao gồm tiền lương, tiền thuê và văn phòng phẩm."
   },
   {
     "word": "instructor",
@@ -1170,9 +1170,9 @@ const test3Vocabulary = [
   {
     "word": "condition",
     "type": "noun",
-    "meaning": "điều kiện",
+    "meaning": "tình trạng",
     "example": "Except for some minor repairs, the building is in very good condition",
-    "translation": "Trừ một vài tu chữa nhỏ, tòa nhà đang ở trong tình trạng rất tốt"
+    "translation": "Ngoại trừ một vài chỗ cần sửa nhỏ, tòa nhà đang ở tình trạng rất tốt."
   },
   {
     "word": "medication",
@@ -2257,7 +2257,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɪnkʌm",
     "meaning": "thu nhập",
-    "example": "Her monthly income covers all her expenses."
+    "example": "Her monthly income covers all her expenses.",
+    "translation": "Thu nhập hằng tháng của cô ấy đủ trang trải mọi chi phí."
   },
   {
     "word": "bid",
@@ -2265,7 +2266,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "bɪd",
     "meaning": "hồ sơ dự thầu",
-    "example": "We need to submit our bid before the deadline."
+    "example": "We need to submit our bid before the deadline.",
+    "translation": "Chúng ta cần nộp hồ sơ dự thầu trước hạn chót."
   },
   {
     "word": "unique",
@@ -2273,7 +2275,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "juːˈniːk",
     "meaning": "độc đáo",
-    "example": "The company offers a unique service in the market."
+    "example": "The company offers a unique service in the market.",
+    "translation": "Công ty cung cấp một dịch vụ độc đáo trên thị trường."
   },
   {
     "word": "avoid",
@@ -2281,7 +2284,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈvɔɪd",
     "meaning": "tránh",
-    "example": "I try to avoid late deliveries."
+    "example": "I try to avoid late deliveries.",
+    "translation": "Tôi cố gắng tránh giao hàng trễ."
   },
   {
     "word": "applicant",
@@ -2289,7 +2293,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈæplɪkənt",
     "meaning": "người nộp đơn",
-    "example": "I interviewed an applicant this morning. I think he is suitable for the job."
+    "example": "I interviewed an applicant this morning. I think he is suitable for the job.",
+    "translation": "Sáng nay tôi đã phỏng vấn một ứng viên. Tôi nghĩ anh ấy phù hợp với công việc."
   },
   {
     "word": "miss",
@@ -2297,7 +2302,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "mɪs",
     "meaning": "bỏ lỡ",
-    "example": "miss an important meeting"
+    "example": "miss an important meeting",
+    "translation": "bỏ lỡ một cuộc họp quan trọng"
   },
   {
     "word": "qualified",
@@ -2305,7 +2311,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkwɒlɪfaɪd",
     "meaning": "đủ năng lực",
-    "example": "The company only hires qualified candidates."
+    "example": "The company only hires qualified candidates.",
+    "translation": "Công ty chỉ tuyển những ứng viên đủ năng lực."
   },
   {
     "word": "organization",
@@ -2313,7 +2320,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "ˌɔːɡᵊnaɪˈzeɪʃᵊn",
     "meaning": "tổ chức",
-    "example": "He requested a presentation on the summer sports program my organization is planning."
+    "example": "He requested a presentation on the summer sports program my organization is planning.",
+    "translation": "Anh ấy yêu cầu một bài thuyết trình về chương trình thể thao mùa hè mà tổ chức của tôi đang lên kế hoạch."
   },
   {
     "word": "lack",
@@ -2321,7 +2329,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "læk",
     "meaning": "sự thiếu hụt",
-    "example": "The company suffers from a lack of skilled workers."
+    "example": "The company suffers from a lack of skilled workers.",
+    "translation": "Công ty đang thiếu lao động có tay nghề."
   },
   {
     "word": "catch up",
@@ -2329,7 +2338,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "kæʧ ʌp",
     "meaning": "làm bù",
-    "example": "The dental assistant caught up on her paperwork in between patients"
+    "example": "The dental assistant caught up on her paperwork in between patients",
+    "translation": "Giữa các lượt khám, cô phụ tá nha khoa tranh thủ làm cho kịp phần giấy tờ còn tồn."
   },
   {
     "word": "outstanding",
@@ -2337,7 +2347,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "aʊtˈstændɪŋ",
     "meaning": "xuất sắc",
-    "example": "Her work on the project was outstanding."
+    "example": "Her work on the project was outstanding.",
+    "translation": "Cô ấy làm việc rất xuất sắc trong dự án này."
   },
   {
     "word": "highlight",
@@ -2345,7 +2356,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈhaɪlaɪt",
     "meaning": "nhấn mạnh",
-    "example": "highlight important project details"
+    "example": "highlight important project details",
+    "translation": "làm nổi bật các chi tiết quan trọng của dự án"
   },
   {
     "word": "founder",
@@ -2353,7 +2365,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfaʊndə",
     "meaning": "người sáng lập",
-    "example": "the original company founder"
+    "example": "the original company founder",
+    "translation": "người sáng lập ban đầu của công ty"
   },
   {
     "word": "associate",
@@ -2361,7 +2374,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈsəʊʃiət",
     "meaning": "cộng sự",
-    "example": "We are hiring some sales associates to help sell goods in our store."
+    "example": "We are hiring some sales associates to help sell goods in our store.",
+    "translation": "Chúng tôi đang tuyển một số nhân viên bán hàng để hỗ trợ bán hàng tại cửa hàng."
   },
   {
     "word": "popularity",
@@ -2369,7 +2383,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌpɒpjəˈlærəti",
     "meaning": "sự phổ biến",
-    "example": "increase product market popularity"
+    "example": "increase product market popularity",
+    "translation": "tăng mức độ phổ biến của sản phẩm trên thị trường"
   },
   {
     "word": "suggestion",
@@ -2377,7 +2392,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "səˈʤɛsʧᵊn",
     "meaning": "gợi ý",
-    "example": "Can I make a suggestion about what to order?"
+    "example": "Can I make a suggestion about what to order?",
+    "translation": "Tôi có thể gợi ý nên gọi món gì không?"
   },
   {
     "word": "focus",
@@ -2385,7 +2401,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfəʊkəs",
     "meaning": "trọng tâm",
-    "example": "the main focus of the meeting"
+    "example": "the main focus of the meeting",
+    "translation": "trọng tâm của cuộc họp"
   },
   {
     "word": "doubtful",
@@ -2393,7 +2410,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdaʊtfʊl",
     "meaning": "hoài nghi",
-    "example": "be doubtful about the outcome"
+    "example": "be doubtful about the outcome",
+    "translation": "nghi ngờ về kết quả"
   },
   {
     "word": "original",
@@ -2401,7 +2419,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈrɪʤᵊnᵊl",
     "meaning": "ban đầu",
-    "example": "the original project proposal"
+    "example": "the original project proposal",
+    "translation": "bản đề xuất dự án ban đầu"
   },
   {
     "word": "challenge",
@@ -2409,7 +2428,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈʧælɪnʤ",
     "meaning": "thử thách",
-    "example": "face a new business challenge"
+    "example": "face a new business challenge",
+    "translation": "đối mặt với một thách thức kinh doanh mới"
   },
   {
     "word": "a variety of",
@@ -2417,7 +2437,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ə vəˈraɪəti ɒv",
     "meaning": "nhiều loại",
-    "example": "a variety of business services"
+    "example": "a variety of business services",
+    "translation": "nhiều loại dịch vụ kinh doanh"
   },
   {
     "word": "launch",
@@ -2425,7 +2446,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "lɔːnʧ",
     "meaning": "ra mắt",
-    "example": "The company proudly announced (thông báo) the launch of its new products."
+    "example": "The company proudly announced (thông báo) the launch of its new products.",
+    "translation": "Công ty tự hào thông báo ra mắt các sản phẩm mới."
   },
   {
     "word": "culinary",
@@ -2433,7 +2455,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkʌlɪnᵊri",
     "meaning": "ẩm thực",
-    "example": "The chef was widely known for his culinary artistry"
+    "example": "The chef was widely known for his culinary artistry",
+    "translation": "Vị đầu bếp nổi tiếng với tài nghệ nấu nướng."
   },
   {
     "word": "develop",
@@ -2441,7 +2464,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈvɛləp",
     "meaning": "phát triển",
-    "example": "The company plans to develop new products."
+    "example": "The company plans to develop new products.",
+    "translation": "Công ty dự định phát triển các sản phẩm mới."
   },
   {
     "word": "designated",
@@ -2449,7 +2473,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈdɛzɪɡneɪtɪd",
     "meaning": "được chỉ định",
-    "example": "Smoking is allowed in designated areas. You can smoke in areas with a sign that allows smoking."
+    "example": "Smoking is allowed in designated areas. You can smoke in areas with a sign that allows smoking.",
+    "translation": "Chỉ những khu vực được chỉ định mới cho phép hút thuốc. Bạn có thể hút thuốc ở nơi có biển cho phép."
   },
   {
     "word": "target audience",
@@ -2457,7 +2482,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈtɑːɡɪt ˈɔːdiəns",
     "meaning": "đối tượng mục tiêu",
-    "example": "identify the target audience"
+    "example": "identify the target audience",
+    "translation": "xác định đối tượng mục tiêu"
   },
   {
     "word": "emphasize",
@@ -2465,7 +2491,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛmfəsaɪz",
     "meaning": "nhấn mạnh",
-    "example": "We need to emphasize the key points in the presentation."
+    "example": "We need to emphasize the key points in the presentation.",
+    "translation": "Chúng ta cần nhấn mạnh các điểm chính trong bài thuyết trình."
   },
   {
     "word": "supplier",
@@ -2473,7 +2500,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "səˈplaɪə",
     "meaning": "nhà cung cấp",
-    "example": "Mr. Sasaki, I recently received some new fabric from my supplier in India."
+    "example": "Mr. Sasaki, I recently received some new fabric from my supplier in India.",
+    "translation": "Ông Sasaki, gần đây tôi vừa nhận được một số loại vải mới từ nhà cung cấp ở Ấn Độ."
   },
   {
     "word": "submission",
@@ -2481,7 +2509,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "səbˈmɪʃᵊn",
     "meaning": "việc nộp tài liệu",
-    "example": "timely submission of documents"
+    "example": "timely submission of documents",
+    "translation": "nộp tài liệu đúng hạn"
   },
   {
     "word": "meet",
@@ -2489,7 +2518,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "mˈit",
     "meaning": "đáp ứng",
-    "example": "meet the project requirements"
+    "example": "meet the project requirements",
+    "translation": "đáp ứng các yêu cầu của dự án"
   },
   {
     "word": "certification",
@@ -2497,7 +2527,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "ˌsɜːtɪfɪˈkeɪʃᵊn",
     "meaning": "chứng chỉ",
-    "example": "He received his certification as a high school English teacher."
+    "example": "He received his certification as a high school English teacher.",
+    "translation": "Anh ấy đã nhận được chứng chỉ giảng dạy tiếng Anh ở bậc trung học phổ thông."
   },
   {
     "word": "previous",
@@ -2505,7 +2536,8 @@ const test5Vocabulary = [
     "level": "A2",
     "pronunciation": "ˈpriːviəs",
     "meaning": "trước đó",
-    "example": "The previous page is the one that came immediately (ngay) before the one you are reading."
+    "example": "The previous page is the one that came immediately (ngay) before the one you are reading.",
+    "translation": "Trang trước là trang ngay trước trang bạn đang đọc."
   },
   {
     "word": "achieve",
@@ -2513,7 +2545,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈʧiːv",
     "meaning": "đạt được",
-    "example": "I will work hard to achieve these goals (mục tiêu)."
+    "example": "I will work hard to achieve these goals (mục tiêu).",
+    "translation": "Tôi sẽ nỗ lực để đạt được những mục tiêu này."
   },
   {
     "word": "institution",
@@ -2521,7 +2554,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnstɪˈtjuːʃᵊn",
     "meaning": "tổ chức",
-    "example": "a reputable financial institution"
+    "example": "a reputable financial institution",
+    "translation": "một tổ chức tài chính có uy tín"
   },
   {
     "word": "branch",
@@ -2529,7 +2563,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "brɑːnʧ",
     "meaning": "chi nhánh",
-    "example": "Our company has a new branch in the city."
+    "example": "Our company has a new branch in the city.",
+    "translation": "Công ty chúng tôi có một chi nhánh mới trong thành phố."
   },
   {
     "word": "onboarding",
@@ -2537,7 +2572,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɒnˈbɔːdɪŋ",
     "meaning": "quá trình hội nhập",
-    "example": "We have a strong onboarding process for new employees."
+    "example": "We have a strong onboarding process for new employees.",
+    "translation": "Chúng tôi có một quy trình hội nhập hiệu quả cho nhân viên mới."
   },
   {
     "word": "figure",
@@ -2545,7 +2581,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfɪɡə",
     "meaning": "con số",
-    "example": "The sales team reported the monthly sales figure."
+    "example": "The sales team reported the monthly sales figure.",
+    "translation": "Nhóm bán hàng đã báo cáo doanh số hằng tháng."
   },
   {
     "word": "contract",
@@ -2553,7 +2590,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈkɒntrækt",
     "meaning": "hợp đồng",
-    "example": "Would you like me to write up the contract now?"
+    "example": "Would you like me to write up the contract now?",
+    "translation": "Bạn có muốn tôi soạn hợp đồng ngay bây giờ không?"
   },
   {
     "word": "trim",
@@ -2561,7 +2599,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "trɪm",
     "meaning": "trang trí",
-    "example": "I need to trim the edges of the curtains."
+    "example": "I need to trim the edges of the curtains.",
+    "translation": "Tôi cần cắt bớt phần mép rèm cửa."
   },
   {
     "word": "estimate",
@@ -2569,7 +2608,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛstɪmeɪt",
     "meaning": "ước tính",
-    "example": "We estimated our losses this year at about five thousand dollars"
+    "example": "We estimated our losses this year at about five thousand dollars",
+    "translation": "Chúng tôi ước tính khoản lỗ năm nay vào khoảng năm nghìn đô la."
   },
   {
     "word": "summary",
@@ -2577,7 +2617,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsʌmᵊri",
     "meaning": "bản tóm tắt",
-    "example": "Please provide a brief summary of the meeting."
+    "example": "Please provide a brief summary of the meeting.",
+    "translation": "Vui lòng tóm tắt ngắn gọn nội dung cuộc họp."
   },
   {
     "word": "current",
@@ -2585,7 +2626,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkʌrᵊnt",
     "meaning": "hiện tại",
-    "example": "The current temperature in San Francisco is 54°F."
+    "example": "The current temperature in San Francisco is 54°F.",
+    "translation": "Nhiệt độ hiện tại ở San Francisco là 54 độ F."
   },
   {
     "word": "attract",
@@ -2593,7 +2635,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈtrækt",
     "meaning": "thu hút",
-    "example": "The new product can attract more customers."
+    "example": "The new product can attract more customers.",
+    "translation": "Sản phẩm mới có thể thu hút thêm khách hàng."
   },
   {
     "word": "greet",
@@ -2601,7 +2644,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɡriːt",
     "meaning": "chào hỏi",
-    "example": "I always greet my colleagues in the morning."
+    "example": "I always greet my colleagues in the morning.",
+    "translation": "Tôi luôn chào hỏi đồng nghiệp vào buổi sáng."
   },
   {
     "word": "assemble",
@@ -2609,7 +2653,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈsɛmbᵊl",
     "meaning": "lắp ráp",
-    "example": "The team will assemble the new product today."
+    "example": "The team will assemble the new product today.",
+    "translation": "Nhóm sẽ lắp ráp sản phẩm mới hôm nay."
   },
   {
     "word": "analysis",
@@ -2617,7 +2662,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈnæləsɪs",
     "meaning": "sự phân tích",
-    "example": "conduct a thorough market analysis"
+    "example": "conduct a thorough market analysis",
+    "translation": "tiến hành phân tích thị trường kỹ lưỡng"
   },
   {
     "word": "resolve",
@@ -2625,7 +2671,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈzɒlv",
     "meaning": "giải quyết",
-    "example": "We need to resolve this issue quickly."
+    "example": "We need to resolve this issue quickly.",
+    "translation": "Chúng ta cần nhanh chóng giải quyết vấn đề này."
   },
   {
     "word": "pitch",
@@ -2633,7 +2680,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "pɪʧ",
     "meaning": "lời chào hàng",
-    "example": "deliver a successful sales pitch"
+    "example": "deliver a successful sales pitch",
+    "translation": "thực hiện một bài chào hàng thành công"
   },
   {
     "word": "attempt",
@@ -2641,7 +2689,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌtˈɛmpt",
     "meaning": "nỗ lực thực hiện",
-    "example": "attempt a new company strategy"
+    "example": "attempt a new company strategy",
+    "translation": "thử áp dụng một chiến lược mới cho công ty"
   },
   {
     "word": "adjust",
@@ -2649,7 +2698,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈʤʌst",
     "meaning": "điều chỉnh",
-    "example": "I need to adjust my work schedule."
+    "example": "I need to adjust my work schedule.",
+    "translation": "Tôi cần điều chỉnh lịch làm việc."
   },
   {
     "word": "explain",
@@ -2657,7 +2707,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈspleɪn",
     "meaning": "giải thích",
-    "example": "explain the new company policy"
+    "example": "explain the new company policy",
+    "translation": "giải thích chính sách mới của công ty"
   },
   {
     "word": "include",
@@ -2665,7 +2716,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈkluːd",
     "meaning": "bao gồm",
-    "example": "Would you like to include breakfast in your room reservation?"
+    "example": "Would you like to include breakfast in your room reservation?",
+    "translation": "Bạn có muốn đặt phòng kèm bữa sáng không?"
   },
   {
     "word": "expedite",
@@ -2673,7 +2725,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛkspədaɪt",
     "meaning": "đẩy nhanh",
-    "example": "Let's expedite the process to meet the deadline."
+    "example": "Let's expedite the process to meet the deadline.",
+    "translation": "Hãy đẩy nhanh quy trình để kịp thời hạn."
   },
   {
     "word": "quarterly",
@@ -2681,7 +2734,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkwɔːtəli",
     "meaning": "hằng quý",
-    "example": "We hold a quarterly review meeting to discuss performance."
+    "example": "We hold a quarterly review meeting to discuss performance.",
+    "translation": "Chúng tôi tổ chức họp đánh giá hằng quý để thảo luận về hiệu quả công việc."
   },
   {
     "word": "progress",
@@ -2689,7 +2743,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈprəʊɡrɛs",
     "meaning": "tiến độ",
-    "example": "The project is making good progress according to the schedule."
+    "example": "The project is making good progress according to the schedule.",
+    "translation": "Dự án đang tiến triển tốt và đúng tiến độ."
   },
   {
     "word": "registration",
@@ -2697,7 +2752,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌrɛʤɪˈstreɪʃᵊn",
     "meaning": "việc đăng ký",
-    "example": "The registration deadline is on Friday."
+    "example": "The registration deadline is on Friday.",
+    "translation": "Hạn đăng ký là thứ Sáu."
   },
   {
     "word": "management",
@@ -2705,7 +2761,8 @@ const test5Vocabulary = [
     "level": "C1",
     "pronunciation": "ˈmænɪʤmənt",
     "meaning": "ban quản lý",
-    "example": "Management manages a company or organization."
+    "example": "Management manages a company or organization.",
+    "translation": "Ban quản lý điều hành công ty hoặc tổ chức."
   },
   {
     "word": "promote",
@@ -2713,7 +2770,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "pɹʌmˈoʊt",
     "meaning": "thăng chức",
-    "example": "The manager decided to promote the employee."
+    "example": "The manager decided to promote the employee.",
+    "translation": "Người quản lý quyết định thăng chức cho nhân viên đó."
   },
   {
     "word": "match",
@@ -2721,7 +2779,8 @@ const test5Vocabulary = [
     "level": "A2",
     "pronunciation": "mæʧ",
     "meaning": "người phù hợp",
-    "example": "It is difficult to make a decision when both candidates seem to be a perfect match"
+    "example": "It is difficult to make a decision when both candidates seem to be a perfect match",
+    "translation": "Rất khó đưa ra quyết định khi cả hai ứng viên đều có vẻ hoàn toàn phù hợp."
   },
   {
     "word": "representative",
@@ -2729,7 +2788,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌrɛprɪˈzɛntətɪv",
     "meaning": "người đại diện",
-    "example": "The company sent a representative to the meeting."
+    "example": "The company sent a representative to the meeting.",
+    "translation": "Công ty đã cử một đại diện đến dự cuộc họp."
   },
   {
     "word": "recent",
@@ -2737,7 +2797,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɹˈisʌnt",
     "meaning": "gần đây",
-    "example": "review the recent sales report"
+    "example": "review the recent sales report",
+    "translation": "xem lại báo cáo bán hàng gần đây"
   },
   {
     "word": "fund raising",
@@ -2745,7 +2806,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "fʌnd ˈreɪzɪŋ",
     "meaning": "gây quỹ",
-    "example": "organize a successful fund raising event"
+    "example": "organize a successful fund raising event",
+    "translation": "tổ chức thành công một sự kiện gây quỹ"
   },
   {
     "word": "recycling",
@@ -2753,7 +2815,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌriːˈsaɪklɪŋ",
     "meaning": "tái chế",
-    "example": "promote office recycling initiatives"
+    "example": "promote office recycling initiatives",
+    "translation": "thúc đẩy các sáng kiến tái chế tại văn phòng"
   },
   {
     "word": "bill",
@@ -2761,7 +2824,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "bɪl",
     "meaning": "hóa đơn",
-    "example": "pay the monthly utility bill"
+    "example": "pay the monthly utility bill",
+    "translation": "thanh toán hóa đơn điện nước hằng tháng"
   },
   {
     "word": "reception",
@@ -2769,7 +2833,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈsɛpʃᵊn",
     "meaning": "tiệc chiêu đãi",
-    "example": "attend a welcome reception for new staff"
+    "example": "attend a welcome reception for new staff",
+    "translation": "tham dự buổi tiệc chào đón nhân viên mới"
   },
   {
     "word": "due",
@@ -2777,7 +2842,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "djuː",
     "meaning": "đến hạn",
-    "example": "When is the rent due?"
+    "example": "When is the rent due?",
+    "translation": "Khi nào đến hạn trả tiền thuê nhà?"
   },
   {
     "word": "take down",
@@ -2785,7 +2851,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "teɪk daʊn",
     "meaning": "tháo dỡ",
-    "example": "take down the old sign"
+    "example": "take down the old sign",
+    "translation": "tháo biển hiệu cũ xuống"
   },
   {
     "word": "exterior",
@@ -2793,7 +2860,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈstɪəriə",
     "meaning": "bề ngoài",
-    "example": "The exterior of the building looks clean."
+    "example": "The exterior of the building looks clean.",
+    "translation": "Mặt ngoài của tòa nhà trông sạch sẽ."
   },
   {
     "word": "enlarge",
@@ -2801,7 +2869,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈlɑːʤ",
     "meaning": "mở rộng",
-    "example": "enlarge the office space"
+    "example": "enlarge the office space",
+    "translation": "mở rộng không gian văn phòng"
   },
   {
     "word": "inspector",
@@ -2809,7 +2878,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈspɛktə",
     "meaning": "thanh tra viên",
-    "example": "a government safety inspector"
+    "example": "a government safety inspector",
+    "translation": "một thanh tra an toàn của chính phủ"
   },
   {
     "word": "complaint",
@@ -2817,7 +2887,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "kəmˈpleɪnt",
     "meaning": "khiếu nại",
-    "example": "handle a customer complaint"
+    "example": "handle a customer complaint",
+    "translation": "xử lý khiếu nại của khách hàng"
   },
   {
     "word": "crowded",
@@ -2825,7 +2896,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkraʊdɪd",
     "meaning": "đông đúc",
-    "example": "A dock is crowded with boats."
+    "example": "A dock is crowded with boats.",
+    "translation": "Một bến tàu chật kín thuyền."
   },
   {
     "word": "recurring",
@@ -2833,7 +2905,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈkɜːrɪŋ",
     "meaning": "định kỳ",
-    "example": "manage recurring monthly expenses"
+    "example": "manage recurring monthly expenses",
+    "translation": "quản lý các khoản chi định kỳ hằng tháng"
   },
   {
     "word": "rack",
@@ -2841,7 +2914,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ræk",
     "meaning": "giá đỡ",
-    "example": "Can you put the books on the rack?"
+    "example": "Can you put the books on the rack?",
+    "translation": "Bạn có thể đặt sách lên kệ được không?"
   },
   {
     "word": "comment",
@@ -2849,7 +2923,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkɒmɛnt",
     "meaning": "ý kiến đóng góp",
-    "example": "submit a written comment"
+    "example": "submit a written comment",
+    "translation": "gửi ý kiến bằng văn bản"
   },
   {
     "word": "seal",
@@ -2857,7 +2932,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "siːl",
     "meaning": "niêm phong",
-    "example": "seal the package securely for shipping"
+    "example": "seal the package securely for shipping",
+    "translation": "niêm phong kiện hàng chắc chắn để vận chuyển"
   },
   {
     "word": "compile",
@@ -2865,7 +2941,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "kəmˈpaɪl",
     "meaning": "thu thập và biên soạn",
-    "example": "The clerk is responsible for compiling the orders at the end of the day"
+    "example": "The clerk is responsible for compiling the orders at the end of the day",
+    "translation": "Nhân viên phụ trách tổng hợp các đơn hàng vào cuối ngày."
   },
   {
     "word": "information",
@@ -2873,7 +2950,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnfəˈmeɪʃᵊn",
     "meaning": "thông tin",
-    "example": "important business information for clients"
+    "example": "important business information for clients",
+    "translation": "thông tin kinh doanh quan trọng dành cho khách hàng"
   },
   {
     "word": "renovate",
@@ -2881,7 +2959,8 @@ const test5Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈrɛnəveɪt",
     "meaning": "cải tạo",
-    "example": "I will renovate my house. In other words, I will fix it to make it new again."
+    "example": "I will renovate my house. In other words, I will fix it to make it new again.",
+    "translation": "Tôi sẽ cải tạo nhà. Nói cách khác, tôi sẽ sửa sang để nhà trông như mới."
   },
   {
     "word": "container",
@@ -2889,7 +2968,8 @@ const test5Vocabulary = [
     "level": "B1",
     "pronunciation": "kʌntˈeɪnɝ",
     "meaning": "vật chứa",
-    "example": "large storage container for supplies"
+    "example": "large storage container for supplies",
+    "translation": "thùng chứa lớn để đựng vật tư"
   }
 ];
 
@@ -2900,7 +2980,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈʃɔːtɪʤ",
     "meaning": "sự thiếu hụt",
-    "example": "The company faces a shortage of supplies."
+    "example": "The company faces a shortage of supplies.",
+    "translation": "Công ty đang đối mặt với tình trạng thiếu vật tư."
   },
   {
     "word": "inquire",
@@ -2908,7 +2989,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈkwaɪə",
     "meaning": "hỏi",
-    "example": "inquire about the shipping details"
+    "example": "inquire about the shipping details",
+    "translation": "hỏi về chi tiết vận chuyển"
   },
   {
     "word": "restoration",
@@ -2916,7 +2998,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌrɛstəˈreɪʃᵊn",
     "meaning": "sự phục hồi",
-    "example": "The office is undergoing restoration after the fire."
+    "example": "The office is undergoing restoration after the fire.",
+    "translation": "Văn phòng đang được khôi phục sau vụ cháy."
   },
   {
     "word": "initiative",
@@ -2924,7 +3007,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈnɪʃətɪv",
     "meaning": "sáng kiến",
-    "example": "The manager praised the team's initiative."
+    "example": "The manager praised the team's initiative.",
+    "translation": "Người quản lý khen ngợi tinh thần chủ động của cả nhóm."
   },
   {
     "word": "afford",
@@ -2932,7 +3016,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈfɔːd",
     "meaning": "đủ khả năng chi trả",
-    "example": "I ca n't afford to pay the bills now because I have n't received my salary this month yet."
+    "example": "I can't afford to pay the bills now because I haven't received my salary this month yet.",
+    "translation": "Tôi chưa có tiền trả các hóa đơn vì tháng này tôi vẫn chưa nhận lương."
   },
   {
     "word": "expansion",
@@ -2940,7 +3025,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈspænʃᵊn",
     "meaning": "sự mở rộng",
-    "example": "The company plans an expansion into new markets."
+    "example": "The company plans an expansion into new markets.",
+    "translation": "Công ty có kế hoạch mở rộng sang các thị trường mới."
   },
   {
     "word": "transport",
@@ -2948,7 +3034,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈtrænspɔːt",
     "meaning": "vận chuyển",
-    "example": "I need to find a way to transport the goods."
+    "example": "I need to find a way to transport the goods.",
+    "translation": "Tôi cần tìm cách vận chuyển hàng hóa."
   },
   {
     "word": "resident",
@@ -2956,7 +3043,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈrɛzɪdᵊnt",
     "meaning": "cư dân",
-    "example": "The hotel has many resident guests."
+    "example": "The hotel has many resident guests.",
+    "translation": "Khách sạn có nhiều khách đang lưu trú."
   },
   {
     "word": "distribute",
@@ -2964,7 +3052,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "dɪˈstrɪbjuːt",
     "meaning": "phân bổ",
-    "example": "We are trying to distribute the workload more evenly (đồng đều)."
+    "example": "We are trying to distribute the workload more evenly (đồng đều).",
+    "translation": "Chúng tôi đang cố gắng phân bổ khối lượng công việc đồng đều hơn."
   },
   {
     "word": "funding",
@@ -2972,7 +3061,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfʌndɪŋ",
     "meaning": "kinh phí tài trợ",
-    "example": "I received state (nhà nước) funding for the project. In other words, I received money from them."
+    "example": "I received state (nhà nước) funding for the project. In other words, I received money from them.",
+    "translation": "Tôi nhận được tài trợ của nhà nước cho dự án. Nói cách khác, nhà nước cấp tiền cho tôi."
   },
   {
     "word": "consumer",
@@ -2980,7 +3070,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "kənˈsjuːmə",
     "meaning": "người tiêu dùng",
-    "example": "understand consumer buying behavior"
+    "example": "understand consumer buying behavior",
+    "translation": "hiểu hành vi mua sắm của người tiêu dùng"
   },
   {
     "word": "cover",
@@ -2988,7 +3079,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkʌvə",
     "meaning": "che phủ",
-    "example": "Sure, I'll cover the furniture."
+    "example": "Sure, I'll cover the furniture.",
+    "translation": "Được, tôi sẽ phủ đồ đạc lại."
   },
   {
     "word": "supervisor",
@@ -2996,7 +3088,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈsuːpəvaɪzə",
     "meaning": "người giám sát",
-    "example": "You have to ask the supervisor."
+    "example": "You have to ask the supervisor.",
+    "translation": "Bạn phải hỏi người giám sát."
   },
   {
     "word": "pack",
@@ -3004,7 +3097,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "pæk",
     "meaning": "đóng gói",
-    "example": "pack the products for shipment"
+    "example": "pack the products for shipment",
+    "translation": "đóng gói sản phẩm để gửi đi"
   },
   {
     "word": "managerial",
@@ -3012,7 +3106,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌmænəˈʤɪəriəl",
     "meaning": "thuộc về quản lý",
-    "example": "develop strong managerial skills"
+    "example": "develop strong managerial skills",
+    "translation": "phát triển kỹ năng quản lý vững vàng"
   },
   {
     "word": "abstract",
@@ -3020,7 +3115,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈæbstrækt",
     "meaning": "trừu tượng",
-    "example": "discuss abstract business concepts"
+    "example": "discuss abstract business concepts",
+    "translation": "thảo luận về các khái niệm kinh doanh trừu tượng"
   },
   {
     "word": "definition",
@@ -3028,7 +3124,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdɛfɪˈnɪʃᵊn",
     "meaning": "định nghĩa",
-    "example": "provide a clear definition of terms"
+    "example": "provide a clear definition of terms",
+    "translation": "định nghĩa rõ ràng các thuật ngữ"
   },
   {
     "word": "co-worker",
@@ -3036,7 +3133,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌkə-ʊˈwɜːkə",
     "meaning": "đồng nghiệp",
-    "example": "My co-worker helps me with the project."
+    "example": "My co-worker helps me with the project.",
+    "translation": "Đồng nghiệp của tôi giúp tôi thực hiện dự án."
   },
   {
     "word": "profession",
@@ -3044,7 +3142,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "prəˈfɛʃᵊn",
     "meaning": "nghề nghiệp",
-    "example": "Cooking is considered as much a profession as is law or medicine"
+    "example": "Cooking is considered as much a profession as is law or medicine",
+    "translation": "Nấu ăn được coi là một nghề, cũng như nghề luật hay nghề y."
   },
   {
     "word": "list",
@@ -3052,7 +3151,8 @@ const test6Vocabulary = [
     "level": "A2",
     "pronunciation": "lɪst",
     "meaning": "danh sách",
-    "example": "We keep a list of all the restaurants in this area that deliver"
+    "example": "We keep a list of all the restaurants in this area that deliver",
+    "translation": "Chúng tôi lưu danh sách tất cả các nhà hàng có giao đồ ăn trong khu vực này."
   },
   {
     "word": "inaccurate",
@@ -3060,7 +3160,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈækjərət",
     "meaning": "không chính xác",
-    "example": "inaccurate financial data in the report"
+    "example": "inaccurate financial data in the report",
+    "translation": "dữ liệu tài chính thiếu chính xác trong báo cáo"
   },
   {
     "word": "facility",
@@ -3068,7 +3169,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "fəˈsɪləti",
     "meaning": "cơ sở vật chất",
-    "example": "modern office facilities for employees"
+    "example": "modern office facilities for employees",
+    "translation": "cơ sở vật chất văn phòng hiện đại dành cho nhân viên"
   },
   {
     "word": "professional",
@@ -3076,7 +3178,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "pɹʌfˈɛʃʌnʌl",
     "meaning": "chuyên nghiệp",
-    "example": "She is a professional with many years of experience."
+    "example": "She is a professional with many years of experience.",
+    "translation": "Cô ấy là một chuyên gia có nhiều năm kinh nghiệm."
   },
   {
     "word": "celebrate",
@@ -3084,7 +3187,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsɛləbreɪt",
     "meaning": "kỷ niệm",
-    "example": "We always celebrate our wedding anniversary by going out to dinner."
+    "example": "We always celebrate our wedding anniversary by going out to dinner.",
+    "translation": "Chúng tôi luôn đi ăn tối bên ngoài để kỷ niệm ngày cưới."
   },
   {
     "word": "term",
@@ -3092,7 +3196,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "tˈɝm",
     "meaning": "điều khoản",
-    "example": "The terms of payment were clearly listed at the bottom of the invoice"
+    "example": "The terms of payment were clearly listed at the bottom of the invoice",
+    "translation": "Các điều khoản thanh toán được ghi rõ ở cuối hóa đơn."
   },
   {
     "word": "attention",
@@ -3100,7 +3205,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈtɛnʃᵊn",
     "meaning": "sự chú ý",
-    "example": "pay close attention to details"
+    "example": "pay close attention to details",
+    "translation": "chú ý kỹ đến các chi tiết"
   },
   {
     "word": "claim",
@@ -3108,7 +3214,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "kleɪm",
     "meaning": "yêu cầu bồi thường",
-    "example": "She made a claim for compensation."
+    "example": "She made a claim for compensation.",
+    "translation": "Cô ấy đã nộp yêu cầu bồi thường."
   },
   {
     "word": "honor",
@@ -3116,7 +3223,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɒnə",
     "meaning": "vinh dự",
-    "example": "receive a special company honor"
+    "example": "receive a special company honor",
+    "translation": "nhận một danh hiệu đặc biệt của công ty"
   },
   {
     "word": "exhibit",
@@ -3124,7 +3232,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪɡˈzɪbɪt",
     "meaning": "triển lãm",
-    "example": "The company will exhibit its new products at the trade show."
+    "example": "The company will exhibit its new products at the trade show.",
+    "translation": "Công ty sẽ trưng bày sản phẩm mới tại hội chợ thương mại."
   },
   {
     "word": "deserve",
@@ -3132,7 +3241,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈzɜːv",
     "meaning": "xứng đáng",
-    "example": "deserve a promotion for hard work"
+    "example": "deserve a promotion for hard work",
+    "translation": "xứng đáng được thăng chức vì làm việc chăm chỉ"
   },
   {
     "word": "accommodate",
@@ -3140,7 +3250,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈkɒmədeɪt",
     "meaning": "đáp ứng",
-    "example": "We are trying to accommodate customers ' needs. In other words, we are trying to meet customers ' needs."
+    "example": "We are trying to accommodate customers' needs. In other words, we are trying to meet customers' needs.",
+    "translation": "Chúng tôi đang cố gắng đáp ứng nhu cầu của khách hàng. Nói cách khác, chúng tôi đang cố gắng cung cấp những gì khách hàng cần."
   },
   {
     "word": "vote",
@@ -3148,7 +3259,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "vəʊt",
     "meaning": "bỏ phiếu",
-    "example": "vote for the new manager"
+    "example": "vote for the new manager",
+    "translation": "bỏ phiếu bầu người quản lý mới"
   },
   {
     "word": "destination",
@@ -3156,7 +3268,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdɛstɪˈneɪʃᵊn",
     "meaning": "điểm đến",
-    "example": "The Great Barrier Reef is a popular tourist destination this year"
+    "example": "The Great Barrier Reef is a popular tourist destination this year",
+    "translation": "Rạn san hô Great Barrier là một điểm đến du lịch được ưa chuộng trong năm nay."
   },
   {
     "word": "reminder",
@@ -3164,7 +3277,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈmaɪndə",
     "meaning": "lời nhắc nhở",
-    "example": "Please send me a reminder about the meeting."
+    "example": "Please send me a reminder about the meeting.",
+    "translation": "Vui lòng gửi cho tôi lời nhắc về cuộc họp."
   },
   {
     "word": "host",
@@ -3172,7 +3286,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "hˈoʊst",
     "meaning": "chủ trì",
-    "example": "The CEO will host the meeting this afternoon."
+    "example": "The CEO will host the meeting this afternoon.",
+    "translation": "Giám đốc điều hành sẽ chủ trì cuộc họp chiều nay."
   },
   {
     "word": "landscaping",
@@ -3180,7 +3295,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈlændskeɪpɪŋ",
     "meaning": "thiết kế cảnh quan",
-    "example": "Our company offers professional landscaping services."
+    "example": "Our company offers professional landscaping services.",
+    "translation": "Công ty chúng tôi cung cấp dịch vụ thiết kế và chăm sóc cảnh quan chuyên nghiệp."
   },
   {
     "word": "announcement",
@@ -3188,7 +3304,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈnaʊnsmənt",
     "meaning": "thông báo",
-    "example": "Did you hear an announcement about our new departure time?"
+    "example": "Did you hear an announcement about our new departure time?",
+    "translation": "Bạn có nghe thông báo về giờ khởi hành mới của chúng ta không?"
   },
   {
     "word": "exit",
@@ -3196,7 +3313,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛksɪt",
     "meaning": "rời khỏi",
-    "example": "exit the office building quickly"
+    "example": "exit the office building quickly",
+    "translation": "nhanh chóng rời khỏi tòa nhà văn phòng"
   },
   {
     "word": "banquet",
@@ -3204,7 +3322,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbæŋkwɪt",
     "meaning": "tiệc chiêu đãi",
-    "example": "The company is hosting a banquet to celebrate the launch of their new product."
+    "example": "The company is hosting a banquet to celebrate the launch of their new product.",
+    "translation": "Công ty tổ chức một buổi tiệc để mừng ra mắt sản phẩm mới."
   },
   {
     "word": "approve",
@@ -3212,7 +3331,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈpruːv",
     "meaning": "phê duyệt",
-    "example": "We can approve (= allow) team members to work from home tomorrow."
+    "example": "We can approve (= allow) team members to work from home tomorrow.",
+    "translation": "Chúng ta có thể cho phép các thành viên trong nhóm làm việc tại nhà vào ngày mai."
   },
   {
     "word": "anniversary",
@@ -3220,7 +3340,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌænɪˈvɜːsᵊri",
     "meaning": "ngày kỷ niệm",
-    "example": "We are celebrating the company's 10th anniversary."
+    "example": "We are celebrating the company's 10th anniversary.",
+    "translation": "Chúng tôi đang kỷ niệm 10 năm thành lập công ty."
   },
   {
     "word": "exploration",
@@ -3228,7 +3349,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɛkspləˈreɪʃᵊn",
     "meaning": "sự thăm dò",
-    "example": "an exploration of new markets"
+    "example": "an exploration of new markets",
+    "translation": "việc tìm hiểu các thị trường mới"
   },
   {
     "word": "contain",
@@ -3236,7 +3358,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "kənˈteɪn",
     "meaning": "chứa",
-    "example": "This magazine contains only scandal and gossip. That means it only has these kinds of news."
+    "example": "This magazine contains only scandal and gossip. That means it only has these kinds of news.",
+    "translation": "Tạp chí này chỉ có các vụ bê bối và chuyện đồn đại. Tức là tạp chí chỉ đăng những loại tin như vậy."
   },
   {
     "word": "advertising",
@@ -3244,7 +3367,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈædvətaɪzɪŋ",
     "meaning": "quảng cáo",
-    "example": "company's new advertising campaign"
+    "example": "company's new advertising campaign",
+    "translation": "chiến dịch quảng cáo mới của công ty"
   },
   {
     "word": "day off",
@@ -3252,7 +3376,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "deɪ ɒf",
     "meaning": "ngày nghỉ",
-    "example": "a scheduled company day off"
+    "example": "a scheduled company day off",
+    "translation": "một ngày nghỉ theo lịch của công ty"
   },
   {
     "word": "commercial",
@@ -3260,7 +3385,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "kəˈmɜːʃᵊl",
     "meaning": "quảng cáo thương mại",
-    "example": "Who came up with the idea for the new commercial?"
+    "example": "Who came up with the idea for the new commercial?",
+    "translation": "Ai nghĩ ra ý tưởng cho quảng cáo mới?"
   },
   {
     "word": "additional",
@@ -3268,7 +3394,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈdɪʃᵊnᵊl",
     "meaning": "bổ sung",
-    "example": "The company made additional investments in new technology."
+    "example": "The company made additional investments in new technology.",
+    "translation": "Công ty đã đầu tư thêm vào công nghệ mới."
   },
   {
     "word": "protocol",
@@ -3276,7 +3403,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈprəʊtəkɒl",
     "meaning": "quy trình",
-    "example": "We must follow the company's protocol for this event."
+    "example": "We must follow the company's protocol for this event.",
+    "translation": "Chúng ta phải tuân thủ quy trình của công ty đối với sự kiện này."
   },
   {
     "word": "unusually",
@@ -3284,7 +3412,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌnˈjuːʒuəli",
     "meaning": "bất thường",
-    "example": "unusually high sales figures"
+    "example": "unusually high sales figures",
+    "translation": "doanh số cao bất thường"
   },
   {
     "word": "store",
@@ -3292,7 +3421,8 @@ const test6Vocabulary = [
     "level": "A1",
     "pronunciation": "stɔː",
     "meaning": "cửa hàng",
-    "example": "The store is close to my house."
+    "example": "The store is close to my house.",
+    "translation": "Cửa hàng ở gần nhà tôi."
   },
   {
     "word": "rush",
@@ -3300,7 +3430,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "rʌʃ",
     "meaning": "khẩn cấp",
-    "example": "a rush delivery service"
+    "example": "a rush delivery service",
+    "translation": "dịch vụ giao hàng khẩn"
   },
   {
     "word": "open position",
@@ -3308,7 +3439,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈəʊpᵊn pəˈzɪʃᵊn",
     "meaning": "vị trí tuyển dụng",
-    "example": "fill an open position quickly"
+    "example": "fill an open position quickly",
+    "translation": "nhanh chóng tuyển người cho một vị trí còn trống"
   },
   {
     "word": "translate",
@@ -3316,7 +3448,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "trænzˈleɪt",
     "meaning": "dịch",
-    "example": "translate documents into English"
+    "example": "translate documents into English",
+    "translation": "dịch tài liệu sang tiếng Anh"
   },
   {
     "word": "research",
@@ -3324,7 +3457,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈsɜːʧ",
     "meaning": "sự nghiên cứu",
-    "example": "For toy manufacturers, research can be pure fun"
+    "example": "For toy manufacturers, research can be pure fun",
+    "translation": "Đối với các nhà sản xuất đồ chơi, công việc nghiên cứu có thể rất thú vị."
   },
   {
     "word": "fabric",
@@ -3332,7 +3466,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfæbrɪk",
     "meaning": "vải",
-    "example": "order new fabric for production"
+    "example": "order new fabric for production",
+    "translation": "đặt mua vải mới để sản xuất"
   },
   {
     "word": "mayor",
@@ -3340,7 +3475,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "meə",
     "meaning": "thị trưởng",
-    "example": "The mayor is the person who leads the government (chính quyền) of a city."
+    "example": "The mayor is the person who leads the government (chính quyền) of a city.",
+    "translation": "Thị trưởng là người đứng đầu chính quyền thành phố."
   },
   {
     "word": "temperature",
@@ -3348,7 +3484,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈtɛmprəʧə",
     "meaning": "nhiệt độ",
-    "example": "office temperature control system"
+    "example": "office temperature control system",
+    "translation": "hệ thống điều chỉnh nhiệt độ văn phòng"
   },
   {
     "word": "elect",
@@ -3356,7 +3493,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈlɛkt",
     "meaning": "bầu chọn",
-    "example": "elect a new board member"
+    "example": "elect a new board member",
+    "translation": "bầu một thành viên hội đồng quản trị mới"
   },
   {
     "word": "freezing",
@@ -3364,7 +3502,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfriːzɪŋ",
     "meaning": "lạnh giá",
-    "example": "freezing office air conditioning"
+    "example": "freezing office air conditioning",
+    "translation": "máy điều hòa khiến văn phòng lạnh buốt"
   },
   {
     "word": "recently",
@@ -3372,7 +3511,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ɹˈisʌntli",
     "meaning": "gần đây",
-    "example": "recently updated the company policy"
+    "example": "recently updated the company policy",
+    "translation": "gần đây đã cập nhật chính sách của công ty"
   },
   {
     "word": "coordinator",
@@ -3380,7 +3520,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "kəʊˈɔːdɪneɪtə",
     "meaning": "điều phối viên",
-    "example": "The project coordinator will schedule the team meeting."
+    "example": "The project coordinator will schedule the team meeting.",
+    "translation": "Điều phối viên dự án sẽ lên lịch họp nhóm."
   },
   {
     "word": "replacement",
@@ -3388,7 +3529,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈpleɪsmənt",
     "meaning": "vật thay thế",
-    "example": "We need to find a suitable replacement for the broken printer."
+    "example": "We need to find a suitable replacement for the broken printer.",
+    "translation": "Chúng ta cần tìm một máy in phù hợp để thay cho chiếc đã hỏng."
   },
   {
     "word": "route",
@@ -3396,7 +3538,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ruːt",
     "meaning": "tuyến đường",
-    "example": "plan the delivery route"
+    "example": "plan the delivery route",
+    "translation": "lên kế hoạch cho tuyến đường giao hàng"
   },
   {
     "word": "lease",
@@ -3404,7 +3547,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "liːs",
     "meaning": "hợp đồng thuê",
-    "example": "Many people choose to lease a car instead of buying one."
+    "example": "Many people choose to lease a car instead of buying one.",
+    "translation": "Nhiều người chọn thuê ô tô dài hạn thay vì mua."
   },
   {
     "word": "disagree",
@@ -3412,7 +3556,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdɪsəˈɡriː",
     "meaning": "không đồng ý",
-    "example": "disagree with the new proposal"
+    "example": "disagree with the new proposal",
+    "translation": "không đồng ý với đề xuất mới"
   },
   {
     "word": "signature",
@@ -3420,7 +3565,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsɪɡnɪʧə",
     "meaning": "chữ ký",
-    "example": "The customer's signature was kept on file for identification purposes"
+    "example": "The customer's signature was kept on file for identification purposes",
+    "translation": "Chữ ký của khách hàng được lưu trong hồ sơ để xác minh danh tính."
   },
   {
     "word": "rent",
@@ -3428,7 +3574,8 @@ const test6Vocabulary = [
     "level": "A2",
     "pronunciation": "ɹˈɛnt",
     "meaning": "tiền thuê",
-    "example": "Will your rent increase next year, or will it stay the same?"
+    "example": "Will your rent increase next year, or will it stay the same?",
+    "translation": "Tiền thuê nhà của bạn sẽ tăng trong năm tới hay nó sẽ giữ nguyên?"
   },
   {
     "word": "voucher",
@@ -3436,7 +3583,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈvaʊʧə",
     "meaning": "phiếu mua hàng",
-    "example": "I received a voucher for a free lunch at the company cafeteria."
+    "example": "I received a voucher for a free lunch at the company cafeteria.",
+    "translation": "Tôi nhận được phiếu ăn trưa miễn phí tại căng tin công ty."
   },
   {
     "word": "overnight",
@@ -3444,7 +3592,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌəʊvəˈnaɪt",
     "meaning": "qua đêm",
-    "example": "work overnight on the project"
+    "example": "work overnight on the project",
+    "translation": "làm dự án suốt đêm"
   },
   {
     "word": "ship",
@@ -3452,7 +3601,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ʃɪp",
     "meaning": "vận chuyển",
-    "example": "Eva shipped the package carefully, since she knew the contents were made of glass"
+    "example": "Eva shipped the package carefully, since she knew the contents were made of glass",
+    "translation": "Eva gửi kiện hàng đi một cách cẩn thận vì biết đồ bên trong làm bằng thủy tinh."
   },
   {
     "word": "expedition",
@@ -3460,7 +3610,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɛkspəˈdɪʃᵊn",
     "meaning": "cuộc thám hiểm",
-    "example": "organize a research expedition"
+    "example": "organize a research expedition",
+    "translation": "tổ chức một chuyến thám hiểm nghiên cứu"
   },
   {
     "word": "thorough",
@@ -3468,7 +3619,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈθʌrə",
     "meaning": "kỹ lưỡng",
-    "example": "The manager did a thorough inspection of the office."
+    "example": "The manager did a thorough inspection of the office.",
+    "translation": "Người quản lý đã kiểm tra văn phòng một cách kỹ lưỡng."
   },
   {
     "word": "accountant",
@@ -3476,7 +3628,8 @@ const test6Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈkaʊntᵊnt",
     "meaning": "nhân viên kế toán",
-    "example": "Who's the new accountant?"
+    "example": "Who's the new accountant?",
+    "translation": "Kế toán mới là ai?"
   },
   {
     "word": "doorway",
@@ -3484,7 +3637,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdɔːweɪ",
     "meaning": "lối đi cửa",
-    "example": "enter through the main doorway"
+    "example": "enter through the main doorway",
+    "translation": "đi vào bằng cửa chính"
   },
   {
     "word": "mechanic",
@@ -3492,7 +3646,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "məˈkænɪk",
     "meaning": "thợ cơ khí",
-    "example": "hire a skilled mechanic"
+    "example": "hire a skilled mechanic",
+    "translation": "thuê một thợ máy lành nghề"
   },
   {
     "word": "board",
@@ -3500,7 +3655,8 @@ const test6Vocabulary = [
     "level": "A2",
     "pronunciation": "bɔːd",
     "meaning": "hội đồng quản trị",
-    "example": "Mr. Smith is a member of the board and he is very powerful."
+    "example": "Mr. Smith is a member of the board and he is very powerful.",
+    "translation": "Ông Smith là thành viên hội đồng quản trị và có rất nhiều quyền lực."
   },
   {
     "word": "source",
@@ -3508,7 +3664,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "sˈɔɹs",
     "meaning": "nguồn",
-    "example": "I ca n't tell you the source of this information"
+    "example": "I can't tell you the source of this information.",
+    "translation": "Tôi không thể cho bạn biết nguồn của thông tin này."
   },
   {
     "word": "tie",
@@ -3516,7 +3673,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "taɪ",
     "meaning": "buộc",
-    "example": "tie the documents together securely"
+    "example": "tie the documents together securely",
+    "translation": "buộc các tài liệu lại với nhau cho chắc"
   },
   {
     "word": "specification",
@@ -3524,7 +3682,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌspɛsɪfɪˈkeɪʃᵊn",
     "meaning": "thông số kỹ thuật",
-    "example": "review the product specifications carefully"
+    "example": "review the product specifications carefully",
+    "translation": "xem xét kỹ các thông số kỹ thuật của sản phẩm"
   },
   {
     "word": "repair",
@@ -3532,7 +3691,8 @@ const test6Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈpeə",
     "meaning": "sửa chữa",
-    "example": "The car is under repair. In other words, the car is being fixed."
+    "example": "The car is under repair. In other words, the car is being fixed.",
+    "translation": "Chiếc xe đang được sửa chữa. Nói cách khác, người ta đang sửa chiếc xe."
   }
 ];
 
@@ -3543,7 +3703,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "ˌɔːɡᵊnaɪˈzeɪʃᵊn",
     "meaning": "tổ chức",
-    "example": "He requested a presentation on the summer sports program my organization is planning."
+    "example": "He requested a presentation on the summer sports program my organization is planning.",
+    "translation": "Anh ấy yêu cầu một bài thuyết trình về chương trình thể thao mùa hè mà tổ chức của tôi đang lên kế hoạch."
   },
   {
     "word": "press",
@@ -3551,7 +3712,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "pɹˈɛs",
     "meaning": "báo chí",
-    "example": "respond to press inquiries"
+    "example": "respond to press inquiries",
+    "translation": "trả lời câu hỏi từ báo chí"
   },
   {
     "word": "rating",
@@ -3559,7 +3721,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈreɪtɪŋ",
     "meaning": "mức đánh giá",
-    "example": "customer satisfaction rating improvement"
+    "example": "customer satisfaction rating improvement",
+    "translation": "cải thiện điểm đánh giá mức độ hài lòng của khách hàng"
   },
   {
     "word": "substantial",
@@ -3567,7 +3730,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "səbˈstænʃᵊl",
     "meaning": "đáng kể",
-    "example": "The company made a substantial profit last quarter."
+    "example": "The company made a substantial profit last quarter.",
+    "translation": "Công ty thu được khoản lợi nhuận đáng kể trong quý trước."
   },
   {
     "word": "suburban",
@@ -3575,7 +3739,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "sʌbˈɝbʌn",
     "meaning": "thuộc ngoại ô",
-    "example": "suburban office location"
+    "example": "suburban office location",
+    "translation": "địa điểm đặt văn phòng ở ngoại ô"
   },
   {
     "word": "invest",
@@ -3583,7 +3748,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈvɛst",
     "meaning": "đầu tư",
-    "example": "Do n't invest all of your time in just one project"
+    "example": "Don't invest all of your time in just one project.",
+    "translation": "Đừng dành toàn bộ thời gian cho một dự án duy nhất."
   },
   {
     "word": "urban",
@@ -3591,7 +3757,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɜːbᵊn",
     "meaning": "thuộc đô thị",
-    "example": "urban development planning initiatives"
+    "example": "urban development planning initiatives",
+    "translation": "các sáng kiến quy hoạch phát triển đô thị"
   },
   {
     "word": "involvement",
@@ -3599,7 +3766,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈvɒlvmənt",
     "meaning": "sự tham gia",
-    "example": "employee involvement in company projects"
+    "example": "employee involvement in company projects",
+    "translation": "sự tham gia của nhân viên vào các dự án của công ty"
   },
   {
     "word": "catering",
@@ -3607,7 +3775,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkeɪtᵊrɪŋ",
     "meaning": "dịch vụ ăn uống",
-    "example": "office event catering services"
+    "example": "office event catering services",
+    "translation": "dịch vụ ăn uống cho sự kiện tại văn phòng"
   },
   {
     "word": "demolition",
@@ -3615,7 +3784,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdɛməˈlɪʃᵊn",
     "meaning": "sự phá dỡ",
-    "example": "building demolition project schedule"
+    "example": "building demolition project schedule",
+    "translation": "lịch trình dự án phá dỡ tòa nhà"
   },
   {
     "word": "conservation",
@@ -3623,7 +3793,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌkɒnsəˈveɪʃᵊn",
     "meaning": "sự bảo tồn",
-    "example": "The company focuses on energy conservation."
+    "example": "The company focuses on energy conservation.",
+    "translation": "Công ty chú trọng tiết kiệm năng lượng."
   },
   {
     "word": "fair",
@@ -3631,7 +3802,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "fˈɛɹ",
     "meaning": "hội chợ",
-    "example": "attend the annual job fair"
+    "example": "attend the annual job fair",
+    "translation": "tham dự hội chợ việc làm hằng năm"
   },
   {
     "word": "caution",
@@ -3639,7 +3811,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkɔːʃᵊn",
     "meaning": "sự cảnh báo",
-    "example": "display a caution sign"
+    "example": "display a caution sign",
+    "translation": "đặt biển cảnh báo"
   },
   {
     "word": "immediately",
@@ -3647,7 +3820,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈmiːdiətli",
     "meaning": "ngay lập tức",
-    "example": "I wrote him an answer immediately (= right away)."
+    "example": "I wrote him an answer immediately (= right away).",
+    "translation": "Tôi viết thư trả lời anh ấy ngay lập tức."
   },
   {
     "word": "express",
@@ -3655,7 +3829,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈsprɛs",
     "meaning": "hỏa tốc",
-    "example": "It's important that this document be there tomorrow, so please send it express mail."
+    "example": "It's important that this document be there tomorrow, so please send it express mail.",
+    "translation": "Tài liệu này cần đến nơi vào ngày mai, nên vui lòng gửi chuyển phát nhanh."
   },
   {
     "word": "memorable",
@@ -3663,7 +3838,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈmɛmᵊrəbᵊl",
     "meaning": "đáng nhớ",
-    "example": "The company party was a memorable event."
+    "example": "The company party was a memorable event.",
+    "translation": "Buổi tiệc của công ty là một sự kiện đáng nhớ."
   },
   {
     "word": "connection",
@@ -3671,7 +3847,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "kəˈnɛkʃᵊn",
     "meaning": "sự kết nối",
-    "example": "I need to make a strong connection with my clients."
+    "example": "I need to make a strong connection with my clients.",
+    "translation": "Tôi cần xây dựng mối quan hệ gắn bó với khách hàng."
   },
   {
     "word": "expertise",
@@ -3679,7 +3856,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɛkspɜːˈtiːz",
     "meaning": "kiến thức chuyên môn",
-    "example": "demonstrate strong technical expertise"
+    "example": "demonstrate strong technical expertise",
+    "translation": "thể hiện chuyên môn kỹ thuật vững vàng"
   },
   {
     "word": "landmark",
@@ -3687,7 +3865,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈlændmɑːk",
     "meaning": "địa danh nổi tiếng",
-    "example": "a famous city landmark building"
+    "example": "a famous city landmark building",
+    "translation": "một tòa nhà nổi tiếng mang tính biểu tượng của thành phố"
   },
   {
     "word": "last minute",
@@ -3695,7 +3874,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "lɑːst ˈmɪnɪt",
     "meaning": "vào phút chót",
-    "example": "She made a last - minute decision to attend the meeting."
+    "example": "She made a last-minute decision to attend the meeting.",
+    "translation": "Cô ấy quyết định tham dự cuộc họp vào phút chót."
   },
   {
     "word": "architectural",
@@ -3703,7 +3883,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɑːkɪˈtɛkʧᵊrᵊl",
     "meaning": "thuộc kiến trúc",
-    "example": "architectural features of the building"
+    "example": "architectural features of the building",
+    "translation": "đặc điểm kiến trúc của tòa nhà"
   },
   {
     "word": "civilization",
@@ -3711,7 +3892,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌsɪvᵊlaɪˈzeɪʃᵊn",
     "meaning": "nền văn minh",
-    "example": "ancient civilizations ' trade routes"
+    "example": "ancient civilizations' trade routes",
+    "translation": "các tuyến đường thương mại của những nền văn minh cổ đại"
   },
   {
     "word": "inconvenience",
@@ -3719,7 +3901,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnkənˈviːniəns",
     "meaning": "sự bất tiện",
-    "example": "And I'll refund the delivery fee to your credit card to compensate you for the inconvenience."
+    "example": "And I'll refund the delivery fee to your credit card to compensate you for the inconvenience.",
+    "translation": "Và tôi sẽ hoàn (tiền) phí giao hàng vào thẻ tín dụng của anh để đền bù cho sự bất tiện."
   },
   {
     "word": "ancient",
@@ -3727,7 +3910,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈeɪnʃᵊnt",
     "meaning": "cổ đại",
-    "example": "study ancient business management practices"
+    "example": "study ancient business management practices",
+    "translation": "nghiên cứu các phương thức quản lý kinh doanh thời cổ đại"
   },
   {
     "word": "renowned",
@@ -3735,7 +3919,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈnaʊnd",
     "meaning": "nổi tiếng",
-    "example": "a renowned expert in the field"
+    "example": "a renowned expert in the field",
+    "translation": "một chuyên gia nổi tiếng trong lĩnh vực này"
   },
   {
     "word": "receipt",
@@ -3743,7 +3928,8 @@ const test7Vocabulary = [
     "level": "A2",
     "pronunciation": "rɪˈsiːt",
     "meaning": "hóa đơn",
-    "example": "Would you like your receipt now, or shall I put it in the bag?"
+    "example": "Would you like your receipt now, or shall I put it in the bag?",
+    "translation": "Bạn muốn nhận hóa đơn ngay hay để tôi cho vào túi?"
   },
   {
     "word": "aboard",
@@ -3751,7 +3937,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌbˈɔɹd",
     "meaning": "trên tàu xe",
-    "example": "all passengers are safely aboard"
+    "example": "all passengers are safely aboard",
+    "translation": "tất cả hành khách đã lên phương tiện an toàn"
   },
   {
     "word": "exchange",
@@ -3759,7 +3946,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪksˈʧeɪnʤ",
     "meaning": "trao đổi",
-    "example": "exchange business cards at meeting"
+    "example": "exchange business cards at meeting",
+    "translation": "trao đổi danh thiếp tại cuộc họp"
   },
   {
     "word": "disappointment",
@@ -3767,7 +3955,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdɪsəˈpɔɪntmənt",
     "meaning": "sự thất vọng",
-    "example": "express deep disappointment with results"
+    "example": "express deep disappointment with results",
+    "translation": "bày tỏ sự thất vọng sâu sắc về kết quả"
   },
   {
     "word": "overtime",
@@ -3775,7 +3964,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈəʊvətaɪm",
     "meaning": "ngoài giờ",
-    "example": "overtime work hours"
+    "example": "overtime work hours",
+    "translation": "số giờ làm thêm"
   },
   {
     "word": "excuse",
@@ -3783,7 +3973,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈskjuːz",
     "meaning": "lời biện minh",
-    "example": "make a poor excuse"
+    "example": "make a poor excuse",
+    "translation": "đưa ra một lời biện hộ thiếu thuyết phục"
   },
   {
     "word": "extension",
@@ -3791,7 +3982,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈstɛnʃᵊn",
     "meaning": "sự gia hạn",
-    "example": "We requested an extension on the project deadline."
+    "example": "We requested an extension on the project deadline.",
+    "translation": "Chúng tôi đã xin gia hạn thời hạn hoàn thành dự án."
   },
   {
     "word": "feedback",
@@ -3799,7 +3991,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfiːdbæk",
     "meaning": "ý kiến phản hồi",
-    "example": "provide valuable customer feedback"
+    "example": "provide valuable customer feedback",
+    "translation": "đưa ra phản hồi có giá trị từ khách hàng"
   },
   {
     "word": "expert",
@@ -3807,7 +4000,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈɛkspɜːt",
     "meaning": "chuyên gia",
-    "example": "Our department head is an expert in financing"
+    "example": "Our department head is an expert in financing",
+    "translation": "Trưởng bộ phận của chúng tôi là chuyên gia về huy động vốn."
   },
   {
     "word": "achievement",
@@ -3815,7 +4009,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈʧiːvmənt",
     "meaning": "thành tựu",
-    "example": "Joseph's achievements in R&D will go down in company history"
+    "example": "Joseph's achievements in R&D will go down in company history",
+    "translation": "Những thành tựu của Joseph trong nghiên cứu và phát triển sẽ đi vào lịch sử công ty."
   },
   {
     "word": "flavor",
@@ -3823,7 +4018,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfleɪvə",
     "meaning": "hương vị",
-    "example": "The company is introducing a new flavor of their product."
+    "example": "The company is introducing a new flavor of their product.",
+    "translation": "Công ty đang giới thiệu một hương vị mới cho sản phẩm của mình."
   },
   {
     "word": "policy",
@@ -3831,7 +4027,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈpɒləsi",
     "meaning": "chính sách",
-    "example": "No smoking is company policy. According to (theo) the rules, staff ca n't smoke inside the office or building."
+    "example": "No smoking is company policy. According to (theo) the rules, staff can't smoke inside the office or building.",
+    "translation": "Cấm hút thuốc là chính sách của công ty. Theo quy định, nhân viên không được hút thuốc trong văn phòng hoặc trong tòa nhà."
   },
   {
     "word": "distracting",
@@ -3839,7 +4036,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈstræktɪŋ",
     "meaning": "gây xao lãng",
-    "example": "The noise outside is very distracting, can we move to a quieter room?"
+    "example": "The noise outside is very distracting, can we move to a quieter room?",
+    "translation": "Tiếng ồn bên ngoài làm tôi rất mất tập trung. Chúng ta có thể chuyển sang phòng yên tĩnh hơn không?"
   },
   {
     "word": "certainly",
@@ -3847,7 +4045,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsɜːtᵊnli",
     "meaning": "chắc chắn",
-    "example": "I will certainly finish the report today."
+    "example": "I will certainly finish the report today.",
+    "translation": "Tôi chắc chắn sẽ hoàn thành báo cáo hôm nay."
   },
   {
     "word": "realize",
@@ -3855,7 +4054,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈrɪəlaɪz",
     "meaning": "nhận ra",
-    "example": "realize the importance of training"
+    "example": "realize the importance of training",
+    "translation": "nhận ra tầm quan trọng của việc đào tạo"
   },
   {
     "word": "present",
@@ -3863,7 +4063,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "pɹˈɛzʌnt",
     "meaning": "trình bày",
-    "example": "I present the new product to the team."
+    "example": "I present the new product to the team.",
+    "translation": "Tôi giới thiệu sản phẩm mới với cả nhóm."
   },
   {
     "word": "itinerary",
@@ -3871,7 +4072,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "aɪˈtɪnᵊrᵊri",
     "meaning": "lịch trình",
-    "example": "I had to change my itinerary when I decided to add two more countries to my vacation"
+    "example": "I had to change my itinerary when I decided to add two more countries to my vacation",
+    "translation": "Tôi phải thay đổi lịch trình khi quyết định ghé thêm hai quốc gia trong kỳ nghỉ."
   },
   {
     "word": "broadcast",
@@ -3879,7 +4081,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbrɔːdkɑːst",
     "meaning": "phát sóng",
-    "example": "broadcast the company announcement"
+    "example": "broadcast the company announcement",
+    "translation": "phát thông báo của công ty"
   },
   {
     "word": "demonstrate",
@@ -3887,7 +4090,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdɛmənstreɪt",
     "meaning": "chứng minh",
-    "example": "The sales team needs to demonstrate the new product."
+    "example": "The sales team needs to demonstrate the new product.",
+    "translation": "Nhóm bán hàng cần trình diễn sản phẩm mới."
   },
   {
     "word": "adjustment",
@@ -3895,7 +4099,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈʤʌstmənt",
     "meaning": "sự điều chỉnh",
-    "example": "I've made a few adjustments to the design."
+    "example": "I've made a few adjustments to the design.",
+    "translation": "Tôi đã điều chỉnh thiết kế một vài chỗ."
   },
   {
     "word": "analyze",
@@ -3903,7 +4108,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈænᵊlaɪz",
     "meaning": "phân tích",
-    "example": "analyze market data carefully"
+    "example": "analyze market data carefully",
+    "translation": "phân tích dữ liệu thị trường một cách cẩn thận"
   },
   {
     "word": "margin",
@@ -3911,7 +4117,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈmɑːʤɪn",
     "meaning": "biên độ dự phòng",
-    "example": "allow a margin for error"
+    "example": "allow a margin for error",
+    "translation": "chừa một khoảng sai số"
   },
   {
     "word": "vacant",
@@ -3919,7 +4126,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈveɪkᵊnt",
     "meaning": "bỏ trống",
-    "example": "a vacant office space available"
+    "example": "a vacant office space available",
+    "translation": "một mặt bằng văn phòng còn trống"
   },
   {
     "word": "authorize",
@@ -3927,7 +4135,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɔːθᵊraɪz",
     "meaning": "ủy quyền",
-    "example": "Can you authorize this document for me?"
+    "example": "Can you authorize this document for me?",
+    "translation": "Bạn có thể phê duyệt tài liệu này giúp tôi không?"
   },
   {
     "word": "storefront",
@@ -3935,7 +4144,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "storefront",
     "meaning": "mặt tiền cửa hàng",
-    "example": "the store's attractive storefront display"
+    "example": "the store's attractive storefront display",
+    "translation": "phần trưng bày bắt mắt ở mặt tiền cửa hàng"
   },
   {
     "word": "assembly",
@@ -3943,7 +4153,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈsɛmbli",
     "meaning": "sự lắp ráp",
-    "example": "A car assembly plant is a place where cars are put together from parts."
+    "example": "A car assembly plant is a place where cars are put together from parts.",
+    "translation": "Nhà máy lắp ráp ô tô là nơi các bộ phận được lắp lại thành xe hoàn chỉnh."
   },
   {
     "word": "short staffed",
@@ -3951,7 +4162,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ʃɔːt stɑːft",
     "meaning": "thiếu nhân sự",
-    "example": "a short staffed department"
+    "example": "a short staffed department",
+    "translation": "một bộ phận đang thiếu nhân sự"
   },
   {
     "word": "yield",
@@ -3959,7 +4171,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "jiːld",
     "meaning": "mang lại",
-    "example": "The company's investment yielded high returns"
+    "example": "The company's investment yielded high returns",
+    "translation": "Khoản đầu tư của công ty mang lại lợi nhuận cao."
   },
   {
     "word": "depart",
@@ -3967,7 +4180,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈpɑːt",
     "meaning": "khởi hành",
-    "example": "Flights for Rome depart from Terminal 3."
+    "example": "Flights for Rome depart from Terminal 3.",
+    "translation": "Các chuyến bay đến Rome khởi hành từ Nhà ga số 3."
   },
   {
     "word": "approach",
@@ -3975,7 +4189,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈprəʊʧ",
     "meaning": "cách tiếp cận",
-    "example": "We need to find a new approach to this problem."
+    "example": "We need to find a new approach to this problem.",
+    "translation": "Chúng ta cần tìm cách tiếp cận mới cho vấn đề này."
   },
   {
     "word": "forecast",
@@ -3983,7 +4198,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈfɔːkɑːst",
     "meaning": "dự báo",
-    "example": "They're forecasting rain."
+    "example": "They're forecasting rain.",
+    "translation": "Họ dự báo trời sẽ mưa."
   },
   {
     "word": "represent",
@@ -3991,7 +4207,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌrɛprɪˈzɛnt",
     "meaning": "đại diện",
-    "example": "represent the company at meetings"
+    "example": "represent the company at meetings",
+    "translation": "đại diện công ty tại các cuộc họp"
   },
   {
     "word": "supervise",
@@ -3999,7 +4216,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsuːpəvaɪz",
     "meaning": "giám sát",
-    "example": "supervise daily office operations"
+    "example": "supervise daily office operations",
+    "translation": "giám sát hoạt động hằng ngày của văn phòng"
   },
   {
     "word": "protective",
@@ -4007,7 +4225,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "prəˈtɛktɪv",
     "meaning": "bảo vệ",
-    "example": "The company has a protective policy for its employees."
+    "example": "The company has a protective policy for its employees.",
+    "translation": "Công ty có chính sách bảo vệ nhân viên."
   },
   {
     "word": "agreement",
@@ -4015,7 +4234,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈɡriːmənt",
     "meaning": "hợp đồng",
-    "example": "According to the agreement, the caterer will also supply the flowers for the event"
+    "example": "According to the agreement, the caterer will also supply the flowers for the event",
+    "translation": "Theo thỏa thuận, bên cung cấp dịch vụ ăn uống cũng sẽ lo hoa cho sự kiện."
   },
   {
     "word": "determine",
@@ -4023,7 +4243,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "dɪˈtɜːmɪn",
     "meaning": "xác định",
-    "example": "No one can determine (= calculate exactly) the amount of money we waste in a year."
+    "example": "No one can determine (= calculate exactly) the amount of money we waste in a year.",
+    "translation": "Không ai có thể tính chính xác số tiền chúng ta lãng phí trong một năm."
   },
   {
     "word": "cookware",
@@ -4031,7 +4252,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "cookware",
     "meaning": "dụng cụ nấu ăn",
-    "example": "supplier of quality restaurant cookware"
+    "example": "supplier of quality restaurant cookware",
+    "translation": "nhà cung cấp dụng cụ nấu ăn chất lượng cho nhà hàng"
   },
   {
     "word": "disposal",
@@ -4039,7 +4261,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈspəʊzᵊl",
     "meaning": "việc xử lý",
-    "example": "the disposal of old equipment"
+    "example": "the disposal of old equipment",
+    "translation": "việc xử lý thiết bị cũ"
   },
   {
     "word": "fit",
@@ -4047,7 +4270,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "fɪt",
     "meaning": "vừa vặn",
-    "example": "This size shirt fits me perfectly."
+    "example": "This size shirt fits me perfectly.",
+    "translation": "Áo sơ mi cỡ này vừa vặn với tôi."
   },
   {
     "word": "practical",
@@ -4055,7 +4279,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpræktɪkᵊl",
     "meaning": "thực tế",
-    "example": "gain practical work experience"
+    "example": "gain practical work experience",
+    "translation": "tích lũy kinh nghiệm làm việc thực tế"
   },
   {
     "word": "astronaut",
@@ -4063,7 +4288,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈæstrənɔːt",
     "meaning": "phi hành gia",
-    "example": "become a professional astronaut"
+    "example": "become a professional astronaut",
+    "translation": "trở thành phi hành gia chuyên nghiệp"
   },
   {
     "word": "guideline",
@@ -4071,7 +4297,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈɡaɪdlaɪn",
     "meaning": "hướng dẫn",
-    "example": "Follow the guidelines for printers to print documents."
+    "example": "Follow the guidelines for printers to print documents.",
+    "translation": "Làm theo hướng dẫn của máy in để in tài liệu."
   },
   {
     "word": "astronomy",
@@ -4079,7 +4306,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈstrɒnəmi",
     "meaning": "thiên văn học",
-    "example": "advanced studies in astronomy"
+    "example": "advanced studies in astronomy",
+    "translation": "nghiên cứu chuyên sâu về thiên văn học"
   },
   {
     "word": "specific",
@@ -4087,7 +4315,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "spəˈsɪfɪk",
     "meaning": "cụ thể",
-    "example": "I want a specific answer. What you said is still very general."
+    "example": "I want a specific answer. What you said is still very general.",
+    "translation": "Tôi muốn một câu trả lời cụ thể. Những gì bạn nói vẫn còn rất chung chung."
   },
   {
     "word": "layover",
@@ -4095,7 +4324,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈleɪˈəʊvə",
     "meaning": "điểm dừng chân quá cảnh",
-    "example": "a long layover in Dubai"
+    "example": "a long layover in Dubai",
+    "translation": "thời gian quá cảnh dài ở Dubai"
   },
   {
     "word": "misunderstanding",
@@ -4103,7 +4333,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌmɪsʌndəˈstændɪŋ",
     "meaning": "sự hiểu lầm",
-    "example": "resolve a serious misunderstanding"
+    "example": "resolve a serious misunderstanding",
+    "translation": "giải quyết một hiểu lầm nghiêm trọng"
   },
   {
     "word": "committee",
@@ -4111,7 +4342,8 @@ const test7Vocabulary = [
     "level": "B2",
     "pronunciation": "kəˈmɪti",
     "meaning": "ủy ban",
-    "example": "The committee had a meeting yesterday. In other words, the board had a meeting yesterday."
+    "example": "The committee had a meeting yesterday. In other words, the board had a meeting yesterday.",
+    "translation": "Ủy ban đã họp hôm qua. Nói cách khác, hội đồng đã có một cuộc họp hôm qua."
   },
   {
     "word": "reassurance",
@@ -4119,7 +4351,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌriːəˈʃʊərᵊns",
     "meaning": "sự trấn an",
-    "example": "provide reassurance to employees"
+    "example": "provide reassurance to employees",
+    "translation": "trấn an nhân viên"
   },
   {
     "word": "occupied",
@@ -4127,7 +4360,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɒkjəpaɪd",
     "meaning": "đang có người sử dụng",
-    "example": "They're all occupied right now."
+    "example": "They're all occupied right now.",
+    "translation": "Hiện giờ tất cả đều đang bận."
   },
   {
     "word": "motivate",
@@ -4135,7 +4369,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈməʊtɪveɪt",
     "meaning": "thúc đẩy",
-    "example": "I need to motivate my team to work harder."
+    "example": "I need to motivate my team to work harder.",
+    "translation": "Tôi cần tạo động lực để nhóm làm việc chăm chỉ hơn."
   },
   {
     "word": "bulletin board",
@@ -4143,7 +4378,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbʊlətɪn bɔːd",
     "meaning": "bảng thông báo",
-    "example": "Check the bulletin board for any new announcements."
+    "example": "Check the bulletin board for any new announcements.",
+    "translation": "Hãy xem bảng tin để biết có thông báo mới nào không."
   },
   {
     "word": "partial",
@@ -4151,7 +4387,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpɑːʃᵊl",
     "meaning": "một phần",
-    "example": "partial payment for the order"
+    "example": "partial payment for the order",
+    "translation": "thanh toán một phần tiền đơn hàng"
   },
   {
     "word": "liquid",
@@ -4159,7 +4396,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈlɪkwɪd",
     "meaning": "ở dạng lỏng",
-    "example": "The company needs to manage its liquid assets."
+    "example": "The company needs to manage its liquid assets.",
+    "translation": "Công ty cần quản lý các tài sản có tính thanh khoản cao."
   },
   {
     "word": "improve",
@@ -4167,7 +4405,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪmˈpruːv",
     "meaning": "cải thiện",
-    "example": "We need to improve our customer service skills."
+    "example": "We need to improve our customer service skills.",
+    "translation": "Chúng ta cần cải thiện kỹ năng chăm sóc khách hàng."
   },
   {
     "word": "garage",
@@ -4175,7 +4414,8 @@ const test7Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɡærɑːʒ",
     "meaning": "nhà để xe",
-    "example": "secure company parking garage"
+    "example": "secure company parking garage",
+    "translation": "nhà để xe an toàn của công ty"
   }
 ];
 
@@ -4186,7 +4426,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈfɪʃᵊli",
     "meaning": "một cách chính thức",
-    "example": "The company officially opened a new office."
+    "example": "The company officially opened a new office.",
+    "translation": "Công ty đã chính thức mở một văn phòng mới."
   },
   {
     "word": "script",
@@ -4194,7 +4435,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "skrɪpt",
     "meaning": "kịch bản",
-    "example": "review the meeting script"
+    "example": "review the meeting script",
+    "translation": "xem lại kịch bản cuộc họp"
   },
   {
     "word": "bulk",
@@ -4202,7 +4444,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "bˈʌlk",
     "meaning": "số lượng lớn",
-    "example": "place a bulk order"
+    "example": "place a bulk order",
+    "translation": "đặt hàng số lượng lớn"
   },
   {
     "word": "improvement",
@@ -4210,7 +4453,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪmˈpruːvmənt",
     "meaning": "sự cải thiện",
-    "example": "The new process led to an improvement."
+    "example": "The new process led to an improvement.",
+    "translation": "Quy trình mới đã mang lại sự cải thiện."
   },
   {
     "word": "alternative",
@@ -4218,7 +4462,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɔltˈɝnʌtɪv",
     "meaning": "phương án thay thế",
-    "example": "The way was blocked, should we take another one? - Okay, let's go by the alternative road."
+    "example": "The way was blocked, should we take another one? - Okay, let's go by the alternative road.",
+    "translation": "Đường bị chặn rồi, chúng ta có nên đi đường khác không? Được, hãy đi theo tuyến đường thay thế."
   },
   {
     "word": "curious",
@@ -4226,7 +4471,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkjʊəriəs",
     "meaning": "tò mò",
-    "example": "curious about market trends"
+    "example": "curious about market trends",
+    "translation": "tò mò về các xu hướng thị trường"
   },
   {
     "word": "clinical",
@@ -4234,7 +4480,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈklɪnɪkᵊl",
     "meaning": "lâm sàng",
-    "example": "review clinical trial results"
+    "example": "review clinical trial results",
+    "translation": "xem xét kết quả thử nghiệm lâm sàng"
   },
   {
     "word": "agriculture",
@@ -4242,7 +4489,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈæɡrɪkʌlʧə",
     "meaning": "nông nghiệp",
-    "example": "modern agriculture development strategies"
+    "example": "modern agriculture development strategies",
+    "translation": "các chiến lược phát triển nông nghiệp hiện đại"
   },
   {
     "word": "allow",
@@ -4250,7 +4498,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈlaʊ",
     "meaning": "cho phép",
-    "example": "Can you allow me to leave early today?"
+    "example": "Can you allow me to leave early today?",
+    "translation": "Bạn có thể cho phép tôi về sớm hôm nay không?"
   },
   {
     "word": "soil",
@@ -4258,7 +4507,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "sɔɪl",
     "meaning": "đất",
-    "example": "company soil analysis report"
+    "example": "company soil analysis report",
+    "translation": "báo cáo phân tích đất của công ty"
   },
   {
     "word": "control",
@@ -4266,7 +4516,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "kənˈtrəʊl",
     "meaning": "kiểm soát",
-    "example": "Please take your medication every day to control your high blood pressure"
+    "example": "Please take your medication every day to control your high blood pressure",
+    "translation": "Vui lòng uống thuốc hằng ngày để kiểm soát huyết áp cao."
   },
   {
     "word": "construction",
@@ -4274,7 +4525,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "kənˈstrʌkʃᵊn",
     "meaning": "việc xây dựng",
-    "example": "The construction project is delayed."
+    "example": "The construction project is delayed.",
+    "translation": "Dự án xây dựng bị chậm tiến độ."
   },
   {
     "word": "respond",
@@ -4282,7 +4534,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈspɒnd",
     "meaning": "phản hồi",
-    "example": "I asked him his name, but he did n't respond."
+    "example": "I asked him his name, but he didn't respond.",
+    "translation": "Tôi hỏi tên anh ấy, nhưng anh ấy không trả lời."
   },
   {
     "word": "official",
@@ -4290,7 +4543,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈfɪʃᵊl",
     "meaning": "chính thức",
-    "example": "The official announcement will be made next week."
+    "example": "The official announcement will be made next week.",
+    "translation": "Thông báo chính thức sẽ được đưa ra vào tuần tới."
   },
   {
     "word": "responsibility",
@@ -4298,7 +4552,8 @@ const test8Vocabulary = [
     "level": "B2",
     "pronunciation": "rɪˌspɒnsɪˈbɪləti",
     "meaning": "trách nhiệm",
-    "example": "Which is great to hear, because we'd like you to take on more responsibility."
+    "example": "Which is great to hear, because we'd like you to take on more responsibility.",
+    "translation": "Nghe vậy thật tốt, vì chúng tôi muốn bạn đảm nhận thêm trách nhiệm."
   },
   {
     "word": "create",
@@ -4306,7 +4561,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "kriˈeɪt",
     "meaning": "tạo ra",
-    "example": "We need to create a new marketing strategy."
+    "example": "We need to create a new marketing strategy.",
+    "translation": "Chúng ta cần xây dựng một chiến lược tiếp thị mới."
   },
   {
     "word": "standard",
@@ -4314,7 +4570,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈstændəd",
     "meaning": "tiêu chuẩn",
-    "example": "Our products meet the industry standard for quality."
+    "example": "Our products meet the industry standard for quality.",
+    "translation": "Sản phẩm của chúng tôi đáp ứng tiêu chuẩn chất lượng của ngành."
   },
   {
     "word": "city hall",
@@ -4322,7 +4579,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "sˈɪti hˈɔl",
     "meaning": "tòa thị chính",
-    "example": "visit the city hall office"
+    "example": "visit the city hall office",
+    "translation": "đến văn phòng tại tòa thị chính"
   },
   {
     "word": "exceed",
@@ -4330,7 +4588,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈsiːd",
     "meaning": "vượt quá",
-    "example": "The sales figures exceeded the target this quarter."
+    "example": "The sales figures exceeded the target this quarter.",
+    "translation": "Doanh số quý này đã vượt chỉ tiêu."
   },
   {
     "word": "wing",
@@ -4338,7 +4597,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "wɪŋ",
     "meaning": "chái nhà",
-    "example": "the new office building wing"
+    "example": "the new office building wing",
+    "translation": "cánh mới của tòa nhà văn phòng"
   },
   {
     "word": "primarily",
@@ -4346,7 +4606,8 @@ const test8Vocabulary = [
     "level": "B2",
     "pronunciation": "praɪˈmɛrᵊli",
     "meaning": "chủ yếu",
-    "example": "The developers are thinking primarily of how to enter the South American market"
+    "example": "The developers are thinking primarily of how to enter the South American market",
+    "translation": "Các nhà phát triển chủ yếu đang cân nhắc cách thâm nhập thị trường Nam Mỹ."
   },
   {
     "word": "publicity",
@@ -4354,7 +4615,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "pʌˈblɪsəti",
     "meaning": "sự quảng bá",
-    "example": "The company needs more publicity for its products."
+    "example": "The company needs more publicity for its products.",
+    "translation": "Công ty cần quảng bá sản phẩm nhiều hơn."
   },
   {
     "word": "compliance",
@@ -4362,7 +4624,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "kəmˈplaɪəns",
     "meaning": "sự tuân thủ",
-    "example": "ensure full regulatory compliance"
+    "example": "ensure full regulatory compliance",
+    "translation": "bảo đảm tuân thủ đầy đủ các quy định"
   },
   {
     "word": "practice",
@@ -4370,7 +4633,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpræktɪs",
     "meaning": "phòng khám",
-    "example": "She is working as a dentist (nha sĩ) at a dental practice."
+    "example": "She is working as a dentist (nha sĩ) at a dental practice.",
+    "translation": "Cô ấy làm nha sĩ tại một phòng khám nha khoa."
   },
   {
     "word": "administer",
@@ -4378,7 +4642,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ədˈmɪnɪstə",
     "meaning": "thi hành",
-    "example": "administer a new company policy"
+    "example": "administer a new company policy",
+    "translation": "triển khai chính sách mới của công ty"
   },
   {
     "word": "rare",
@@ -4386,7 +4651,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "reə",
     "meaning": "hiếm",
-    "example": "a rare opportunity for promotion"
+    "example": "a rare opportunity for promotion",
+    "translation": "một cơ hội thăng chức hiếm có"
   },
   {
     "word": "maintain",
@@ -4394,7 +4660,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "meɪnˈteɪn",
     "meaning": "duy trì",
-    "example": "I've been maintaining a list of office supplies that are in greatest demand"
+    "example": "I've been maintaining a list of office supplies that are in greatest demand",
+    "translation": "Tôi đang duy trì một danh sách các văn phòng phẩm có nhu cầu cao nhất."
   },
   {
     "word": "equipment",
@@ -4402,7 +4669,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈkwɪpmənt",
     "meaning": "thiết bị",
-    "example": "Did you turn off the equipment?"
+    "example": "Did you turn off the equipment?",
+    "translation": "Bạn đã tắt thiết bị chưa?"
   },
   {
     "word": "operate",
@@ -4410,7 +4678,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɒpᵊreɪt",
     "meaning": "vận hành",
-    "example": "The company needs to operate the new machine."
+    "example": "The company needs to operate the new machine.",
+    "translation": "Công ty cần vận hành máy mới."
   },
   {
     "word": "insufficient",
@@ -4418,7 +4687,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnsəˈfɪʃᵊnt",
     "meaning": "không đủ",
-    "example": "insufficient funds for the project"
+    "example": "insufficient funds for the project",
+    "translation": "kinh phí không đủ cho dự án"
   },
   {
     "word": "remotely",
@@ -4426,7 +4696,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈməʊtli",
     "meaning": "từ xa",
-    "example": "I can work remotely during the pandemic."
+    "example": "I can work remotely during the pandemic.",
+    "translation": "Tôi có thể làm việc từ xa trong thời gian dịch bệnh."
   },
   {
     "word": "incomplete",
@@ -4434,7 +4705,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnkəmˈpliːt",
     "meaning": "chưa hoàn thành",
-    "example": "The report is still incomplete."
+    "example": "The report is still incomplete.",
+    "translation": "Báo cáo vẫn chưa hoàn thành."
   },
   {
     "word": "autonomous",
@@ -4442,7 +4714,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɔːˈtɒnəməs",
     "meaning": "tự chủ",
-    "example": "an autonomous work team"
+    "example": "an autonomous work team",
+    "translation": "một nhóm làm việc tự chủ"
   },
   {
     "word": "monitor",
@@ -4450,7 +4723,8 @@ const test8Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈmɒnɪtə",
     "meaning": "giám sát",
-    "example": "Your doctor will monitor your blood pressure (huyết áp). He will regularly check your blood pressure."
+    "example": "Your doctor will monitor your blood pressure (huyết áp). He will regularly check your blood pressure.",
+    "translation": "Bác sĩ sẽ theo dõi huyết áp của bạn. Ông ấy sẽ kiểm tra huyết áp thường xuyên."
   },
   {
     "word": "paperwork",
@@ -4458,7 +4732,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpeɪpəwɜːk",
     "meaning": "thủ tục giấy tờ",
-    "example": "I've got a lot of paperwork to do, such as writing letters and reports."
+    "example": "I've got a lot of paperwork to do, such as writing letters and reports.",
+    "translation": "Tôi có nhiều việc giấy tờ phải làm, chẳng hạn như viết thư và báo cáo."
   },
   {
     "word": "degree",
@@ -4466,7 +4741,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈɡriː",
     "meaning": "mức độ",
-    "example": "assess the degree of risk"
+    "example": "assess the degree of risk",
+    "translation": "đánh giá mức độ rủi ro"
   },
   {
     "word": "objection",
@@ -4474,7 +4750,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əbˈʤɛkʃᵊn",
     "meaning": "sự phản đối",
-    "example": "raise an objection to the proposal"
+    "example": "raise an objection to the proposal",
+    "translation": "nêu ý kiến phản đối đề xuất"
   },
   {
     "word": "calculate",
@@ -4482,7 +4759,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkælkjəleɪt",
     "meaning": "tính toán",
-    "example": "calculate project costs accurately"
+    "example": "calculate project costs accurately",
+    "translation": "tính toán chính xác chi phí dự án"
   },
   {
     "word": "pain",
@@ -4490,7 +4768,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "peɪn",
     "meaning": "sự đau đớn",
-    "example": "report workplace pain"
+    "example": "report workplace pain",
+    "translation": "báo cáo tình trạng đau nhức tại nơi làm việc"
   },
   {
     "word": "apply",
@@ -4498,7 +4777,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈplaɪ",
     "meaning": "nộp đơn",
-    "example": "The college graduate applied for three jobs and received three offers."
+    "example": "The college graduate applied for three jobs and received three offers.",
+    "translation": "Người vừa tốt nghiệp đại học đã ứng tuyển ba công việc và nhận được ba lời mời làm việc."
   },
   {
     "word": "firm",
@@ -4506,7 +4786,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "fˈɝm",
     "meaning": "vững chắc",
-    "example": "a firm commitment to quality"
+    "example": "a firm commitment to quality",
+    "translation": "cam kết vững chắc về chất lượng"
   },
   {
     "word": "worth",
@@ -4514,7 +4795,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "wɜːθ",
     "meaning": "đáng giá",
-    "example": "a project worth investing in"
+    "example": "a project worth investing in",
+    "translation": "một dự án đáng để đầu tư"
   },
   {
     "word": "position",
@@ -4522,7 +4804,8 @@ const test8Vocabulary = [
     "level": "A2",
     "pronunciation": "pəˈzɪʃᵊn",
     "meaning": "tư thế",
-    "example": "Let me tilt your head to a more comfortable position for you"
+    "example": "Let me tilt your head to a more comfortable position for you",
+    "translation": "Để tôi nghiêng đầu bạn sang vị trí thoải mái hơn."
   },
   {
     "word": "laboratory",
@@ -4530,7 +4813,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ləˈbɒrətᵊri",
     "meaning": "phòng thí nghiệm",
-    "example": "a research laboratory facility"
+    "example": "a research laboratory facility",
+    "translation": "một cơ sở phòng thí nghiệm nghiên cứu"
   },
   {
     "word": "assist",
@@ -4538,7 +4822,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈsɪst",
     "meaning": "hỗ trợ",
-    "example": "I'm happy to assist you with this project."
+    "example": "I'm happy to assist you with this project.",
+    "translation": "Tôi rất sẵn lòng hỗ trợ bạn trong dự án này."
   },
   {
     "word": "comfortable",
@@ -4546,7 +4831,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkʌmfᵊtəbᵊl",
     "meaning": "thoải mái",
-    "example": "It's a very comfortable chair."
+    "example": "It's a very comfortable chair.",
+    "translation": "Chiếc ghế này rất thoải mái."
   },
   {
     "word": "pillow",
@@ -4554,7 +4840,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpɪləʊ",
     "meaning": "gối",
-    "example": "comfortable hotel room pillow"
+    "example": "comfortable hotel room pillow",
+    "translation": "chiếc gối êm ái trong phòng khách sạn"
   },
   {
     "word": "productive",
@@ -4562,7 +4849,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "prəˈdʌktɪv",
     "meaning": "năng suất",
-    "example": "We had a very productive meeting, a lot of problems were solved."
+    "example": "We had a very productive meeting, a lot of problems were solved.",
+    "translation": "Chúng tôi đã có một cuộc họp rất hiệu quả và giải quyết được nhiều vấn đề."
   },
   {
     "word": "compliment",
@@ -4570,7 +4858,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkɒmplɪmənt",
     "meaning": "lời khen ngợi",
-    "example": "The client gave me a nice compliment on my work."
+    "example": "The client gave me a nice compliment on my work.",
+    "translation": "Khách hàng đã dành lời khen cho công việc của tôi."
   },
   {
     "word": "assignment",
@@ -4578,7 +4867,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈsaɪnmənt",
     "meaning": "nhiệm vụ được giao",
-    "example": "Marie had a very important work last week. The boss gave her that assignment."
+    "example": "Marie had a very important work last week. The boss gave her that assignment.",
+    "translation": "Tuần trước Marie có một nhiệm vụ rất quan trọng. Sếp đã giao nhiệm vụ đó cho cô ấy."
   },
   {
     "word": "misinformation",
@@ -4586,7 +4876,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌmɪsˌɪnfəˈmeɪʃᵊn",
     "meaning": "thông tin sai lệch",
-    "example": "correct any company misinformation"
+    "example": "correct any company misinformation",
+    "translation": "đính chính mọi thông tin sai lệch về công ty"
   },
   {
     "word": "predict",
@@ -4594,7 +4885,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "prɪˈdɪkt",
     "meaning": "dự đoán",
-    "example": "I predicted this restaurant would become popuplar and I was right"
+    "example": "I predicted this restaurant would become popular, and I was right.",
+    "translation": "Tôi dự đoán nhà hàng này sẽ trở nên nổi tiếng, và tôi đã đoán đúng."
   },
   {
     "word": "rebook",
@@ -4602,7 +4894,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌriːˈbʊk",
     "meaning": "đặt lại lịch",
-    "example": "rebook the client meeting"
+    "example": "rebook the client meeting",
+    "translation": "đặt lại lịch họp với khách hàng"
   },
   {
     "word": "satisfaction",
@@ -4610,7 +4903,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌsætɪsˈfækʃᵊn",
     "meaning": "sự hài lòng",
-    "example": "The customers expressed their satisfaction with the service."
+    "example": "The customers expressed their satisfaction with the service.",
+    "translation": "Khách hàng bày tỏ sự hài lòng với dịch vụ."
   },
   {
     "word": "organizer",
@@ -4618,7 +4912,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɔːɡᵊnaɪzə",
     "meaning": "người tổ chức",
-    "example": "the annual conference organizer"
+    "example": "the annual conference organizer",
+    "translation": "đơn vị tổ chức hội nghị thường niên"
   },
   {
     "word": "informational",
@@ -4626,7 +4921,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnfəˈmeɪʃᵊnᵊl",
     "meaning": "mang tính thông tin",
-    "example": "provide informational materials to clients"
+    "example": "provide informational materials to clients",
+    "translation": "cung cấp tài liệu thông tin cho khách hàng"
   },
   {
     "word": "doubt",
@@ -4634,7 +4930,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "daʊt",
     "meaning": "nghi ngờ",
-    "example": "doubt the accuracy of the report"
+    "example": "doubt the accuracy of the report",
+    "translation": "nghi ngờ độ chính xác của báo cáo"
   },
   {
     "word": "agenda",
@@ -4642,7 +4939,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈʤɛndə",
     "meaning": "chương trình nghị sự",
-    "example": "The agenda for the meeting includes several important topics."
+    "example": "The agenda for the meeting includes several important topics.",
+    "translation": "Cuộc họp có nhiều chủ đề quan trọng trong chương trình nghị sự."
   },
   {
     "word": "inclement weather",
@@ -4650,7 +4948,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈklɛmənt ˈwɛðə",
     "meaning": "thời tiết khắc nghiệt",
-    "example": "postpone the event due to inclement weather"
+    "example": "postpone the event due to inclement weather",
+    "translation": "hoãn sự kiện do thời tiết xấu"
   },
   {
     "word": "alert",
@@ -4658,7 +4957,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈlɜːt",
     "meaning": "sự báo động",
-    "example": "The fire alarm went off, causing an alert."
+    "example": "The fire alarm went off, causing an alert.",
+    "translation": "Chuông báo cháy reo lên, phát tín hiệu cảnh báo."
   },
   {
     "word": "amazement",
@@ -4666,7 +4966,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈmeɪzmənt",
     "meaning": "sự kinh ngạc",
-    "example": "to the management's amazement"
+    "example": "to the management's amazement",
+    "translation": "khiến ban quản lý vô cùng kinh ngạc"
   },
   {
     "word": "rake",
@@ -4674,7 +4975,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ɹˈeɪk",
     "meaning": "thu về",
-    "example": "rake in substantial annual profits"
+    "example": "rake in substantial annual profits",
+    "translation": "thu về khoản lợi nhuận đáng kể hằng năm"
   },
   {
     "word": "handle",
@@ -4682,7 +4984,8 @@ const test8Vocabulary = [
     "level": "A1",
     "pronunciation": "hˈændʌl",
     "meaning": "xử lý",
-    "example": "Can you handle this client's complaint?"
+    "example": "Can you handle this client's complaint?",
+    "translation": "Bạn có thể xử lý khiếu nại của khách hàng này không?"
   },
   {
     "word": "climb",
@@ -4690,7 +4993,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "klaɪm",
     "meaning": "tăng lên",
-    "example": "sales figures climb steadily"
+    "example": "sales figures climb steadily",
+    "translation": "doanh số tăng đều đặn"
   },
   {
     "word": "transplant",
@@ -4698,7 +5002,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "trænˈsplɑːnt",
     "meaning": "cấy ghép",
-    "example": "The surgery to transplant the organ was successful."
+    "example": "The surgery to transplant the organ was successful.",
+    "translation": "Ca phẫu thuật ghép nội tạng đã thành công."
   },
   {
     "word": "unload",
@@ -4706,7 +5011,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌnˈləʊd",
     "meaning": "dỡ hàng",
-    "example": "quickly unload the new shipment"
+    "example": "quickly unload the new shipment",
+    "translation": "nhanh chóng dỡ lô hàng mới"
   },
   {
     "word": "automated",
@@ -4714,7 +5020,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɔːtəmeɪtɪd",
     "meaning": "tự động hóa",
-    "example": "The new system has an automated process for ordering supplies."
+    "example": "The new system has an automated process for ordering supplies.",
+    "translation": "Hệ thống mới có quy trình tự động để đặt mua vật tư."
   },
   {
     "word": "ceiling",
@@ -4722,7 +5029,8 @@ const test8Vocabulary = [
     "level": "A2",
     "pronunciation": "ˈsiːlɪŋ",
     "meaning": "trần nhà",
-    "example": "The lights are hanging from the ceiling above us."
+    "example": "The lights are hanging from the ceiling above us.",
+    "translation": "Những chiếc đèn được treo trên trần ngay phía trên chúng ta."
   },
   {
     "word": "machinery",
@@ -4730,7 +5038,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "məˈʃiːnᵊri",
     "meaning": "máy móc",
-    "example": "new office machinery installation"
+    "example": "new office machinery installation",
+    "translation": "việc lắp đặt máy móc mới tại văn phòng"
   },
   {
     "word": "flyer",
@@ -4738,7 +5047,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈflaɪə",
     "meaning": "tờ rơi",
-    "example": "I got a flyer about the new product launch."
+    "example": "I got a flyer about the new product launch.",
+    "translation": "Tôi nhận được một tờ rơi về đợt ra mắt sản phẩm mới."
   },
   {
     "word": "varied",
@@ -4746,7 +5056,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈveərɪd",
     "meaning": "đa dạng",
-    "example": "a varied range of products"
+    "example": "a varied range of products",
+    "translation": "một loạt sản phẩm đa dạng"
   },
   {
     "word": "intersection",
@@ -4754,7 +5065,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪntəˈsɛkʃᵊn",
     "meaning": "giao lộ",
-    "example": "There is a stop sign at the intersection."
+    "example": "There is a stop sign at the intersection.",
+    "translation": "Có biển dừng ở giao lộ."
   },
   {
     "word": "flat rate",
@@ -4762,7 +5074,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "flæt reɪt",
     "meaning": "mức giá cố định",
-    "example": "charge a flat rate for services"
+    "example": "charge a flat rate for services",
+    "translation": "áp dụng mức phí cố định cho dịch vụ"
   },
   {
     "word": "patio",
@@ -4770,7 +5083,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpætiəʊ",
     "meaning": "sân hiên",
-    "example": "a spacious outdoor patio area"
+    "example": "a spacious outdoor patio area",
+    "translation": "khu sân ngoài trời rộng rãi"
   },
   {
     "word": "outdoor",
@@ -4778,7 +5092,8 @@ const test8Vocabulary = [
     "level": "A2",
     "pronunciation": "ˈaʊtˌdɔː",
     "meaning": "ngoài trời",
-    "example": "Would you like indoor or outdoor seating?"
+    "example": "Would you like indoor or outdoor seating?",
+    "translation": "Bạn muốn ngồi trong nhà hay ngoài trời?"
   },
   {
     "word": "covered",
@@ -4786,7 +5101,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "kˈʌvɝd",
     "meaning": "có mái che",
-    "example": "a covered parking area"
+    "example": "a covered parking area",
+    "translation": "khu vực đỗ xe có mái che"
   },
   {
     "word": "performer",
@@ -4794,7 +5110,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "pəˈfɔːmə",
     "meaning": "người làm việc",
-    "example": "recognize the best company performer"
+    "example": "recognize the best company performer",
+    "translation": "vinh danh nhân viên có thành tích tốt nhất công ty"
   },
   {
     "word": "rug",
@@ -4802,7 +5119,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "rʌɡ",
     "meaning": "thảm trải sàn",
-    "example": "new office rug for lobby"
+    "example": "new office rug for lobby",
+    "translation": "thảm văn phòng mới cho khu vực sảnh"
   },
   {
     "word": "broadcast",
@@ -4810,7 +5128,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbrɔːdkɑːst",
     "meaning": "chương trình phát sóng",
-    "example": "review the latest broadcast"
+    "example": "review the latest broadcast",
+    "translation": "xem lại chương trình phát sóng mới nhất"
   },
   {
     "word": "flowerpot",
@@ -4818,7 +5137,8 @@ const test8Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈflaʊəpɒt",
     "meaning": "chậu hoa",
-    "example": "decorative office flowerpot on desk"
+    "example": "decorative office flowerpot on desk",
+    "translation": "chậu hoa trang trí trên bàn làm việc"
   }
 ];
 
@@ -4829,7 +5149,8 @@ const test9Vocabulary = [
     "level": "B2",
     "pronunciation": "pəˈsjuː",
     "meaning": "theo đuổi",
-    "example": "He can now pursue his dream of becoming a painter (họa sĩ)."
+    "example": "He can now pursue his dream of becoming a painter (họa sĩ).",
+    "translation": "Giờ đây anh ấy có thể theo đuổi ước mơ trở thành họa sĩ."
   },
   {
     "word": "decrease",
@@ -4837,7 +5158,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈkriːs",
     "meaning": "giảm bớt",
-    "example": "The company will decrease my salary (lương). In other words, the company will cut down on my salary."
+    "example": "The company will decrease my salary (lương). In other words, the company will cut down on my salary.",
+    "translation": "Công ty sẽ giảm lương của tôi. Nói cách khác, công ty sẽ cắt bớt tiền lương của tôi."
   },
   {
     "word": "procedure",
@@ -4845,7 +5167,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "prəˈsiːʤə",
     "meaning": "quy trình",
-    "example": "The new procedure will be implemented next week."
+    "example": "The new procedure will be implemented next week.",
+    "translation": "Quy trình mới sẽ được triển khai vào tuần tới."
   },
   {
     "word": "eventually",
@@ -4853,7 +5176,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪvˈɛntʃʌwʌli",
     "meaning": "cuối cùng",
-    "example": "eventually reach our business goals"
+    "example": "eventually reach our business goals",
+    "translation": "cuối cùng đạt được các mục tiêu kinh doanh của chúng ta"
   },
   {
     "word": "handbook",
@@ -4861,7 +5185,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈhændbʊk",
     "meaning": "sổ tay hướng dẫn",
-    "example": "review the company policy handbook"
+    "example": "review the company policy handbook",
+    "translation": "xem lại sổ tay chính sách của công ty"
   },
   {
     "word": "leftover",
@@ -4869,7 +5194,8 @@ const test9Vocabulary = [
     "level": "A2",
     "pronunciation": "ˈlɛftˈəʊvə",
     "meaning": "còn thừa",
-    "example": "My mom told me to put leftover food in the refrigerator."
+    "example": "My mom told me to put leftover food in the refrigerator.",
+    "translation": "Mẹ bảo tôi cất thức ăn thừa vào tủ lạnh."
   },
   {
     "word": "comprehensive",
@@ -4877,7 +5203,8 @@ const test9Vocabulary = [
     "level": "B2",
     "pronunciation": "ˌkɒmprɪˈhɛnsɪv",
     "meaning": "toàn diện",
-    "example": "Our travel agent gave us a comprehensive travel package, including rail passes"
+    "example": "Our travel agent gave us a comprehensive travel package, including rail passes",
+    "translation": "Nhân viên đại lý du lịch đã cung cấp cho chúng tôi một gói du lịch trọn gói, gồm cả vé đi tàu."
   },
   {
     "word": "unnecessary",
@@ -4885,7 +5212,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌnˈnɛsəsɛri",
     "meaning": "không cần thiết",
-    "example": "avoid unnecessary company expenses this quarter"
+    "example": "avoid unnecessary company expenses this quarter",
+    "translation": "tránh những khoản chi không cần thiết của công ty trong quý này"
   },
   {
     "word": "immediate",
@@ -4893,7 +5221,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈmiːdiət",
     "meaning": "ngay lập tức",
-    "example": "take immediate action on the report"
+    "example": "take immediate action on the report",
+    "translation": "xử lý ngay vấn đề nêu trong báo cáo"
   },
   {
     "word": "mixture",
@@ -4901,7 +5230,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈmɪksʧə",
     "meaning": "hỗn hợp",
-    "example": "The chef added a mixture of spices to the dish."
+    "example": "The chef added a mixture of spices to the dish.",
+    "translation": "Đầu bếp cho một hỗn hợp gia vị vào món ăn."
   },
   {
     "word": "publication",
@@ -4909,7 +5239,8 @@ const test9Vocabulary = [
     "level": "B2",
     "pronunciation": "ˌpʌblɪˈkeɪʃᵊn",
     "meaning": "ấn phẩm",
-    "example": "A publication is a printed work (as a book or magazine) made for sale or distribution (phân phối)."
+    "example": "A publication is a printed work (as a book or magazine) made for sale or distribution (phân phối).",
+    "translation": "Ấn phẩm là một tác phẩm in, chẳng hạn như sách hoặc tạp chí, được làm ra để bán hoặc phân phối."
   },
   {
     "word": "watery",
@@ -4917,7 +5248,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈwɔːtᵊri",
     "meaning": "loãng",
-    "example": "watery consistency of the product"
+    "example": "watery consistency of the product",
+    "translation": "độ lỏng như nước của sản phẩm"
   },
   {
     "word": "lane",
@@ -4925,7 +5257,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "leɪn",
     "meaning": "làn đường",
-    "example": "construction in the right lane"
+    "example": "construction in the right lane",
+    "translation": "thi công ở làn đường bên phải"
   },
   {
     "word": "discarded",
@@ -4933,7 +5266,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪskˈɑɹdɪd",
     "meaning": "bị loại bỏ",
-    "example": "proper disposal of discarded equipment"
+    "example": "proper disposal of discarded equipment",
+    "translation": "xử lý đúng cách các thiết bị đã bị loại bỏ"
   },
   {
     "word": "installation",
@@ -4941,7 +5275,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnstəˈleɪʃᵊn",
     "meaning": "việc cài đặt",
-    "example": "complete the software installation process"
+    "example": "complete the software installation process",
+    "translation": "hoàn tất quá trình cài đặt phần mềm"
   },
   {
     "word": "shred",
@@ -4949,7 +5284,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ʃrɛd",
     "meaning": "hủy bằng máy",
-    "example": "shred confidential company documents"
+    "example": "shred confidential company documents",
+    "translation": "cắt vụn các tài liệu mật của công ty"
   },
   {
     "word": "exercise",
@@ -4957,7 +5293,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛksəsaɪz",
     "meaning": "bài tập",
-    "example": "The employees do exercises every morning."
+    "example": "The employees do exercises every morning.",
+    "translation": "Các nhân viên tập thể dục mỗi sáng."
   },
   {
     "word": "intrigued",
@@ -4965,7 +5302,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈtriːɡd",
     "meaning": "bị thu hút",
-    "example": "employees were intrigued by the proposal"
+    "example": "employees were intrigued by the proposal",
+    "translation": "Nhân viên rất tò mò về bản đề xuất."
   },
   {
     "word": "form",
@@ -4973,7 +5311,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "fˈɔɹm",
     "meaning": "biểu mẫu",
-    "example": "complete the required company form"
+    "example": "complete the required company form",
+    "translation": "điền đầy đủ biểu mẫu bắt buộc của công ty"
   },
   {
     "word": "decision",
@@ -4981,7 +5320,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈsɪʒᵊn",
     "meaning": "quyết định",
-    "example": "The manager made the final decision."
+    "example": "The manager made the final decision.",
+    "translation": "Người quản lý đã đưa ra quyết định cuối cùng."
   },
   {
     "word": "enrollment",
@@ -4989,7 +5329,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈrəʊlmənt",
     "meaning": "sự đăng ký",
-    "example": "manage employee training enrollment numbers"
+    "example": "manage employee training enrollment numbers",
+    "translation": "quản lý số lượng nhân viên đăng ký đào tạo"
   },
   {
     "word": "praise",
@@ -4997,7 +5338,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "preɪz",
     "meaning": "khen ngợi",
-    "example": "praise employees for their efforts"
+    "example": "praise employees for their efforts",
+    "translation": "khen ngợi nhân viên vì những nỗ lực của họ"
   },
   {
     "word": "register",
@@ -5005,7 +5347,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈrɛʤɪstə",
     "meaning": "sổ đăng ký",
-    "example": "According to the register, more than 250 people attended the afternoon seminar"
+    "example": "According to the register, more than 250 people attended the afternoon seminar",
+    "translation": "Theo danh sách đăng ký, hơn 250 người đã tham dự hội thảo buổi chiều."
   },
   {
     "word": "encouragement",
@@ -5013,7 +5356,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈkʌrɪʤmənt",
     "meaning": "sự khuyến khích",
-    "example": "Let me offer you some encouragement about your crooked teeth"
+    "example": "Let me offer you some encouragement about your crooked teeth",
+    "translation": "Để tôi động viên bạn đôi điều về hàm răng mọc lệch của bạn."
   },
   {
     "word": "exclusive",
@@ -5021,7 +5365,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪkˈskluːsɪv",
     "meaning": "độc quyền",
-    "example": "The company has an exclusive contract with the supplier."
+    "example": "The company has an exclusive contract with the supplier.",
+    "translation": "Công ty có hợp đồng độc quyền với nhà cung cấp."
   },
   {
     "word": "intensive",
@@ -5029,7 +5374,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪntˈɛnsɪv",
     "meaning": "chuyên sâu",
-    "example": "intensive training program for employees"
+    "example": "intensive training program for employees",
+    "translation": "chương trình đào tạo chuyên sâu cho nhân viên"
   },
   {
     "word": "belongings",
@@ -5037,7 +5383,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "bɪˈlɒŋɪŋz",
     "meaning": "đồ dùng cá nhân",
-    "example": "Some of my belongings are a book, a wallet, a headset, a pair of sunglasses and a tablet."
+    "example": "Some of my belongings are a book, a wallet, a headset, a pair of sunglasses and a tablet.",
+    "translation": "Một số đồ dùng của tôi gồm sách, ví, tai nghe, kính râm và máy tính bảng."
   },
   {
     "word": "opening",
@@ -5045,7 +5392,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈoʊpʌnɪŋ",
     "meaning": "vị trí tuyển dụng",
-    "example": "current job opening for manager"
+    "example": "current job opening for manager",
+    "translation": "vị trí quản lý đang tuyển dụng"
   },
   {
     "word": "obtain",
@@ -5053,7 +5401,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əbˈteɪn",
     "meaning": "có được",
-    "example": "We need to obtain the necessary documents."
+    "example": "We need to obtain the necessary documents.",
+    "translation": "Chúng ta cần lấy được các tài liệu cần thiết."
   },
   {
     "word": "retire",
@@ -5061,7 +5410,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈtaɪə",
     "meaning": "nghỉ hưu",
-    "example": "plan to retire next year"
+    "example": "plan to retire next year",
+    "translation": "dự định nghỉ hưu vào năm sau"
   },
   {
     "word": "refer",
@@ -5069,7 +5419,8 @@ const test9Vocabulary = [
     "level": "B2",
     "pronunciation": "rɪˈfɜː",
     "meaning": "nhắc đến",
-    "example": "As soon as Agnes referred to the failed treatment, everyone's mood soured"
+    "example": "As soon as Agnes referred to the failed treatment, everyone's mood soured",
+    "translation": "Ngay khi Agnes nhắc đến việc điều trị thất bại, tâm trạng của mọi người trở nên nặng nề."
   },
   {
     "word": "publish",
@@ -5077,7 +5428,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpʌblɪʃ",
     "meaning": "xuất bản",
-    "example": "The magazine will publish the article next month."
+    "example": "The magazine will publish the article next month.",
+    "translation": "Tạp chí sẽ đăng bài viết vào tháng tới."
   },
   {
     "word": "promotion",
@@ -5085,7 +5437,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "prəˈməʊʃᵊn",
     "meaning": "sự thăng chức",
-    "example": "Who received the promotion to department director?"
+    "example": "Who received the promotion to department director?",
+    "translation": "Ai được thăng chức lên vị trí giám đốc bộ phận?"
   },
   {
     "word": "reassign",
@@ -5093,7 +5446,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌriːəˈsaɪn",
     "meaning": "phân công lại",
-    "example": "reassign employees to new tasks"
+    "example": "reassign employees to new tasks",
+    "translation": "phân công lại nhân viên sang nhiệm vụ mới"
   },
   {
     "word": "sturdy",
@@ -5101,7 +5455,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈstɜːdi",
     "meaning": "chắc chắn",
-    "example": "a sturdy office desk"
+    "example": "a sturdy office desk",
+    "translation": "một chiếc bàn làm việc chắc chắn"
   },
   {
     "word": "inadequate",
@@ -5109,7 +5464,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈnædɪkwət",
     "meaning": "không đầy đủ",
-    "example": "inadequate training for employees"
+    "example": "inadequate training for employees",
+    "translation": "việc đào tạo nhân viên chưa đầy đủ"
   },
   {
     "word": "admission",
@@ -5117,7 +5473,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ədˈmɪʃᵊn",
     "meaning": "quyền vào cửa",
-    "example": "Admission to the museum is free. That means you do n't have to pay money to enter the museum."
+    "example": "Admission to the museum is free. That means you don't have to pay money to enter the museum.",
+    "translation": "Bảo tàng miễn phí vào cửa. Tức là bạn không phải trả tiền để vào tham quan."
   },
   {
     "word": "attractive",
@@ -5125,7 +5482,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈtræktɪv",
     "meaning": "hấp dẫn",
-    "example": "an attractive job offer"
+    "example": "an attractive job offer",
+    "translation": "một lời mời làm việc hấp dẫn"
   },
   {
     "word": "ongoing",
@@ -5133,7 +5491,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɒŋˈɡəʊɪŋ",
     "meaning": "đang diễn ra",
-    "example": "The company is dealing with an ongoing project."
+    "example": "The company is dealing with an ongoing project.",
+    "translation": "Công ty đang xử lý một dự án còn dang dở."
   },
   {
     "word": "attendance",
@@ -5141,7 +5500,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈtɛndᵊns",
     "meaning": "sự tham dự",
-    "example": "Good attendance is important for your job performance."
+    "example": "Good attendance is important for your job performance.",
+    "translation": "Đi làm đầy đủ rất quan trọng đối với hiệu quả công việc của bạn."
   },
   {
     "word": "sustainable",
@@ -5149,7 +5509,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "səˈsteɪnəbᵊl",
     "meaning": "bền vững",
-    "example": "We need a sustainable business model for the future."
+    "example": "We need a sustainable business model for the future.",
+    "translation": "Chúng ta cần một mô hình kinh doanh bền vững cho tương lai."
   },
   {
     "word": "cleanliness",
@@ -5157,7 +5518,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈklɛnlɪnəs",
     "meaning": "sự sạch sẽ",
-    "example": "maintain office cleanliness standards"
+    "example": "maintain office cleanliness standards",
+    "translation": "duy trì các tiêu chuẩn vệ sinh văn phòng"
   },
   {
     "word": "method",
@@ -5165,7 +5527,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈmɛθəd",
     "meaning": "phương pháp",
-    "example": "What is the best method to solve this problem?"
+    "example": "What is the best method to solve this problem?",
+    "translation": "Phương pháp tốt nhất để giải quyết vấn đề này là gì?"
   },
   {
     "word": "consideration",
@@ -5173,7 +5536,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "kənˌsɪdəˈreɪʃᵊn",
     "meaning": "yếu tố cần xem xét",
-    "example": "important consideration for the project"
+    "example": "important consideration for the project",
+    "translation": "một điều quan trọng cần cân nhắc cho dự án"
   },
   {
     "word": "measure",
@@ -5181,7 +5545,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈmɛʒə",
     "meaning": "đo lường",
-    "example": "Can you measure the length of the table?"
+    "example": "Can you measure the length of the table?",
+    "translation": "Bạn có thể đo chiều dài của chiếc bàn không?"
   },
   {
     "word": "sourcing",
@@ -5189,7 +5554,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsɔːsɪŋ",
     "meaning": "tìm nguồn cung ứng",
-    "example": "strategic sourcing of raw materials"
+    "example": "strategic sourcing of raw materials",
+    "translation": "tìm nguồn cung nguyên liệu theo chiến lược"
   },
   {
     "word": "intend",
@@ -5197,7 +5563,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈtɛnd",
     "meaning": "dự định",
-    "example": "Do you intend to return the car to this location or to another location?"
+    "example": "Do you intend to return the car to this location or to another location?",
+    "translation": "Bạn định trả xe tại đây hay ở một địa điểm khác?"
   },
   {
     "word": "sanitize",
@@ -5205,7 +5572,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsænɪtaɪz",
     "meaning": "khử trùng",
-    "example": "sanitize all shared office equipment"
+    "example": "sanitize all shared office equipment",
+    "translation": "khử khuẩn tất cả thiết bị văn phòng dùng chung"
   },
   {
     "word": "recipe",
@@ -5213,7 +5581,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈrɛsɪpi",
     "meaning": "công thức",
-    "example": "Here's a copy of the recipe."
+    "example": "Here's a copy of the recipe.",
+    "translation": "Đây là một bản sao của công thức nấu ăn."
   },
   {
     "word": "previously",
@@ -5221,7 +5590,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "pɹˈiviʌsli",
     "meaning": "trước đây",
-    "example": "previously discussed project details"
+    "example": "previously discussed project details",
+    "translation": "các chi tiết dự án đã thảo luận trước đó"
   },
   {
     "word": "combine",
@@ -5229,7 +5599,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "kəmˈbaɪn",
     "meaning": "kết hợp",
-    "example": "combine two departments effectively"
+    "example": "combine two departments effectively",
+    "translation": "gộp hai bộ phận một cách hiệu quả"
   },
   {
     "word": "nutrition",
@@ -5237,7 +5608,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "njuːˈtrɪʃᵊn",
     "meaning": "dinh dưỡng",
-    "example": "A balanced diet provides good nutrition."
+    "example": "A balanced diet provides good nutrition.",
+    "translation": "Chế độ ăn cân bằng cung cấp đầy đủ dưỡng chất."
   },
   {
     "word": "inspiration",
@@ -5245,7 +5617,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnspɪˈreɪʃᵊn",
     "meaning": "nguồn cảm hứng",
-    "example": "His work is an inspiration to the marketing department."
+    "example": "His work is an inspiration to the marketing department.",
+    "translation": "Công việc của anh ấy là nguồn cảm hứng cho bộ phận tiếp thị."
   },
   {
     "word": "personalized",
@@ -5253,7 +5626,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "pˈɝsʌnʌlˌaɪzd",
     "meaning": "cá nhân hóa",
-    "example": "personalized customer service experience"
+    "example": "personalized customer service experience",
+    "translation": "trải nghiệm chăm sóc khách hàng được cá nhân hóa"
   },
   {
     "word": "contemporary",
@@ -5261,7 +5635,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "kʌntˈɛmpɝˌɛɹi",
     "meaning": "hiện đại",
-    "example": "contemporary business management practices"
+    "example": "contemporary business management practices",
+    "translation": "các phương thức quản lý kinh doanh hiện đại"
   },
   {
     "word": "treatment",
@@ -5269,7 +5644,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈtriːtmənt",
     "meaning": "sự đối xử",
-    "example": "ensure fair employee treatment"
+    "example": "ensure fair employee treatment",
+    "translation": "đảm bảo đối xử công bằng với nhân viên"
   },
   {
     "word": "unusual",
@@ -5277,7 +5653,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ʌnˈjuːʒuəl",
     "meaning": "bất thường",
-    "example": "There was an unusual delay in the delivery of our order."
+    "example": "There was an unusual delay in the delivery of our order.",
+    "translation": "Đơn hàng của chúng tôi bị giao chậm một cách bất thường."
   },
   {
     "word": "question",
@@ -5285,7 +5662,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkwɛsʧən",
     "meaning": "nghi ngờ",
-    "example": "question a company decision"
+    "example": "question a company decision",
+    "translation": "đặt câu hỏi về một quyết định của công ty"
   },
   {
     "word": "traditional",
@@ -5293,7 +5671,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "trəˈdɪʃᵊnᵊl",
     "meaning": "truyền thống",
-    "example": "follow traditional business methods"
+    "example": "follow traditional business methods",
+    "translation": "làm theo các phương pháp kinh doanh truyền thống"
   },
   {
     "word": "athletic",
@@ -5301,7 +5680,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "æθˈlɛtɪk",
     "meaning": "thể thao",
-    "example": "promote company athletic activities"
+    "example": "promote company athletic activities",
+    "translation": "thúc đẩy các hoạt động thể thao của công ty"
   },
   {
     "word": "retrieve",
@@ -5309,7 +5689,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈtriːv",
     "meaning": "lấy lại",
-    "example": "Can you please retrieve the file I left on the desk?"
+    "example": "Can you please retrieve the file I left on the desk?",
+    "translation": "Bạn có thể lấy giúp tôi tập hồ sơ tôi để trên bàn được không?"
   },
   {
     "word": "pass",
@@ -5317,7 +5698,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "pˈæs",
     "meaning": "thẻ ra vào",
-    "example": "obtain an employee access pass"
+    "example": "obtain an employee access pass",
+    "translation": "xin thẻ ra vào dành cho nhân viên"
   },
   {
     "word": "relevant",
@@ -5325,7 +5707,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ɹˈɛlʌvʌnt",
     "meaning": "có liên quan",
-    "example": "provide relevant business information"
+    "example": "provide relevant business information",
+    "translation": "cung cấp thông tin kinh doanh liên quan"
   },
   {
     "word": "purchase",
@@ -5333,7 +5716,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "pˈɝtʃʌs",
     "meaning": "mua",
-    "example": "purchase new office equipment"
+    "example": "purchase new office equipment",
+    "translation": "mua thiết bị văn phòng mới"
   },
   {
     "word": "availability",
@@ -5341,7 +5725,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əˌveɪləˈbɪləti",
     "meaning": "tình trạng sẵn có",
-    "example": "check product availability for customers"
+    "example": "check product availability for customers",
+    "translation": "kiểm tra sản phẩm còn hàng cho khách"
   },
   {
     "word": "damaged",
@@ -5349,7 +5734,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdæmɪʤd",
     "meaning": "bị hư hại",
-    "example": "report damaged office equipment"
+    "example": "report damaged office equipment",
+    "translation": "báo cáo thiết bị văn phòng bị hỏng"
   },
   {
     "word": "limited",
@@ -5357,7 +5743,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈlɪmɪtɪd",
     "meaning": "bị giới hạn",
-    "example": "We have limited time. In other words, we do n't have much time."
+    "example": "We have limited time. In other words, we don't have much time.",
+    "translation": "Chúng ta có ít thời gian. Nói cách khác, chúng ta không có nhiều thời gian."
   },
   {
     "word": "payroll",
@@ -5365,7 +5752,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpeɪrəʊl",
     "meaning": "bảng lương",
-    "example": "process the monthly payroll"
+    "example": "process the monthly payroll",
+    "translation": "xử lý bảng lương hằng tháng"
   },
   {
     "word": "spokesperson",
@@ -5373,7 +5761,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈspəʊksˌpɜːsᵊn",
     "meaning": "người phát ngôn",
-    "example": "appoint a new company spokesperson"
+    "example": "appoint a new company spokesperson",
+    "translation": "bổ nhiệm người phát ngôn mới của công ty"
   },
   {
     "word": "select",
@@ -5381,7 +5770,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "sɪˈlɛkt",
     "meaning": "tuyển chọn",
-    "example": "The winners were a select group"
+    "example": "The winners were a select group",
+    "translation": "Những người chiến thắng là một nhóm được tuyển chọn kỹ."
   },
   {
     "word": "presence",
@@ -5389,7 +5779,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈprɛzᵊns",
     "meaning": "sự hiện diện",
-    "example": "The presence of our CEO at the meeting is important."
+    "example": "The presence of our CEO at the meeting is important.",
+    "translation": "Sự có mặt của giám đốc điều hành tại cuộc họp rất quan trọng."
   },
   {
     "word": "grocery",
@@ -5397,7 +5788,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɡrəʊsᵊri",
     "meaning": "hàng tạp hóa",
-    "example": "order office groceries online"
+    "example": "order office groceries online",
+    "translation": "đặt mua thực phẩm cho văn phòng qua mạng"
   },
   {
     "word": "confident",
@@ -5405,7 +5797,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkɒnfɪdᵊnt",
     "meaning": "tự tin",
-    "example": "feel confident about the project"
+    "example": "feel confident about the project",
+    "translation": "cảm thấy tự tin về dự án"
   },
   {
     "word": "dentist",
@@ -5413,7 +5806,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdɛntɪst",
     "meaning": "nha sĩ",
-    "example": "schedule an appointment with the dentist"
+    "example": "schedule an appointment with the dentist",
+    "translation": "đặt lịch hẹn với nha sĩ"
   },
   {
     "word": "adopt",
@@ -5421,7 +5815,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈdɒpt",
     "meaning": "áp dụng",
-    "example": "We will adopt a new method for teaching kids. We will start using it next month."
+    "example": "We will adopt a new method for teaching kids. We will start using it next month.",
+    "translation": "Chúng tôi sẽ áp dụng phương pháp mới để dạy trẻ. Chúng tôi sẽ bắt đầu dùng phương pháp đó vào tháng tới."
   },
   {
     "word": "frame",
@@ -5429,7 +5824,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "freɪm",
     "meaning": "khung",
-    "example": "a sturdy office picture frame"
+    "example": "a sturdy office picture frame",
+    "translation": "một khung ảnh chắc chắn dùng trong văn phòng"
   },
   {
     "word": "acquire",
@@ -5437,7 +5833,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈkwaɪə",
     "meaning": "thu được",
-    "example": "The company plans to acquire a new competitor."
+    "example": "The company plans to acquire a new competitor.",
+    "translation": "Công ty dự định mua lại một đối thủ cạnh tranh mới."
   },
   {
     "word": "bin",
@@ -5445,7 +5842,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "bɪn",
     "meaning": "thùng rác",
-    "example": "empty the office waste bin"
+    "example": "empty the office waste bin",
+    "translation": "đổ thùng rác văn phòng"
   },
   {
     "word": "morale",
@@ -5453,7 +5851,8 @@ const test9Vocabulary = [
     "level": "B1",
     "pronunciation": "məˈrɑːl",
     "meaning": "tinh thần",
-    "example": "boost employee morale"
+    "example": "boost employee morale",
+    "translation": "nâng cao tinh thần của nhân viên"
   },
   {
     "word": "shade",
@@ -5461,7 +5860,8 @@ const test9Vocabulary = [
     "level": "A2",
     "pronunciation": "ʃeɪd",
     "meaning": "bóng râm",
-    "example": "An umbrella has been opened to provide shade."
+    "example": "An umbrella has been opened to provide shade.",
+    "translation": "Một chiếc ô đã được mở ra để tạo bóng mát."
   }
 ];
 
@@ -5472,7 +5872,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈsɪpiənt",
     "meaning": "người nhận",
-    "example": "The package was delivered to the right recipient."
+    "example": "The package was delivered to the right recipient.",
+    "translation": "Kiện hàng đã được giao đúng người nhận."
   },
   {
     "word": "cause",
@@ -5480,7 +5881,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kɔːz",
     "meaning": "gây ra",
-    "example": "cause a delay in the project"
+    "example": "cause a delay in the project",
+    "translation": "gây chậm tiến độ dự án"
   },
   {
     "word": "inappropriate",
@@ -5488,7 +5890,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnəˈprəʊpriət",
     "meaning": "không phù hợp",
-    "example": "inappropriate behavior at the office"
+    "example": "inappropriate behavior at the office",
+    "translation": "hành vi không phù hợp tại văn phòng"
   },
   {
     "word": "alternate",
@@ -5496,7 +5899,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɒltəneɪt",
     "meaning": "luân phiên",
-    "example": "The company will alternate between two suppliers."
+    "example": "The company will alternate between two suppliers.",
+    "translation": "Công ty sẽ luân phiên sử dụng hai nhà cung cấp."
   },
   {
     "word": "informal",
@@ -5504,7 +5908,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈfɔːmᵊl",
     "meaning": "không chính thức",
-    "example": "We had an informal meeting yesterday."
+    "example": "We had an informal meeting yesterday.",
+    "translation": "Hôm qua chúng tôi có một cuộc họp không chính thức."
   },
   {
     "word": "correction",
@@ -5512,7 +5917,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kəˈrɛkʃᵊn",
     "meaning": "sự sửa đổi",
-    "example": "request a quick document correction"
+    "example": "request a quick document correction",
+    "translation": "yêu cầu sửa tài liệu nhanh chóng"
   },
   {
     "word": "trend",
@@ -5520,7 +5926,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "trɛnd",
     "meaning": "xu hướng",
-    "example": "The clothing store tries to stay on top of all the new trends"
+    "example": "The clothing store tries to stay on top of all the new trends",
+    "translation": "Cửa hàng quần áo cố gắng theo kịp mọi xu hướng mới."
   },
   {
     "word": "bypass",
@@ -5528,7 +5935,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbaɪpɑːs",
     "meaning": "đường tránh",
-    "example": "a new bypass road project"
+    "example": "a new bypass road project",
+    "translation": "một dự án đường tránh mới"
   },
   {
     "word": "enter",
@@ -5536,7 +5944,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛntə",
     "meaning": "tham gia",
-    "example": "enter the annual company competition"
+    "example": "enter the annual company competition",
+    "translation": "tham gia cuộc thi hằng năm của công ty"
   },
   {
     "word": "passenger",
@@ -5544,7 +5953,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "pˈæsʌndʒɝ",
     "meaning": "hành khách",
-    "example": "The passenger boarded the train on time."
+    "example": "The passenger boarded the train on time.",
+    "translation": "Hành khách đã lên tàu đúng giờ."
   },
   {
     "word": "talented",
@@ -5552,7 +5962,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "tˈælʌntʌd",
     "meaning": "tài năng",
-    "example": "highly talented new employee"
+    "example": "highly talented new employee",
+    "translation": "nhân viên mới rất tài năng"
   },
   {
     "word": "negotiation",
@@ -5560,7 +5971,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "nəˌɡəʊʃiˈeɪʃᵊn",
     "meaning": "sự đàm phán",
-    "example": "successful contract negotiation process"
+    "example": "successful contract negotiation process",
+    "translation": "quá trình đàm phán hợp đồng thành công"
   },
   {
     "word": "showcase",
@@ -5568,7 +5980,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈʃəʊkeɪs",
     "meaning": "trưng bày",
-    "example": "Let's showcase our new products to customers."
+    "example": "Let's showcase our new products to customers.",
+    "translation": "Hãy giới thiệu các sản phẩm mới của chúng ta với khách hàng."
   },
   {
     "word": "anticipate",
@@ -5576,7 +5989,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ænˈtɪsɪpeɪt",
     "meaning": "dự đoán",
-    "example": "We need to anticipate any potential problems before they arise."
+    "example": "We need to anticipate any potential problems before they arise.",
+    "translation": "Chúng ta cần lường trước các vấn đề có thể xảy ra."
   },
   {
     "word": "remain",
@@ -5584,7 +5998,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈmeɪn",
     "meaning": "ở lại",
-    "example": "The manager will remain in the office."
+    "example": "The manager will remain in the office.",
+    "translation": "Người quản lý sẽ ở lại văn phòng."
   },
   {
     "word": "durability",
@@ -5592,7 +6007,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌdjʊərəˈbɪləti",
     "meaning": "độ bền",
-    "example": "ensure product durability and quality"
+    "example": "ensure product durability and quality",
+    "translation": "đảm bảo độ bền và chất lượng của sản phẩm"
   },
   {
     "word": "assure",
@@ -5600,7 +6016,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈʃɔː",
     "meaning": "cam đoan",
-    "example": "I can assure you that the product is of good quality."
+    "example": "I can assure you that the product is of good quality.",
+    "translation": "Tôi có thể đảm bảo với bạn rằng sản phẩm có chất lượng tốt."
   },
   {
     "word": "walkway",
@@ -5608,7 +6025,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "wˈɔkwˌeɪ",
     "meaning": "đường đi bộ",
-    "example": "Please use the walkway to reach the building."
+    "example": "Please use the walkway to reach the building.",
+    "translation": "Vui lòng đi theo lối đi bộ để đến tòa nhà."
   },
   {
     "word": "fulfill",
@@ -5616,7 +6034,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "fʊlˈfɪl",
     "meaning": "hoàn thành",
-    "example": "Her expectations were so high, we knew they would be hard to fulfill"
+    "example": "Her expectations were so high, we knew they would be hard to fulfill",
+    "translation": "Cô ấy kỳ vọng rất cao, nên chúng tôi biết sẽ khó đáp ứng."
   },
   {
     "word": "benefit",
@@ -5624,7 +6043,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbɛnɪfɪt",
     "meaning": "chế độ phúc lợi",
-    "example": "offer competitive employee benefits"
+    "example": "offer competitive employee benefits",
+    "translation": "cung cấp chế độ phúc lợi cạnh tranh cho nhân viên"
   },
   {
     "word": "virtually",
@@ -5632,7 +6052,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈvɜːʧuəli",
     "meaning": "trực tuyến",
-    "example": "virtually attend the company meeting"
+    "example": "virtually attend the company meeting",
+    "translation": "tham dự cuộc họp của công ty qua mạng"
   },
   {
     "word": "describe",
@@ -5640,7 +6061,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "dɪˈskraɪb",
     "meaning": "mô tả",
-    "example": "describe the project details clearly"
+    "example": "describe the project details clearly",
+    "translation": "mô tả rõ ràng các chi tiết của dự án"
   },
   {
     "word": "compartment",
@@ -5648,7 +6070,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kəmˈpɑːtmənt",
     "meaning": "ngăn chứa đồ",
-    "example": "place items in the compartment"
+    "example": "place items in the compartment",
+    "translation": "đặt đồ vào ngăn chứa"
   },
   {
     "word": "locate",
@@ -5656,7 +6079,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "lˈoʊkˌeɪt",
     "meaning": "tìm ra vị trí",
-    "example": "The manager needs to locate the missing documents."
+    "example": "The manager needs to locate the missing documents.",
+    "translation": "Người quản lý cần tìm các tài liệu bị thất lạc."
   },
   {
     "word": "overhead",
@@ -5664,7 +6088,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈəʊvəhɛd",
     "meaning": "ở phía trên đầu",
-    "example": "use the overhead storage compartment"
+    "example": "use the overhead storage compartment",
+    "translation": "sử dụng ngăn chứa đồ phía trên"
   },
   {
     "word": "boarding pass",
@@ -5672,7 +6097,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbɔːdɪŋ pɑːs",
     "meaning": "thẻ lên máy bay",
-    "example": "present your boarding pass for flight"
+    "example": "present your boarding pass for flight",
+    "translation": "xuất trình thẻ lên máy bay"
   },
   {
     "word": "fasten",
@@ -5680,7 +6106,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfɑːsᵊn",
     "meaning": "thắt chặt",
-    "example": "fasten your seatbelt securely now"
+    "example": "fasten your seatbelt securely now",
+    "translation": "hãy thắt dây an toàn thật chắc ngay bây giờ"
   },
   {
     "word": "accidentally",
@@ -5688,7 +6115,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌæksʌdˈɛntʌli",
     "meaning": "vô tình",
-    "example": "accidentally deleted the important file"
+    "example": "accidentally deleted the important file",
+    "translation": "vô tình xóa tệp quan trọng"
   },
   {
     "word": "takeoff",
@@ -5696,7 +6124,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈteɪkɒf",
     "meaning": "sự cất cánh",
-    "example": "scheduled takeoff time for flights"
+    "example": "scheduled takeoff time for flights",
+    "translation": "giờ cất cánh dự kiến của các chuyến bay"
   },
   {
     "word": "custom",
@@ -5704,7 +6133,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkʌstəm",
     "meaning": "được thiết kế riêng",
-    "example": "custom service for all clients"
+    "example": "custom service for all clients",
+    "translation": "dịch vụ tùy chỉnh cho tất cả khách hàng"
   },
   {
     "word": "status",
@@ -5712,7 +6142,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsteɪtəs",
     "meaning": "trạng thái",
-    "example": "Her high status in the company is impressive."
+    "example": "Her high status in the company is impressive.",
+    "translation": "Vị trí cao của cô ấy trong công ty thật ấn tượng."
   },
   {
     "word": "fade",
@@ -5720,7 +6151,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "feɪd",
     "meaning": "phai màu",
-    "example": "product colors fade quickly"
+    "example": "product colors fade quickly",
+    "translation": "màu của sản phẩm nhanh phai"
   },
   {
     "word": "identity",
@@ -5728,7 +6160,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "aɪˈdɛntəti",
     "meaning": "danh tính",
-    "example": "The company protects the employees ' identity."
+    "example": "The company protects the employees' identity.",
+    "translation": "Công ty bảo vệ danh tính của nhân viên."
   },
   {
     "word": "craft",
@@ -5736,7 +6169,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kɹˈæft",
     "meaning": "đồ thủ công",
-    "example": "produce high quality craft items"
+    "example": "produce high quality craft items",
+    "translation": "sản xuất các mặt hàng thủ công chất lượng cao"
   },
   {
     "word": "distance",
@@ -5744,7 +6178,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdɪstᵊns",
     "meaning": "khoảng cách",
-    "example": "reduce the travel distance"
+    "example": "reduce the travel distance",
+    "translation": "rút ngắn quãng đường di chuyển"
   },
   {
     "word": "private",
@@ -5752,7 +6187,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈpraɪvət",
     "meaning": "riêng tư",
-    "example": "discuss private client details"
+    "example": "discuss private client details",
+    "translation": "thảo luận thông tin riêng tư của khách hàng"
   },
   {
     "word": "factor",
@@ -5760,7 +6196,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfæktə",
     "meaning": "nhân tố",
-    "example": "Could my cat be a factor contributing to my asthma?"
+    "example": "Could my cat be a factor contributing to my asthma?",
+    "translation": "Con mèo của tôi có thể là một trong những yếu tố dẫn đến bệnh hen suyễn của tôi không?"
   },
   {
     "word": "retail",
@@ -5768,7 +6205,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈriːteɪl",
     "meaning": "bán lẻ",
-    "example": "manage a retail business operation"
+    "example": "manage a retail business operation",
+    "translation": "điều hành hoạt động kinh doanh bán lẻ"
   },
   {
     "word": "direct",
@@ -5776,7 +6214,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "daɪˈrɛkt",
     "meaning": "chỉ đường",
-    "example": "direct clients to the office"
+    "example": "direct clients to the office",
+    "translation": "chỉ đường cho khách đến văn phòng"
   },
   {
     "word": "outdoors",
@@ -5784,7 +6223,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈaʊtdˈɔɹz",
     "meaning": "ngoài trời",
-    "example": "conduct business meetings outdoors"
+    "example": "conduct business meetings outdoors",
+    "translation": "tổ chức các cuộc họp công việc ngoài trời"
   },
   {
     "word": "enable",
@@ -5792,7 +6232,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪˈneɪbᵊl",
     "meaning": "cho phép",
-    "example": "enable faster project completion"
+    "example": "enable faster project completion",
+    "translation": "giúp hoàn thành dự án nhanh hơn"
   },
   {
     "word": "indoors",
@@ -5800,7 +6241,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˌɪnˈdɔːz",
     "meaning": "trong nhà",
-    "example": "conduct all training indoors"
+    "example": "conduct all training indoors",
+    "translation": "tổ chức toàn bộ các buổi đào tạo trong nhà"
   },
   {
     "word": "grain",
@@ -5808,7 +6250,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ɡreɪn",
     "meaning": "ngũ cốc",
-    "example": "export large quantities of grain"
+    "example": "export large quantities of grain",
+    "translation": "xuất khẩu một lượng lớn ngũ cốc"
   },
   {
     "word": "luncheon",
@@ -5816,7 +6259,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈlʌnʧən",
     "meaning": "bữa tiệc trưa",
-    "example": "Let's have a quick luncheon together."
+    "example": "Let's have a quick luncheon together.",
+    "translation": "Chúng ta cùng ăn trưa nhanh nhé."
   },
   {
     "word": "hands on",
@@ -5824,7 +6268,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "hændz ɒn",
     "meaning": "thực hành trực tiếp",
-    "example": "hands on training session"
+    "example": "hands on training session",
+    "translation": "buổi đào tạo thực hành"
   },
   {
     "word": "bookkeeping",
@@ -5832,7 +6277,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbʊkˌkiːpɪŋ",
     "meaning": "việc ghi sổ kế toán",
-    "example": "maintain accurate company bookkeeping records"
+    "example": "maintain accurate company bookkeeping records",
+    "translation": "duy trì sổ sách kế toán chính xác của công ty"
   },
   {
     "word": "feed",
@@ -5840,7 +6286,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "fiːd",
     "meaning": "nguồn cấp dữ liệu",
-    "example": "data feed for the system"
+    "example": "data feed for the system",
+    "translation": "luồng dữ liệu đầu vào cho hệ thống"
   },
   {
     "word": "technical",
@@ -5848,7 +6295,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈtɛknɪkᵊl",
     "meaning": "chuyên môn kỹ thuật",
-    "example": "technical skills for the job"
+    "example": "technical skills for the job",
+    "translation": "kỹ năng chuyên môn cần cho công việc"
   },
   {
     "word": "harvest",
@@ -5856,7 +6304,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈhɑːvɪst",
     "meaning": "thu hoạch",
-    "example": "The farmers will harvest the crops next month."
+    "example": "The farmers will harvest the crops next month.",
+    "translation": "Nông dân sẽ thu hoạch vụ mùa vào tháng tới."
   },
   {
     "word": "inspiring",
@@ -5864,7 +6313,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ɪnˈspaɪərɪŋ",
     "meaning": "truyền cảm hứng",
-    "example": "The CEO's speech was really inspiring."
+    "example": "The CEO's speech was really inspiring.",
+    "translation": "Bài phát biểu của giám đốc điều hành thực sự truyền cảm hứng."
   },
   {
     "word": "decorative",
@@ -5872,7 +6322,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdɛkᵊrətɪv",
     "meaning": "để trang trí",
-    "example": "select decorative office items"
+    "example": "select decorative office items",
+    "translation": "chọn đồ trang trí cho văn phòng"
   },
   {
     "word": "keynote speech",
@@ -5880,7 +6331,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈkiːnəʊt spiːʧ",
     "meaning": "bài phát biểu chủ đạo",
-    "example": "The CEO delivered a keynote speech at the conference."
+    "example": "The CEO delivered a keynote speech at the conference.",
+    "translation": "Giám đốc điều hành đã có bài phát biểu chính tại hội nghị."
   },
   {
     "word": "completion",
@@ -5888,7 +6340,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kəmˈpliːʃᵊn",
     "meaning": "sự hoàn thành",
-    "example": "ensure project completion date"
+    "example": "ensure project completion date",
+    "translation": "đảm bảo dự án hoàn thành đúng ngày đã định"
   },
   {
     "word": "pharmacy",
@@ -5896,7 +6349,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈfɑːməsi",
     "meaning": "hiệu thuốc",
-    "example": "visit the office pharmacy"
+    "example": "visit the office pharmacy",
+    "translation": "ghé nhà thuốc tại văn phòng"
   },
   {
     "word": "mark",
@@ -5904,7 +6358,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "mɑːk",
     "meaning": "đánh dấu",
-    "example": "The company needs to mark their products to prevent counterfeiting."
+    "example": "The company needs to mark their products to prevent counterfeiting.",
+    "translation": "Công ty cần đánh dấu sản phẩm của mình để chống hàng giả."
   },
   {
     "word": "result",
@@ -5912,7 +6367,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "rɪˈzʌlt",
     "meaning": "kết quả",
-    "example": "The scientific results prove that the new procedure is not significantly safer than the traditional one"
+    "example": "The scientific results prove that the new procedure is not significantly safer than the traditional one",
+    "translation": "Kết quả nghiên cứu chứng minh quy trình mới không an toàn hơn đáng kể so với quy trình truyền thống."
   },
   {
     "word": "observe",
@@ -5920,7 +6376,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "əbˈzɜːv",
     "meaning": "kỷ niệm",
-    "example": "observe the company anniversary"
+    "example": "observe the company anniversary",
+    "translation": "kỷ niệm ngày thành lập công ty"
   },
   {
     "word": "advanced",
@@ -5928,7 +6385,8 @@ const test10Vocabulary = [
     "level": "B2",
     "pronunciation": "ədˈvɑːnst",
     "meaning": "tiên tiến",
-    "example": "Since the hotel installed an advanced computer system, all operations have been functioning more smoothly"
+    "example": "Since the hotel installed an advanced computer system, all operations have been functioning more smoothly",
+    "translation": "Kể từ khi khách sạn lắp đặt hệ thống máy tính tiên tiến, mọi hoạt động đều trở nên trôi chảy hơn."
   },
   {
     "word": "arrangement",
@@ -5936,7 +6394,8 @@ const test10Vocabulary = [
     "level": "B2",
     "pronunciation": "əˈreɪnʤmənt",
     "meaning": "sự sắp xếp",
-    "example": "The travel arrangements were taken care of by Sara, Mr. Billing's capable assistant"
+    "example": "The travel arrangements were taken care of by Sara, Mr. Billing's capable assistant",
+    "translation": "Việc sắp xếp chuyến đi do Sara, trợ lý có năng lực của ông Billing, đảm nhiệm."
   },
   {
     "word": "edit",
@@ -5944,7 +6403,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɛdɪt",
     "meaning": "biên tập",
-    "example": "edit the final report document"
+    "example": "edit the final report document",
+    "translation": "chỉnh sửa bản báo cáo cuối cùng"
   },
   {
     "word": "getaway",
@@ -5952,7 +6412,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈɡɛtəweɪ",
     "meaning": "chuyến đi nghỉ ngắn",
-    "example": "plan a short weekend getaway"
+    "example": "plan a short weekend getaway",
+    "translation": "lên kế hoạch cho một chuyến đi ngắn cuối tuần"
   },
   {
     "word": "sales",
@@ -5960,7 +6421,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "seɪlz",
     "meaning": "doanh số",
-    "example": "increase company's annual sales"
+    "example": "increase company's annual sales",
+    "translation": "tăng doanh số hằng năm của công ty"
   },
   {
     "word": "drawing",
@@ -5968,7 +6430,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "dɹˈɔɪŋ",
     "meaning": "sự bốc thăm",
-    "example": "attend the annual prize drawing"
+    "example": "attend the annual prize drawing",
+    "translation": "tham dự buổi bốc thăm trúng thưởng hằng năm"
   },
   {
     "word": "lightweight",
@@ -5976,7 +6439,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "lˈaɪtwˈeɪt",
     "meaning": "nhẹ",
-    "example": "a lightweight design for easy transport"
+    "example": "a lightweight design for easy transport",
+    "translation": "thiết kế nhẹ, dễ vận chuyển"
   },
   {
     "word": "donation",
@@ -5984,7 +6448,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "dəʊˈneɪʃᵊn",
     "meaning": "khoản quyên góp",
-    "example": "make a generous charity donation"
+    "example": "make a generous charity donation",
+    "translation": "quyên góp một khoản lớn cho từ thiện"
   },
   {
     "word": "cuisine",
@@ -5992,7 +6457,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "kwɪˈziːn",
     "meaning": "ẩm thực",
-    "example": "catering service offers diverse local cuisine"
+    "example": "catering service offers diverse local cuisine",
+    "translation": "dịch vụ ăn uống phục vụ nhiều món ăn địa phương"
   },
   {
     "word": "raffle",
@@ -6000,7 +6466,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈræfᵊl",
     "meaning": "xổ số từ thiện",
-    "example": "annual company charity raffle event"
+    "example": "annual company charity raffle event",
+    "translation": "sự kiện xổ số gây quỹ từ thiện hằng năm của công ty"
   },
   {
     "word": "downtown",
@@ -6008,7 +6475,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈdaʊntaʊn",
     "meaning": "ở trung tâm thành phố",
-    "example": "our main office is located downtown"
+    "example": "our main office is located downtown",
+    "translation": "văn phòng chính của chúng tôi nằm ở trung tâm thành phố"
   },
   {
     "word": "go toward",
@@ -6016,7 +6484,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ɡəʊ təˈwɔːd",
     "meaning": "được dùng cho",
-    "example": "profits go toward employee training programs"
+    "example": "profits go toward employee training programs",
+    "translation": "lợi nhuận được dùng cho các chương trình đào tạo nhân viên"
   },
   {
     "word": "shore",
@@ -6024,7 +6493,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ʃɔː",
     "meaning": "bờ biển",
-    "example": "coastal development project near the shore"
+    "example": "coastal development project near the shore",
+    "translation": "dự án phát triển ven biển"
   },
   {
     "word": "proceeds",
@@ -6032,7 +6502,8 @@ const test10Vocabulary = [
     "level": "B2",
     "pronunciation": "ˈprəʊsiːdz",
     "meaning": "tiền thu được",
-    "example": "All the proceeds from the sale of the book will go to charity."
+    "example": "All the proceeds from the sale of the book will go to charity.",
+    "translation": "Toàn bộ số tiền thu được từ việc bán sách sẽ được quyên góp cho từ thiện."
   },
   {
     "word": "dock",
@@ -6040,7 +6511,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "dɒk",
     "meaning": "cập bến",
-    "example": "dock the cargo ship safely"
+    "example": "dock the cargo ship safely",
+    "translation": "đưa tàu chở hàng cập bến an toàn"
   },
   {
     "word": "radius",
@@ -6048,7 +6520,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈreɪdiəs",
     "meaning": "bán kính",
-    "example": "within a five mile delivery radius"
+    "example": "within a five mile delivery radius",
+    "translation": "trong bán kính giao hàng 5 dặm"
   },
   {
     "word": "tow",
@@ -6056,7 +6529,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "təʊ",
     "meaning": "kéo",
-    "example": "tow a broken company vehicle"
+    "example": "tow a broken company vehicle",
+    "translation": "kéo chiếc xe bị hỏng của công ty"
   },
   {
     "word": "separate",
@@ -6064,7 +6538,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈsɛpᵊrət",
     "meaning": "phân tách",
-    "example": "We need to separate the documents."
+    "example": "We need to separate the documents.",
+    "translation": "Chúng ta cần tách các tài liệu ra."
   },
   {
     "word": "hand",
@@ -6072,7 +6547,8 @@ const test10Vocabulary = [
     "level": "A1",
     "pronunciation": "hænd",
     "meaning": "bàn tay",
-    "example": "Can you lend me a hand with this?"
+    "example": "Can you lend me a hand with this?",
+    "translation": "Bạn có thể giúp tôi việc này được không?"
   },
   {
     "word": "sterile",
@@ -6080,7 +6556,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈstɛraɪl",
     "meaning": "vô trùng",
-    "example": "ensure sterile laboratory conditions"
+    "example": "ensure sterile laboratory conditions",
+    "translation": "đảm bảo điều kiện vô trùng trong phòng thí nghiệm"
   },
   {
     "word": "stroll",
@@ -6088,7 +6565,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "strəʊl",
     "meaning": "đi dạo",
-    "example": "stroll through the company garden"
+    "example": "stroll through the company garden",
+    "translation": "đi dạo qua khu vườn của công ty"
   },
   {
     "word": "attendant",
@@ -6096,7 +6574,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "əˈtɛndᵊnt",
     "meaning": "nhân viên phục vụ",
-    "example": "ask the helpful event attendant"
+    "example": "ask the helpful event attendant",
+    "translation": "hỏi người phục vụ nhiệt tình tại sự kiện"
   },
   {
     "word": "bucket",
@@ -6104,7 +6583,8 @@ const test10Vocabulary = [
     "level": "B1",
     "pronunciation": "ˈbʌkɪt",
     "meaning": "cái xô",
-    "example": "fill the office cleaning bucket"
+    "example": "fill the office cleaning bucket",
+    "translation": "đổ đầy xô dùng để lau dọn văn phòng"
   }
 ];
 

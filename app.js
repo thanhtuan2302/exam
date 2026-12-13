@@ -33,25 +33,29 @@ let currentIndex = 0;
 let listFilter = "all";
 let vocabulary;
 let learned;
-const learnedByDeck = Object.fromEntries(
-  Object.entries(vocabularyDecks).map(([deckId, entries]) => [deckId, loadLearned(deckId, entries)]),
-);
+const unsavedLearnedByDeck = new Map();
 
-function loadLearned(deckId, entries) {
+function learnedKey(deckId) {
+  return `vocaprep.${deckId}.learned`;
+}
+
+function loadLearned(deckId) {
+  if (unsavedLearnedByDeck.has(deckId)) return unsavedLearnedByDeck.get(deckId);
+  let stored;
   try {
-    const stored = JSON.parse(localStorage.getItem(`vocaprep.${deckId}.learned`));
-    const deckWords = new Set(entries.map((entry) => entry.word));
-    return new Set(Array.isArray(stored) ? stored.filter((item) => deckWords.has(item)) : []);
+    stored = JSON.parse(localStorage.getItem(learnedKey(deckId)));
   } catch {
     return new Set();
   }
+  const deckWords = new Set(vocabularyDecks[deckId].map((entry) => entry.word));
+  return new Set(Array.isArray(stored) ? stored.filter((item) => deckWords.has(item)) : []);
 }
 
 function showDeck() {
   const deckId = deckSelect.value;
   studyPanel.dataset.deck = deckId;
   vocabulary = vocabularyDecks[deckId];
-  learned = learnedByDeck[deckId];
+  learned = loadLearned(deckId);
   search.value = "";
   progress.max = vocabulary.length;
   renderProgress();
@@ -200,7 +204,7 @@ function playAudio(source, reportError) {
   stopAudio();
   const request = audioRequest;
   const player = audioPlayer ??= new Audio();
-  if (player.getAttribute("src") !== source) player.src = source;
+  if (player.getAttribute("src") !== source || player.error) player.src = source;
   else if (player.readyState > 0) player.currentTime = 0;
   player.play().catch(() => {
     if (request === audioRequest) reportError("Không tải được âm thanh. Hãy kiểm tra kết nối rồi bấm Nghe lại.");
@@ -268,19 +272,35 @@ document.addEventListener("keydown", (event) => {
   moveCard(event.key === "ArrowLeft" ? -1 : 1);
 });
 
-learnedButton.addEventListener("click", () => {
-  const entry = vocabulary[currentIndex];
-  if (learned.has(entry.word)) learned.delete(entry.word);
-  else learned.add(entry.word);
-  learnedButton.setAttribute("aria-pressed", String(learned.has(entry.word)));
+function renderLearnedState() {
+  learnedButton.setAttribute("aria-pressed", String(learned.has(vocabulary[currentIndex].word)));
   renderProgress();
   if (listFilter === "all") renderListSelection();
   else renderWordList({ resetScroll: false });
+}
+
+learnedButton.addEventListener("click", () => {
+  const deckId = deckSelect.value;
+  const entry = vocabulary[currentIndex];
+  const wasLearned = learned.has(entry.word);
+  learned = loadLearned(deckId);
+  if (wasLearned) learned.delete(entry.word);
+  else learned.add(entry.word);
+  renderLearnedState();
   try {
-    localStorage.setItem(`vocaprep.${deckSelect.value}.learned`, JSON.stringify([...learned]));
+    localStorage.setItem(learnedKey(deckId), JSON.stringify([...learned]));
+    unsavedLearnedByDeck.delete(deckId);
   } catch {
+    unsavedLearnedByDeck.set(deckId, learned);
     showNotice("Trình duyệt không thể lưu các từ đã thuộc sau khi đóng trang.");
   }
+});
+
+window.addEventListener("storage", (event) => {
+  const deckId = deckSelect.value;
+  if (event.key !== null && event.key !== learnedKey(deckId)) return;
+  learned = loadLearned(deckId);
+  renderLearnedState();
 });
 
 showDeck();

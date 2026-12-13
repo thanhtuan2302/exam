@@ -88,6 +88,7 @@ function makeQuestion(entry, deck, mode) {
   // Prefer similar word types while keeping answer labels unique.
   for (const candidate of [...candidates.filter((item) => quizType(item.type) === sameType), ...candidates]) {
     if (candidate === entry) continue;
+    if (mode === "cloze" && candidate.meaning.toLowerCase() === entry.meaning.toLowerCase()) continue;
     const text = candidate[field];
     const key = text.normalize("NFC").toLowerCase();
     if (!options.has(key)) options.set(key, text);
