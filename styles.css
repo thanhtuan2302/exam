@@ -154,8 +154,8 @@ progress::-moz-progress-bar { background: linear-gradient(90deg, #087e78, #43b37
 .translation-toggle { display: inline-flex; align-items: center; min-height: 36px; margin-top: 7px; padding: 4px 9px; border: 1px solid #edbcd8; border-radius: 7px; background: #f9d9eb; color: #662747; font-size: 13px; font-weight: 700; }
 .translation-toggle:hover, .translation-toggle[aria-expanded="true"] { background: #ffebf7; }
 .translation { margin-top: 8px; color: #f0e1ff; font-size: 14px; }
-.translation-audio { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin-top: 8px; padding: 5px 11px; border: 1px solid #9ce3d9; border-radius: 8px; background: #c3f3eb; color: #18483e; font-size: 13px; font-weight: 700; }
-.translation-audio:hover { background: #e3fff9; }
+.example-audio { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin-top: 8px; padding: 5px 11px; border: 1px solid #9ce3d9; border-radius: 8px; background: #c3f3eb; color: #18483e; font-size: 13px; font-weight: 700; }
+.example-audio:hover { background: #e3fff9; }
 
 .card-controls { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .button {

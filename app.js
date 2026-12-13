@@ -7,9 +7,9 @@ const wordType = document.querySelector("#word-type");
 const pronunciation = document.querySelector("#pronunciation");
 const meaning = document.querySelector("#meaning");
 const example = document.querySelector("#example");
+const exampleAudioButton = document.querySelector("#example-audio");
 const translation = document.querySelector("#translation");
 const translationToggle = document.querySelector("#translation-toggle");
-const translationAudioButton = document.querySelector("#translation-audio");
 const position = document.querySelector("#position");
 const reveal = document.querySelector("#reveal");
 const answer = document.querySelector("#answer");
@@ -68,16 +68,14 @@ function setAnswerVisible(isVisible) {
   reveal.setAttribute("aria-expanded", String(isVisible));
   reveal.firstChild.textContent = isVisible ? "Ẩn nghĩa và ví dụ " : "Hiện nghĩa và ví dụ ";
   reveal.querySelector("span").textContent = isVisible ? "↑" : "↓";
-  if (!isVisible) setTranslationVisible(false);
+  if (!isVisible) {
+    if (audioPlayer?.getAttribute("src") === exampleAudioPath(deckSelect.value, vocabulary[currentIndex].word)) stopAudio();
+    setTranslationVisible(false);
+  }
 }
 
 function setTranslationVisible(isVisible) {
-  if (!isVisible && !translation.hidden &&
-      audioPlayer?.getAttribute("src") === translationAudioPath(deckSelect.value, vocabulary[currentIndex].word)) {
-    stopAudio();
-  }
   translation.hidden = !isVisible;
-  translationAudioButton.hidden = !isVisible;
   translationToggle.setAttribute("aria-expanded", String(isVisible));
   translationToggle.textContent = isVisible ? "Ẩn bản dịch" : "Hiện bản dịch";
 }
@@ -189,8 +187,8 @@ function pronunciationPath(word) {
   return `assets/audio/${audioFilename(word)}.wav`;
 }
 
-function translationAudioPath(deckId, word) {
-  return `assets/audio/vi/${deckId}/${audioFilename(word)}.wav`;
+function exampleAudioPath(deckId, word) {
+  return `assets/audio/examples/${deckId}/${audioFilename(word)}.wav`;
 }
 
 function stopAudio() {
@@ -238,9 +236,9 @@ previous.addEventListener("click", () => moveCard(-1));
 next.addEventListener("click", () => moveCard(1));
 reveal.addEventListener("click", () => setAnswerVisible(answer.hidden));
 translationToggle.addEventListener("click", () => setTranslationVisible(translation.hidden));
-translationAudioButton.addEventListener("click", () => {
+exampleAudioButton.addEventListener("click", () => {
   notice.hidden = true;
-  playAudio(translationAudioPath(deckSelect.value, vocabulary[currentIndex].word), showNotice);
+  playAudio(exampleAudioPath(deckSelect.value, vocabulary[currentIndex].word), showNotice);
 });
 sound.addEventListener("click", speakWord);
 deckSelect.addEventListener("change", showDeck);
