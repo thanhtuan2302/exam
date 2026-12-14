@@ -6588,4 +6588,3074 @@ const test10Vocabulary = [
   }
 ];
 
-const vocabularyDecks = { test1: test1Vocabulary, test2: test2Vocabulary, test3: test3Vocabulary, test4: test4Vocabulary, test5: test5Vocabulary, test6: test6Vocabulary, test7: test7Vocabulary, test8: test8Vocabulary, test9: test9Vocabulary, test10: test10Vocabulary };
+const test11Vocabulary = [
+  {
+    "word": "handout",
+    "type": "noun",
+    "meaning": "tài liệu phát tay",
+    "example": "Please take a handout before the workshop.",
+    "translation": "Vui lòng lấy một tờ tài liệu trước buổi hội thảo."
+  },
+  {
+    "word": "pile",
+    "type": "noun",
+    "meaning": "đống, chồng",
+    "example": "A pile of boxes is blocking the door.",
+    "translation": "Một đống hộp đang chắn cửa."
+  },
+  {
+    "word": "sweep",
+    "type": "verb",
+    "meaning": "quét",
+    "example": "Please sweep the floor after closing.",
+    "translation": "Vui lòng quét sàn sau khi đóng cửa."
+  },
+  {
+    "word": "relax",
+    "type": "verb",
+    "meaning": "thư giãn",
+    "example": "Guests can relax in the lounge.",
+    "translation": "Khách có thể thư giãn trong phòng chờ."
+  },
+  {
+    "word": "lawn",
+    "type": "noun",
+    "meaning": "bãi cỏ",
+    "example": "The gardener waters the lawn every morning.",
+    "translation": "Người làm vườn tưới bãi cỏ mỗi sáng."
+  },
+  {
+    "word": "motorized",
+    "type": "adj",
+    "meaning": "có gắn động cơ",
+    "example": "Use the motorized cart for heavy boxes.",
+    "translation": "Hãy dùng xe đẩy có động cơ để chở hộp nặng."
+  },
+  {
+    "word": "prepare",
+    "type": "verb",
+    "meaning": "chuẩn bị",
+    "example": "Please prepare the meeting room.",
+    "translation": "Vui lòng chuẩn bị phòng họp."
+  },
+  {
+    "word": "out of order",
+    "type": "phrase",
+    "meaning": "bị hỏng, không hoạt động",
+    "example": "The elevator is out of order.",
+    "translation": "Thang máy đang bị hỏng."
+  },
+  {
+    "word": "escalate",
+    "type": "verb",
+    "meaning": "leo thang, tăng lên",
+    "example": "Costs may escalate if the work is delayed.",
+    "translation": "Chi phí có thể tăng nếu công việc bị trì hoãn."
+  },
+  {
+    "word": "establishment",
+    "type": "noun",
+    "meaning": "cơ sở, đơn vị kinh doanh",
+    "example": "The establishment closes at nine.",
+    "translation": "Cơ sở kinh doanh này đóng cửa lúc chín giờ."
+  },
+  {
+    "word": "transmit",
+    "type": "verb",
+    "meaning": "truyền, gửi",
+    "example": "The system can transmit data securely.",
+    "translation": "Hệ thống có thể truyền dữ liệu an toàn."
+  },
+  {
+    "word": "relocation",
+    "type": "noun",
+    "meaning": "việc di dời",
+    "example": "The office relocation starts next month.",
+    "translation": "Việc di dời văn phòng bắt đầu vào tháng tới."
+  },
+  {
+    "word": "participation",
+    "type": "noun",
+    "meaning": "sự tham gia",
+    "example": "Employee participation is encouraged.",
+    "translation": "Công ty khuyến khích nhân viên tham gia."
+  },
+  {
+    "word": "prop",
+    "type": "verb",
+    "meaning": "chống, kê",
+    "example": "Use a wedge to prop the door open.",
+    "translation": "Dùng một miếng chèn để giữ cửa mở."
+  },
+  {
+    "word": "awning",
+    "type": "noun",
+    "meaning": "mái hiên, mái che",
+    "example": "Customers waited under the awning.",
+    "translation": "Khách hàng đợi dưới mái hiên."
+  },
+  {
+    "word": "pier",
+    "type": "noun",
+    "meaning": "cầu tàu",
+    "example": "The boat will leave from the pier.",
+    "translation": "Tàu sẽ khởi hành từ cầu tàu."
+  },
+  {
+    "word": "mount",
+    "type": "verb",
+    "meaning": "gắn, lắp",
+    "example": "We will mount the screen on the wall.",
+    "translation": "Chúng tôi sẽ gắn màn hình lên tường."
+  },
+  {
+    "word": "be lined up",
+    "type": "phrase",
+    "meaning": "được xếp thành hàng",
+    "example": "The chairs will be lined up outside.",
+    "translation": "Ghế sẽ được xếp thành hàng bên ngoài."
+  },
+  {
+    "word": "aircraft",
+    "type": "noun",
+    "meaning": "máy bay, phi cơ",
+    "example": "The aircraft has landed safely.",
+    "translation": "Máy bay đã hạ cánh an toàn."
+  },
+  {
+    "word": "lift off",
+    "type": "phrase",
+    "meaning": "cất cánh",
+    "example": "The plane is ready to lift off.",
+    "translation": "Máy bay đã sẵn sàng cất cánh."
+  },
+  {
+    "word": "erect",
+    "type": "verb",
+    "meaning": "dựng lên",
+    "example": "Workers will erect a fence tomorrow.",
+    "translation": "Công nhân sẽ dựng hàng rào vào ngày mai."
+  },
+  {
+    "word": "border",
+    "type": "noun",
+    "meaning": "biên giới, ranh giới",
+    "example": "The truck stopped at the border.",
+    "translation": "Xe tải dừng ở biên giới."
+  },
+  {
+    "word": "fountain",
+    "type": "noun",
+    "meaning": "đài phun nước",
+    "example": "Meet me by the fountain.",
+    "translation": "Hãy gặp tôi cạnh đài phun nước."
+  },
+  {
+    "word": "unattended",
+    "type": "adj",
+    "meaning": "không có người trông coi",
+    "example": "Do not leave your luggage unattended.",
+    "translation": "Đừng để hành lý mà không có người trông coi."
+  },
+  {
+    "word": "appliance",
+    "type": "noun",
+    "meaning": "thiết bị gia dụng",
+    "example": "Each appliance has a two-year warranty.",
+    "translation": "Mỗi thiết bị gia dụng được bảo hành hai năm."
+  },
+  {
+    "word": "shelving unit",
+    "type": "noun",
+    "meaning": "bộ kệ để đồ",
+    "example": "We need a shelving unit for these files.",
+    "translation": "Chúng ta cần một bộ kệ để các hồ sơ này."
+  },
+  {
+    "word": "be suspended from",
+    "type": "phrase",
+    "meaning": "được treo từ",
+    "example": "The lights will be suspended from the ceiling.",
+    "translation": "Đèn sẽ được treo từ trần nhà."
+  },
+  {
+    "word": "staircase",
+    "type": "noun",
+    "meaning": "cầu thang",
+    "example": "The staircase leads to the lobby.",
+    "translation": "Cầu thang dẫn xuống sảnh."
+  },
+  {
+    "word": "in the distance",
+    "type": "phrase",
+    "meaning": "ở phía xa",
+    "example": "We could see a ship in the distance.",
+    "translation": "Chúng tôi có thể nhìn thấy một con tàu ở phía xa."
+  },
+  {
+    "word": "construct",
+    "type": "verb",
+    "meaning": "xây dựng",
+    "example": "The company plans to construct a warehouse.",
+    "translation": "Công ty dự định xây một nhà kho."
+  },
+  {
+    "word": "various",
+    "type": "adj",
+    "meaning": "đa dạng, nhiều loại",
+    "example": "The shop sells various office supplies.",
+    "translation": "Cửa hàng bán nhiều loại văn phòng phẩm."
+  },
+  {
+    "word": "preference",
+    "type": "noun",
+    "meaning": "sở thích, sự ưu tiên",
+    "example": "Please tell us your seating preference.",
+    "translation": "Vui lòng cho chúng tôi biết bạn thích ngồi ở đâu."
+  },
+  {
+    "word": "initiate",
+    "type": "verb",
+    "meaning": "khởi xướng, bắt đầu",
+    "example": "The director will initiate a review.",
+    "translation": "Giám đốc sẽ bắt đầu một đợt rà soát."
+  },
+  {
+    "word": "certified",
+    "type": "adj",
+    "meaning": "được chứng nhận",
+    "example": "We hired a certified technician.",
+    "translation": "Chúng tôi đã thuê một kỹ thuật viên có chứng chỉ."
+  },
+  {
+    "word": "employment",
+    "type": "noun",
+    "meaning": "việc làm, sự tuyển dụng",
+    "example": "She is looking for full-time employment.",
+    "translation": "Cô ấy đang tìm việc toàn thời gian."
+  },
+  {
+    "word": "graduate",
+    "type": "verb",
+    "meaning": "tốt nghiệp",
+    "example": "He will graduate in June.",
+    "translation": "Anh ấy sẽ tốt nghiệp vào tháng Sáu."
+  },
+  {
+    "word": "ceremony",
+    "type": "noun",
+    "meaning": "buổi lễ, nghi lễ",
+    "example": "The ceremony begins at noon.",
+    "translation": "Buổi lễ bắt đầu lúc giữa trưa."
+  },
+  {
+    "word": "deliver",
+    "type": "verb",
+    "meaning": "giao hàng",
+    "example": "Can you deliver this package today?",
+    "translation": "Bạn có thể giao kiện hàng này hôm nay không?"
+  },
+  {
+    "word": "investor",
+    "type": "noun",
+    "meaning": "nhà đầu tư",
+    "example": "An investor visited the factory.",
+    "translation": "Một nhà đầu tư đã đến thăm nhà máy."
+  },
+  {
+    "word": "phase",
+    "type": "noun",
+    "meaning": "giai đoạn",
+    "example": "The next phase starts in May.",
+    "translation": "Giai đoạn tiếp theo bắt đầu vào tháng Năm."
+  },
+  {
+    "word": "organized",
+    "type": "adj",
+    "meaning": "ngăn nắp, có tổ chức",
+    "example": "Her desk is always organized.",
+    "translation": "Bàn làm việc của cô ấy luôn ngăn nắp."
+  },
+  {
+    "word": "trainee",
+    "type": "noun",
+    "meaning": "học viên, thực tập sinh",
+    "example": "Each trainee receives a badge.",
+    "translation": "Mỗi học viên được phát một thẻ tên."
+  },
+  {
+    "word": "assign",
+    "type": "verb",
+    "meaning": "phân công, giao việc",
+    "example": "The manager will assign the tasks.",
+    "translation": "Người quản lý sẽ phân công nhiệm vụ."
+  },
+  {
+    "word": "facilitate",
+    "type": "verb",
+    "meaning": "tạo điều kiện, hỗ trợ",
+    "example": "This tool will facilitate communication.",
+    "translation": "Công cụ này sẽ giúp việc trao đổi dễ dàng hơn."
+  },
+  {
+    "word": "discount",
+    "type": "noun",
+    "meaning": "khoản giảm giá",
+    "example": "Members receive a discount on repairs.",
+    "translation": "Thành viên được giảm giá khi sửa chữa."
+  },
+  {
+    "word": "convention",
+    "type": "noun",
+    "meaning": "hội nghị, đại hội",
+    "example": "The annual convention takes place in June.",
+    "translation": "Hội nghị thường niên diễn ra vào tháng Sáu."
+  },
+  {
+    "word": "statistical",
+    "type": "adj",
+    "meaning": "thuộc thống kê",
+    "example": "The report includes statistical data.",
+    "translation": "Báo cáo có dữ liệu thống kê."
+  },
+  {
+    "word": "revenue",
+    "type": "noun",
+    "meaning": "doanh thu",
+    "example": "The store's revenue rose last month.",
+    "translation": "Doanh thu của cửa hàng đã tăng tháng trước."
+  },
+  {
+    "word": "remarkably",
+    "type": "adv",
+    "meaning": "một cách đáng kể",
+    "example": "Sales rose remarkably this year.",
+    "translation": "Doanh số tăng đáng kể trong năm nay."
+  },
+  {
+    "word": "stimulating",
+    "type": "adj",
+    "meaning": "gợi hứng thú, khơi gợi tư duy",
+    "example": "It was a stimulating workshop.",
+    "translation": "Đó là một buổi hội thảo khơi gợi nhiều ý tưởng."
+  },
+  {
+    "word": "strengthen",
+    "type": "verb",
+    "meaning": "củng cố, tăng cường",
+    "example": "The agreement will strengthen our partnership.",
+    "translation": "Thỏa thuận sẽ củng cố quan hệ hợp tác của chúng tôi."
+  },
+  {
+    "word": "asset",
+    "type": "noun",
+    "meaning": "tài sản, nguồn lực quý",
+    "example": "The building is a valuable asset.",
+    "translation": "Tòa nhà là một tài sản có giá trị."
+  },
+  {
+    "word": "mind",
+    "type": "verb",
+    "meaning": "phiền, bận tâm",
+    "example": "Would you mind closing the window?",
+    "translation": "Bạn có phiền đóng cửa sổ không?"
+  },
+  {
+    "word": "fill out",
+    "type": "phrase",
+    "meaning": "điền vào biểu mẫu",
+    "example": "Please fill out the application form.",
+    "translation": "Vui lòng điền vào mẫu đơn."
+  },
+  {
+    "word": "job fair",
+    "type": "noun",
+    "meaning": "hội chợ việc làm",
+    "example": "We met several employers at the job fair.",
+    "translation": "Chúng tôi gặp một số nhà tuyển dụng tại hội chợ việc làm."
+  },
+  {
+    "word": "document",
+    "type": "noun",
+    "meaning": "tài liệu, hồ sơ",
+    "example": "Please sign this document.",
+    "translation": "Vui lòng ký vào tài liệu này."
+  },
+  {
+    "word": "sign up",
+    "type": "phrase",
+    "meaning": "đăng ký",
+    "example": "You can sign up online.",
+    "translation": "Bạn có thể đăng ký trực tuyến."
+  },
+  {
+    "word": "prefer",
+    "type": "verb",
+    "meaning": "thích hơn, ưu tiên",
+    "example": "I prefer morning meetings.",
+    "translation": "Tôi thích họp buổi sáng hơn."
+  },
+  {
+    "word": "dimensions",
+    "type": "noun",
+    "meaning": "kích thước",
+    "example": "Check the dimensions of the box.",
+    "translation": "Hãy kiểm tra kích thước của chiếc hộp."
+  },
+  {
+    "word": "landlord",
+    "type": "noun",
+    "meaning": "chủ nhà, bên cho thuê",
+    "example": "The landlord agreed to repair the heater.",
+    "translation": "Chủ nhà đồng ý sửa máy sưởi."
+  },
+  {
+    "word": "optional",
+    "type": "adj",
+    "meaning": "tùy chọn, không bắt buộc",
+    "example": "The afternoon tour is optional.",
+    "translation": "Chuyến tham quan buổi chiều không bắt buộc."
+  },
+  {
+    "word": "request",
+    "type": "noun",
+    "meaning": "yêu cầu",
+    "example": "We received your request yesterday.",
+    "translation": "Chúng tôi đã nhận được yêu cầu của bạn hôm qua."
+  },
+  {
+    "word": "finalize",
+    "type": "verb",
+    "meaning": "chốt, hoàn tất",
+    "example": "We must finalize the schedule today.",
+    "translation": "Chúng ta phải chốt lịch hôm nay."
+  },
+  {
+    "word": "screening",
+    "type": "noun",
+    "meaning": "sự sàng lọc",
+    "example": "Candidates must pass an initial screening.",
+    "translation": "Ứng viên phải qua vòng sàng lọc ban đầu."
+  },
+  {
+    "word": "function",
+    "type": "noun",
+    "meaning": "chức năng",
+    "example": "This button has a safety function.",
+    "translation": "Nút này có chức năng an toàn."
+  },
+  {
+    "word": "misuse",
+    "type": "noun",
+    "meaning": "sự sử dụng sai mục đích",
+    "example": "Misuse of company equipment is prohibited.",
+    "translation": "Việc sử dụng sai mục đích thiết bị công ty bị cấm."
+  },
+  {
+    "word": "improper",
+    "type": "adj",
+    "meaning": "không đúng, không phù hợp",
+    "example": "Improper storage can damage the product.",
+    "translation": "Bảo quản không đúng cách có thể làm hỏng sản phẩm."
+  },
+  {
+    "word": "attraction",
+    "type": "noun",
+    "meaning": "điểm thu hút",
+    "example": "The museum is a popular attraction.",
+    "translation": "Bảo tàng là một điểm tham quan được ưa chuộng."
+  },
+  {
+    "word": "diversity",
+    "type": "noun",
+    "meaning": "sự đa dạng",
+    "example": "The company values diversity in the workplace.",
+    "translation": "Công ty coi trọng sự đa dạng tại nơi làm việc."
+  },
+  {
+    "word": "specialized",
+    "type": "adj",
+    "meaning": "chuyên dụng, chuyên biệt",
+    "example": "The job requires specialized equipment.",
+    "translation": "Công việc cần thiết bị chuyên dụng."
+  },
+  {
+    "word": "distinguished",
+    "type": "adj",
+    "meaning": "xuất sắc, lỗi lạc",
+    "example": "A distinguished researcher spoke at the event.",
+    "translation": "Một nhà nghiên cứu lỗi lạc đã phát biểu tại sự kiện."
+  },
+  {
+    "word": "flexible",
+    "type": "adj",
+    "meaning": "linh hoạt",
+    "example": "We offer flexible working hours.",
+    "translation": "Chúng tôi cung cấp giờ làm việc linh hoạt."
+  },
+  {
+    "word": "completed",
+    "type": "adj",
+    "meaning": "đã hoàn thành",
+    "example": "Send the completed form to HR.",
+    "translation": "Hãy gửi biểu mẫu đã điền xong cho phòng nhân sự."
+  },
+  {
+    "word": "functional",
+    "type": "adj",
+    "meaning": "có thể hoạt động, thiết thực",
+    "example": "The backup printer is fully functional.",
+    "translation": "Máy in dự phòng hoạt động bình thường."
+  },
+  {
+    "word": "efficient",
+    "type": "adj",
+    "meaning": "hiệu quả, năng suất",
+    "example": "We need a more efficient process.",
+    "translation": "Chúng ta cần một quy trình hiệu quả hơn."
+  },
+  {
+    "word": "exhibition",
+    "type": "noun",
+    "meaning": "cuộc triển lãm",
+    "example": "The exhibition opens on Saturday.",
+    "translation": "Cuộc triển lãm khai mạc vào thứ Bảy."
+  },
+  {
+    "word": "frustrating",
+    "type": "adj",
+    "meaning": "gây bực bội",
+    "example": "The long delay was frustrating.",
+    "translation": "Sự chậm trễ kéo dài gây bực bội."
+  },
+  {
+    "word": "appoint",
+    "type": "verb",
+    "meaning": "bổ nhiệm",
+    "example": "The board will appoint a new director.",
+    "translation": "Hội đồng sẽ bổ nhiệm giám đốc mới."
+  },
+  {
+    "word": "furnish",
+    "type": "verb",
+    "meaning": "trang bị nội thất",
+    "example": "We need to furnish the new office.",
+    "translation": "Chúng ta cần trang bị nội thất cho văn phòng mới."
+  },
+  {
+    "word": "look forward to",
+    "type": "phrase",
+    "meaning": "mong đợi, trông chờ",
+    "example": "We look forward to meeting you.",
+    "translation": "Chúng tôi mong được gặp bạn."
+  }
+];
+
+const test12Vocabulary = [
+  {
+    "word": "expiration",
+    "type": "noun",
+    "meaning": "sự hết hạn",
+    "example": "Check the expiration date on the card.",
+    "translation": "Hãy kiểm tra ngày hết hạn trên thẻ."
+  },
+  {
+    "word": "round-trip",
+    "type": "adj",
+    "meaning": "khứ hồi",
+    "example": "I booked a round-trip ticket.",
+    "translation": "Tôi đã đặt vé khứ hồi."
+  },
+  {
+    "word": "building directory",
+    "type": "noun",
+    "meaning": "bảng chỉ dẫn tòa nhà",
+    "example": "Check the building directory in the lobby.",
+    "translation": "Hãy xem bảng chỉ dẫn tòa nhà ở sảnh."
+  },
+  {
+    "word": "mandatory",
+    "type": "adj",
+    "meaning": "bắt buộc",
+    "example": "Safety training is mandatory.",
+    "translation": "Đào tạo an toàn là bắt buộc."
+  },
+  {
+    "word": "labor cost",
+    "type": "noun",
+    "meaning": "chi phí nhân công",
+    "example": "The project has a high labor cost.",
+    "translation": "Dự án có chi phí nhân công cao."
+  },
+  {
+    "word": "fiscal year",
+    "type": "noun",
+    "meaning": "năm tài chính",
+    "example": "The fiscal year ends in March.",
+    "translation": "Năm tài chính kết thúc vào tháng Ba."
+  },
+  {
+    "word": "express mail",
+    "type": "noun",
+    "meaning": "thư chuyển phát nhanh",
+    "example": "We sent the documents by express mail.",
+    "translation": "Chúng tôi gửi tài liệu bằng thư chuyển phát nhanh."
+  },
+  {
+    "word": "format",
+    "type": "noun",
+    "meaning": "định dạng",
+    "example": "Save the file in PDF format.",
+    "translation": "Hãy lưu tệp ở định dạng PDF."
+  },
+  {
+    "word": "prevent",
+    "type": "verb",
+    "meaning": "ngăn chặn, phòng ngừa",
+    "example": "Regular checks can prevent delays.",
+    "translation": "Kiểm tra định kỳ có thể ngăn chậm trễ."
+  },
+  {
+    "word": "prove",
+    "type": "verb",
+    "meaning": "chứng minh",
+    "example": "The receipts prove that we paid.",
+    "translation": "Biên lai chứng minh rằng chúng tôi đã thanh toán."
+  },
+  {
+    "word": "strength",
+    "type": "noun",
+    "meaning": "điểm mạnh",
+    "example": "Communication is her greatest strength.",
+    "translation": "Giao tiếp là điểm mạnh lớn nhất của cô ấy."
+  },
+  {
+    "word": "accomplished",
+    "type": "adj",
+    "meaning": "tài năng, xuất sắc",
+    "example": "He is an accomplished photographer.",
+    "translation": "Anh ấy là một nhiếp ảnh gia tài năng."
+  },
+  {
+    "word": "prompt",
+    "type": "adj",
+    "meaning": "nhanh chóng, kịp thời",
+    "example": "Thank you for your prompt reply.",
+    "translation": "Cảm ơn bạn đã phản hồi nhanh chóng."
+  },
+  {
+    "word": "licensed",
+    "type": "adj",
+    "meaning": "được cấp phép",
+    "example": "Only a licensed electrician can do this work.",
+    "translation": "Chỉ thợ điện có giấy phép mới được làm công việc này."
+  },
+  {
+    "word": "react",
+    "type": "verb",
+    "meaning": "phản ứng",
+    "example": "How did customers react to the change?",
+    "translation": "Khách hàng đã phản ứng thế nào trước thay đổi?"
+  },
+  {
+    "word": "simply",
+    "type": "adv",
+    "meaning": "chỉ cần, đơn giản là",
+    "example": "Simply press the green button.",
+    "translation": "Chỉ cần nhấn nút màu xanh lá."
+  },
+  {
+    "word": "credit card",
+    "type": "noun",
+    "meaning": "thẻ tín dụng",
+    "example": "Can I pay by credit card?",
+    "translation": "Tôi có thể trả bằng thẻ tín dụng không?"
+  },
+  {
+    "word": "halfway",
+    "type": "adv",
+    "meaning": "nửa chừng",
+    "example": "We stopped halfway to the station.",
+    "translation": "Chúng tôi dừng lại giữa đường đến ga."
+  },
+  {
+    "word": "find out",
+    "type": "phrase",
+    "meaning": "tìm hiểu",
+    "example": "I'll find out when the store opens.",
+    "translation": "Tôi sẽ tìm hiểu giờ mở cửa."
+  },
+  {
+    "word": "display",
+    "type": "verb",
+    "meaning": "trưng bày, hiển thị",
+    "example": "Please display the price clearly.",
+    "translation": "Vui lòng ghi giá rõ ràng."
+  },
+  {
+    "word": "cooperation",
+    "type": "noun",
+    "meaning": "sự hợp tác",
+    "example": "Thank you for your cooperation.",
+    "translation": "Cảm ơn bạn đã hợp tác."
+  },
+  {
+    "word": "take into account",
+    "type": "phrase",
+    "meaning": "tính đến, cân nhắc",
+    "example": "Please take into account the delivery cost.",
+    "translation": "Vui lòng tính đến phí giao hàng."
+  },
+  {
+    "word": "be willing to",
+    "type": "phrase",
+    "meaning": "sẵn lòng",
+    "example": "You must be willing to work weekends.",
+    "translation": "Bạn phải sẵn lòng làm việc cuối tuần."
+  },
+  {
+    "word": "surplus",
+    "type": "noun",
+    "meaning": "phần dư",
+    "example": "We sold the surplus stock.",
+    "translation": "Chúng tôi đã bán số hàng dư."
+  },
+  {
+    "word": "call for",
+    "type": "phrase",
+    "meaning": "đòi hỏi",
+    "example": "These repairs call for special tools.",
+    "translation": "Những việc sửa chữa này cần dụng cụ chuyên dụng."
+  },
+  {
+    "word": "provision",
+    "type": "noun",
+    "meaning": "điều khoản",
+    "example": "Read this provision in the contract.",
+    "translation": "Hãy đọc điều khoản này trong hợp đồng."
+  },
+  {
+    "word": "criticize",
+    "type": "verb",
+    "meaning": "chỉ trích",
+    "example": "The reviewer may criticize the policy.",
+    "translation": "Người đánh giá có thể chỉ trích chính sách."
+  },
+  {
+    "word": "senior",
+    "type": "adj",
+    "meaning": "cấp cao, lâu năm",
+    "example": "A senior engineer will lead the team.",
+    "translation": "Một kỹ sư cấp cao sẽ dẫn dắt nhóm."
+  },
+  {
+    "word": "executive",
+    "type": "noun",
+    "meaning": "lãnh đạo cấp cao",
+    "example": "An executive will attend the meeting.",
+    "translation": "Một lãnh đạo cấp cao sẽ dự cuộc họp."
+  },
+  {
+    "word": "option",
+    "type": "noun",
+    "meaning": "lựa chọn",
+    "example": "Delivery is another option.",
+    "translation": "Giao hàng là một lựa chọn khác."
+  },
+  {
+    "word": "award",
+    "type": "noun",
+    "meaning": "giải thưởng",
+    "example": "Our team won a safety award.",
+    "translation": "Nhóm chúng tôi đạt giải thưởng về an toàn."
+  },
+  {
+    "word": "certify",
+    "type": "verb",
+    "meaning": "chứng nhận",
+    "example": "An inspector must certify the equipment.",
+    "translation": "Thanh tra phải chứng nhận thiết bị."
+  },
+  {
+    "word": "recall",
+    "type": "verb",
+    "meaning": "thu hồi, nhớ lại",
+    "example": "The company had to recall the batteries.",
+    "translation": "Công ty phải thu hồi pin."
+  },
+  {
+    "word": "remind",
+    "type": "verb",
+    "meaning": "nhắc nhở",
+    "example": "Please remind me about the meeting.",
+    "translation": "Vui lòng nhắc tôi về cuộc họp."
+  },
+  {
+    "word": "spoil",
+    "type": "verb",
+    "meaning": "ôi thiu, làm hỏng",
+    "example": "Food can spoil in hot weather.",
+    "translation": "Thức ăn có thể ôi thiu khi trời nóng."
+  },
+  {
+    "word": "oppose",
+    "type": "verb",
+    "meaning": "phản đối",
+    "example": "Some staff oppose the new schedule.",
+    "translation": "Một số nhân viên phản đối lịch mới."
+  },
+  {
+    "word": "forbid",
+    "type": "verb",
+    "meaning": "cấm",
+    "example": "Our rules forbid smoking indoors.",
+    "translation": "Nội quy cấm hút thuốc trong nhà."
+  },
+  {
+    "word": "profit",
+    "type": "noun",
+    "meaning": "lợi nhuận",
+    "example": "The shop made a profit last quarter.",
+    "translation": "Cửa hàng có lãi quý trước."
+  },
+  {
+    "word": "come up with",
+    "type": "phrase",
+    "meaning": "nghĩ ra",
+    "example": "Can you come up with a better plan?",
+    "translation": "Bạn có thể nghĩ ra kế hoạch tốt hơn không?"
+  },
+  {
+    "word": "worthwhile",
+    "type": "adj",
+    "meaning": "đáng công",
+    "example": "The training was worthwhile.",
+    "translation": "Khóa đào tạo rất đáng tham dự."
+  },
+  {
+    "word": "exactly",
+    "type": "adv",
+    "meaning": "chính xác",
+    "example": "It lasted exactly one hour.",
+    "translation": "Việc đó kéo dài đúng một giờ."
+  },
+  {
+    "word": "dependable",
+    "type": "adj",
+    "meaning": "đáng tin cậy",
+    "example": "We need a dependable supplier.",
+    "translation": "Chúng ta cần nhà cung cấp đáng tin cậy."
+  },
+  {
+    "word": "engage",
+    "type": "verb",
+    "meaning": "thu hút, tạo sự tham gia",
+    "example": "Activities help engage employees.",
+    "translation": "Các hoạt động giúp thu hút nhân viên tham gia."
+  },
+  {
+    "word": "excerpt",
+    "type": "noun",
+    "meaning": "đoạn trích",
+    "example": "Read this excerpt from the report.",
+    "translation": "Hãy đọc đoạn trích này từ báo cáo."
+  },
+  {
+    "word": "grant",
+    "type": "noun",
+    "meaning": "khoản trợ cấp",
+    "example": "The project received a grant.",
+    "translation": "Dự án nhận được một khoản tài trợ."
+  },
+  {
+    "word": "prescribe",
+    "type": "verb",
+    "meaning": "kê đơn",
+    "example": "Only a doctor can prescribe this drug.",
+    "translation": "Chỉ bác sĩ mới có thể kê loại thuốc này."
+  },
+  {
+    "word": "preserve",
+    "type": "verb",
+    "meaning": "bảo tồn, giữ gìn",
+    "example": "We must preserve these records.",
+    "translation": "Chúng ta phải lưu giữ các hồ sơ này."
+  },
+  {
+    "word": "efficiency",
+    "type": "noun",
+    "meaning": "hiệu suất",
+    "example": "The software improves efficiency.",
+    "translation": "Phần mềm giúp nâng cao hiệu suất."
+  },
+  {
+    "word": "compare",
+    "type": "verb",
+    "meaning": "so sánh",
+    "example": "Please compare the two proposals.",
+    "translation": "Vui lòng so sánh hai đề xuất."
+  },
+  {
+    "word": "vary",
+    "type": "verb",
+    "meaning": "thay đổi, khác nhau",
+    "example": "Prices vary by location.",
+    "translation": "Giá thay đổi tùy địa điểm."
+  },
+  {
+    "word": "perform",
+    "type": "verb",
+    "meaning": "thực hiện, biểu diễn",
+    "example": "A technician will perform the check.",
+    "translation": "Kỹ thuật viên sẽ thực hiện kiểm tra."
+  },
+  {
+    "word": "decade",
+    "type": "noun",
+    "meaning": "thập kỷ",
+    "example": "The store has been here for a decade.",
+    "translation": "Cửa hàng đã ở đây được một thập kỷ."
+  },
+  {
+    "word": "extensive",
+    "type": "adj",
+    "meaning": "rộng, sâu rộng",
+    "example": "She has extensive experience in sales.",
+    "translation": "Cô ấy có nhiều kinh nghiệm bán hàng."
+  },
+  {
+    "word": "restriction",
+    "type": "noun",
+    "meaning": "sự hạn chế",
+    "example": "There is a parking restriction here.",
+    "translation": "Ở đây có quy định hạn chế đỗ xe."
+  },
+  {
+    "word": "accompany",
+    "type": "verb",
+    "meaning": "đi cùng, đi kèm",
+    "example": "A staff member will accompany you.",
+    "translation": "Một nhân viên sẽ đi cùng bạn."
+  },
+  {
+    "word": "contribute",
+    "type": "verb",
+    "meaning": "đóng góp",
+    "example": "Everyone can contribute ideas.",
+    "translation": "Mọi người đều có thể đóng góp ý tưởng."
+  },
+  {
+    "word": "leading",
+    "type": "adj",
+    "meaning": "hàng đầu",
+    "example": "We use a leading software provider.",
+    "translation": "Chúng tôi dùng nhà cung cấp phần mềm hàng đầu."
+  },
+  {
+    "word": "found",
+    "type": "verb",
+    "meaning": "thành lập",
+    "example": "They plan to found a company.",
+    "translation": "Họ dự định thành lập một công ty."
+  },
+  {
+    "word": "financial",
+    "type": "adj",
+    "meaning": "thuộc tài chính",
+    "example": "Please review the financial report.",
+    "translation": "Vui lòng xem lại báo cáo tài chính."
+  },
+  {
+    "word": "end up",
+    "type": "phrase",
+    "meaning": "rốt cuộc",
+    "example": "We might end up taking a later train.",
+    "translation": "Có thể cuối cùng chúng tôi sẽ đi chuyến tàu muộn hơn."
+  },
+  {
+    "word": "suitable",
+    "type": "adj",
+    "meaning": "phù hợp",
+    "example": "This room is suitable for interviews.",
+    "translation": "Phòng này phù hợp để phỏng vấn."
+  },
+  {
+    "word": "encounter",
+    "type": "verb",
+    "meaning": "gặp phải",
+    "example": "Call us if you encounter a problem.",
+    "translation": "Hãy gọi nếu bạn gặp vấn đề."
+  },
+  {
+    "word": "subscribe to",
+    "type": "phrase",
+    "meaning": "đăng ký nhận",
+    "example": "You can subscribe to our newsletter.",
+    "translation": "Bạn có thể đăng ký nhận bản tin."
+  },
+  {
+    "word": "internal",
+    "type": "adj",
+    "meaning": "nội bộ",
+    "example": "This is an internal document.",
+    "translation": "Đây là tài liệu nội bộ."
+  },
+  {
+    "word": "reasonable",
+    "type": "adj",
+    "meaning": "hợp lý, phải chăng",
+    "example": "The room has a reasonable price.",
+    "translation": "Phòng có giá phải chăng."
+  },
+  {
+    "word": "reputation",
+    "type": "noun",
+    "meaning": "danh tiếng, uy tín",
+    "example": "The company has a good reputation.",
+    "translation": "Công ty có uy tín tốt."
+  },
+  {
+    "word": "hesitate",
+    "type": "verb",
+    "meaning": "ngần ngại",
+    "example": "Do not hesitate to contact us.",
+    "translation": "Đừng ngần ngại liên hệ với chúng tôi."
+  },
+  {
+    "word": "identify",
+    "type": "verb",
+    "meaning": "nhận diện, xác định",
+    "example": "We need to identify the cause.",
+    "translation": "Chúng ta cần xác định nguyên nhân."
+  },
+  {
+    "word": "outdated",
+    "type": "adj",
+    "meaning": "lạc hậu",
+    "example": "The instructions are outdated.",
+    "translation": "Các hướng dẫn đã lỗi thời."
+  },
+  {
+    "word": "completely",
+    "type": "adv",
+    "meaning": "hoàn toàn",
+    "example": "The office is completely empty.",
+    "translation": "Văn phòng hoàn toàn trống."
+  },
+  {
+    "word": "obsolete",
+    "type": "adj",
+    "meaning": "lỗi thời, không còn dùng",
+    "example": "This model is now obsolete.",
+    "translation": "Mẫu này hiện đã lỗi thời."
+  },
+  {
+    "word": "debut",
+    "type": "noun",
+    "meaning": "lần ra mắt",
+    "example": "The product made its debut in April.",
+    "translation": "Sản phẩm ra mắt vào tháng Tư."
+  },
+  {
+    "word": "flaw",
+    "type": "noun",
+    "meaning": "lỗi, khuyết điểm",
+    "example": "We found a flaw in the design.",
+    "translation": "Chúng tôi phát hiện một lỗi thiết kế."
+  },
+  {
+    "word": "resume",
+    "type": "verb",
+    "meaning": "tiếp tục, khôi phục",
+    "example": "We will resume work on Monday.",
+    "translation": "Chúng tôi sẽ tiếp tục làm việc vào thứ Hai."
+  },
+  {
+    "word": "shareholder",
+    "type": "noun",
+    "meaning": "cổ đông",
+    "example": "Each shareholder can vote.",
+    "translation": "Mỗi cổ đông có thể bỏ phiếu."
+  },
+  {
+    "word": "popular",
+    "type": "adj",
+    "meaning": "được ưa chuộng",
+    "example": "The café is popular with tourists.",
+    "translation": "Quán được khách du lịch ưa chuộng."
+  },
+  {
+    "word": "conclude",
+    "type": "verb",
+    "meaning": "kết luận, kết thúc",
+    "example": "We will conclude the meeting at noon.",
+    "translation": "Chúng tôi sẽ kết thúc cuộc họp lúc trưa."
+  },
+  {
+    "word": "contractor",
+    "type": "noun",
+    "meaning": "nhà thầu",
+    "example": "The contractor will repair the roof.",
+    "translation": "Nhà thầu sẽ sửa mái nhà."
+  },
+  {
+    "word": "involve",
+    "type": "verb",
+    "meaning": "bao gồm, liên quan đến",
+    "example": "The job may involve some travel.",
+    "translation": "Công việc có thể cần đi lại."
+  },
+  {
+    "word": "take charge of",
+    "type": "phrase",
+    "meaning": "đảm nhận, phụ trách",
+    "example": "Who will take charge of the project?",
+    "translation": "Ai sẽ phụ trách dự án?"
+  }
+];
+
+const test13Vocabulary = [
+  {
+    "word": "missing",
+    "type": "adj",
+    "meaning": "bị mất, còn thiếu",
+    "example": "One document is missing.",
+    "translation": "Một tài liệu bị thất lạc."
+  },
+  {
+    "word": "used",
+    "type": "adj",
+    "meaning": "đã qua sử dụng",
+    "example": "She bought a used printer.",
+    "translation": "Cô ấy mua máy in đã qua sử dụng."
+  },
+  {
+    "word": "undergo",
+    "type": "verb",
+    "meaning": "trải qua",
+    "example": "The building will undergo repairs.",
+    "translation": "Tòa nhà sẽ được sửa chữa."
+  },
+  {
+    "word": "client",
+    "type": "noun",
+    "meaning": "khách hàng",
+    "example": "I have a meeting with a client.",
+    "translation": "Tôi có cuộc họp với một khách hàng."
+  },
+  {
+    "word": "refreshments",
+    "type": "noun",
+    "meaning": "đồ ăn nhẹ, thức uống nhẹ",
+    "example": "Refreshments will be served at noon.",
+    "translation": "Đồ ăn nhẹ sẽ được phục vụ lúc trưa."
+  },
+  {
+    "word": "industry",
+    "type": "noun",
+    "meaning": "ngành công nghiệp, lĩnh vực",
+    "example": "She works in the tourism industry.",
+    "translation": "Cô ấy làm trong ngành du lịch."
+  },
+  {
+    "word": "technician",
+    "type": "noun",
+    "meaning": "kỹ thuật viên",
+    "example": "A technician repaired the printer.",
+    "translation": "Một kỹ thuật viên đã sửa máy in."
+  },
+  {
+    "word": "attach",
+    "type": "verb",
+    "meaning": "đính kèm, gắn vào",
+    "example": "Please attach the receipt.",
+    "translation": "Vui lòng đính kèm biên lai."
+  },
+  {
+    "word": "inexpensive",
+    "type": "adj",
+    "meaning": "giá rẻ",
+    "example": "We found an inexpensive hotel.",
+    "translation": "Chúng tôi tìm được một khách sạn giá rẻ."
+  },
+  {
+    "word": "apologize for",
+    "type": "phrase",
+    "meaning": "xin lỗi về",
+    "example": "We apologize for the delay.",
+    "translation": "Chúng tôi xin lỗi vì chậm trễ."
+  },
+  {
+    "word": "modify",
+    "type": "verb",
+    "meaning": "sửa đổi, điều chỉnh",
+    "example": "We can modify the plan.",
+    "translation": "Chúng tôi có thể sửa kế hoạch."
+  },
+  {
+    "word": "purpose",
+    "type": "noun",
+    "meaning": "mục đích",
+    "example": "What is the purpose of this meeting?",
+    "translation": "Mục đích cuộc họp là gì?"
+  },
+  {
+    "word": "accommodation",
+    "type": "noun",
+    "meaning": "chỗ ở",
+    "example": "The company arranged accommodation.",
+    "translation": "Công ty đã bố trí chỗ ở."
+  },
+  {
+    "word": "area",
+    "type": "noun",
+    "meaning": "khu vực, lĩnh vực",
+    "example": "This area is for staff only.",
+    "translation": "Khu vực này chỉ dành cho nhân viên."
+  },
+  {
+    "word": "broaden",
+    "type": "verb",
+    "meaning": "mở rộng",
+    "example": "The course will broaden your skills.",
+    "translation": "Khóa học sẽ giúp bạn mở rộng kỹ năng."
+  },
+  {
+    "word": "designate",
+    "type": "verb",
+    "meaning": "chỉ định, dành riêng",
+    "example": "We will designate a room for interviews.",
+    "translation": "Chúng tôi sẽ dành riêng một phòng để phỏng vấn."
+  },
+  {
+    "word": "premises",
+    "type": "noun",
+    "meaning": "cơ sở, khuôn viên",
+    "example": "Visitors must leave the premises by six.",
+    "translation": "Khách phải rời khuôn viên trước sáu giờ."
+  },
+  {
+    "word": "inclusive",
+    "type": "adj",
+    "meaning": "bao gồm, bao trọn",
+    "example": "The price is inclusive of breakfast.",
+    "translation": "Giá đã bao gồm bữa sáng."
+  },
+  {
+    "word": "customized",
+    "type": "adj",
+    "meaning": "tùy chỉnh theo yêu cầu",
+    "example": "We offer customized training.",
+    "translation": "Chúng tôi cung cấp đào tạo theo yêu cầu."
+  },
+  {
+    "word": "effective",
+    "type": "adj",
+    "meaning": "hiệu quả, có hiệu lực",
+    "example": "The policy is effective from Monday.",
+    "translation": "Chính sách có hiệu lực từ thứ Hai."
+  },
+  {
+    "word": "circulate",
+    "type": "verb",
+    "meaning": "lưu hành, gửi cho nhiều người",
+    "example": "Please circulate the agenda.",
+    "translation": "Vui lòng gửi chương trình họp cho mọi người."
+  },
+  {
+    "word": "wholesale",
+    "type": "adj",
+    "meaning": "bán buôn, bán sỉ",
+    "example": "We buy supplies at wholesale prices.",
+    "translation": "Chúng tôi mua vật tư theo giá bán buôn."
+  },
+  {
+    "word": "convey",
+    "type": "verb",
+    "meaning": "truyền đạt",
+    "example": "Charts help convey complex information.",
+    "translation": "Biểu đồ giúp truyền đạt thông tin phức tạp."
+  },
+  {
+    "word": "fragile",
+    "type": "adj",
+    "meaning": "dễ vỡ",
+    "example": "Pack the fragile items separately.",
+    "translation": "Hãy đóng gói riêng đồ dễ vỡ."
+  },
+  {
+    "word": "domestic",
+    "type": "adj",
+    "meaning": "nội địa",
+    "example": "Domestic flights leave from Terminal 1.",
+    "translation": "Các chuyến bay nội địa khởi hành từ nhà ga số 1."
+  },
+  {
+    "word": "notification",
+    "type": "noun",
+    "meaning": "thông báo",
+    "example": "I received a delivery notification.",
+    "translation": "Tôi nhận được thông báo giao hàng."
+  },
+  {
+    "word": "confusion",
+    "type": "noun",
+    "meaning": "sự nhầm lẫn, bối rối",
+    "example": "The new signs reduced confusion.",
+    "translation": "Biển mới giúp giảm nhầm lẫn."
+  },
+  {
+    "word": "damage",
+    "type": "noun",
+    "meaning": "sự hư hỏng, thiệt hại",
+    "example": "Check the box for damage.",
+    "translation": "Hãy kiểm tra xem hộp có bị hư hỏng không."
+  },
+  {
+    "word": "parcel",
+    "type": "noun",
+    "meaning": "bưu kiện",
+    "example": "A parcel arrived this morning.",
+    "translation": "Một bưu kiện đã đến sáng nay."
+  },
+  {
+    "word": "workload",
+    "type": "noun",
+    "meaning": "khối lượng công việc",
+    "example": "The new hire will reduce our workload.",
+    "translation": "Nhân viên mới sẽ giảm tải công việc cho chúng ta."
+  },
+  {
+    "word": "acceptable",
+    "type": "adj",
+    "meaning": "có thể chấp nhận",
+    "example": "The revised price is acceptable.",
+    "translation": "Mức giá sửa đổi có thể chấp nhận được."
+  },
+  {
+    "word": "indicate",
+    "type": "verb",
+    "meaning": "chỉ ra, cho thấy",
+    "example": "Please indicate your seat number.",
+    "translation": "Vui lòng ghi số ghế của bạn."
+  },
+  {
+    "word": "delay",
+    "type": "noun",
+    "meaning": "sự chậm trễ",
+    "example": "There was a delay at the airport.",
+    "translation": "Có sự chậm trễ tại sân bay."
+  },
+  {
+    "word": "survey",
+    "type": "noun",
+    "meaning": "cuộc khảo sát",
+    "example": "Please complete the customer survey.",
+    "translation": "Vui lòng hoàn thành khảo sát khách hàng."
+  },
+  {
+    "word": "collect",
+    "type": "verb",
+    "meaning": "thu thập, đến lấy",
+    "example": "You can collect your order tomorrow.",
+    "translation": "Bạn có thể đến lấy đơn hàng ngày mai."
+  },
+  {
+    "word": "chemistry",
+    "type": "noun",
+    "meaning": "hóa học",
+    "example": "She studied chemistry at college.",
+    "translation": "Cô ấy học hóa học ở trường đại học."
+  },
+  {
+    "word": "recover",
+    "type": "verb",
+    "meaning": "phục hồi, lấy lại",
+    "example": "We can recover the lost files.",
+    "translation": "Chúng ta có thể khôi phục những tệp bị mất."
+  },
+  {
+    "word": "specialty",
+    "type": "noun",
+    "meaning": "chuyên môn, món đặc sản",
+    "example": "Seafood is the restaurant's specialty.",
+    "translation": "Hải sản là món đặc sản của nhà hàng."
+  },
+  {
+    "word": "specialize",
+    "type": "verb",
+    "meaning": "chuyên về",
+    "example": "We specialize in office furniture.",
+    "translation": "Chúng tôi chuyên về nội thất văn phòng."
+  },
+  {
+    "word": "overwhelming",
+    "type": "adj",
+    "meaning": "áp đảo, rất lớn",
+    "example": "The response was overwhelming.",
+    "translation": "Phản hồi nhận được lớn ngoài mong đợi."
+  },
+  {
+    "word": "adequate",
+    "type": "adj",
+    "meaning": "đầy đủ, thích đáng",
+    "example": "The room has adequate lighting.",
+    "translation": "Phòng có đủ ánh sáng."
+  },
+  {
+    "word": "discuss",
+    "type": "verb",
+    "meaning": "thảo luận, trao đổi",
+    "example": "Let's discuss the schedule.",
+    "translation": "Hãy cùng thảo luận về lịch trình."
+  },
+  {
+    "word": "earn",
+    "type": "verb",
+    "meaning": "kiếm được, đạt được",
+    "example": "You can earn points on each purchase.",
+    "translation": "Bạn có thể tích điểm sau mỗi lần mua."
+  },
+  {
+    "word": "necessary",
+    "type": "adj",
+    "meaning": "cần thiết",
+    "example": "A pass is necessary to enter.",
+    "translation": "Cần có thẻ để vào."
+  },
+  {
+    "word": "prospect",
+    "type": "noun",
+    "meaning": "triển vọng, khả năng",
+    "example": "The prospect of expansion is encouraging.",
+    "translation": "Triển vọng mở rộng rất đáng khích lệ."
+  },
+  {
+    "word": "satisfy",
+    "type": "verb",
+    "meaning": "làm hài lòng, đáp ứng",
+    "example": "This plan should satisfy our customers.",
+    "translation": "Kế hoạch này sẽ làm hài lòng khách hàng."
+  },
+  {
+    "word": "abundant",
+    "type": "adj",
+    "meaning": "dồi dào, phong phú",
+    "example": "The region has abundant water supplies.",
+    "translation": "Khu vực có nguồn nước dồi dào."
+  },
+  {
+    "word": "drop off",
+    "type": "phrase",
+    "meaning": "đưa tới, thả xuống",
+    "example": "Can you drop off the package today?",
+    "translation": "Bạn có thể gửi kiện hàng hôm nay không?"
+  },
+  {
+    "word": "aware",
+    "type": "adj",
+    "meaning": "nhận biết, ý thức được",
+    "example": "Staff are aware of the changes.",
+    "translation": "Nhân viên đã biết về những thay đổi."
+  },
+  {
+    "word": "defective",
+    "type": "adj",
+    "meaning": "bị lỗi",
+    "example": "Return any defective products.",
+    "translation": "Hãy trả lại sản phẩm bị lỗi."
+  },
+  {
+    "word": "on behalf of",
+    "type": "phrase",
+    "meaning": "thay mặt cho",
+    "example": "I am writing on behalf of the manager.",
+    "translation": "Tôi viết thư thay mặt người quản lý."
+  },
+  {
+    "word": "proper",
+    "type": "adj",
+    "meaning": "đúng cách, thích hợp",
+    "example": "Use the proper tools for the job.",
+    "translation": "Hãy dùng đúng dụng cụ cho công việc."
+  },
+  {
+    "word": "follow up on",
+    "type": "phrase",
+    "meaning": "theo dõi, tiếp tục xử lý",
+    "example": "I will follow up on your request.",
+    "translation": "Tôi sẽ tiếp tục theo dõi yêu cầu của bạn."
+  },
+  {
+    "word": "shortly",
+    "type": "adv",
+    "meaning": "sớm, chẳng mấy chốc",
+    "example": "The bus will arrive shortly.",
+    "translation": "Xe buýt sẽ đến ngay."
+  },
+  {
+    "word": "complimentary",
+    "type": "adj",
+    "meaning": "miễn phí",
+    "example": "Guests receive complimentary breakfast.",
+    "translation": "Khách được dùng bữa sáng miễn phí."
+  },
+  {
+    "word": "entry fee",
+    "type": "noun",
+    "meaning": "phí vào cửa",
+    "example": "The entry fee is ten dollars.",
+    "translation": "Phí vào cửa là mười đô la."
+  },
+  {
+    "word": "waive",
+    "type": "verb",
+    "meaning": "miễn, bỏ qua",
+    "example": "We can waive the delivery fee.",
+    "translation": "Chúng tôi có thể miễn phí giao hàng."
+  },
+  {
+    "word": "convince",
+    "type": "verb",
+    "meaning": "thuyết phục",
+    "example": "We must convince the board to agree.",
+    "translation": "Chúng ta phải thuyết phục hội đồng đồng ý."
+  },
+  {
+    "word": "insist on",
+    "type": "phrase",
+    "meaning": "khăng khăng, kiên quyết",
+    "example": "Some guests insist on an early check-in.",
+    "translation": "Một số khách nhất quyết muốn nhận phòng sớm."
+  },
+  {
+    "word": "value",
+    "type": "noun",
+    "meaning": "giá trị",
+    "example": "Please confirm the value of the shipment.",
+    "translation": "Vui lòng xác nhận giá trị lô hàng."
+  },
+  {
+    "word": "regard",
+    "type": "verb",
+    "meaning": "xem như, coi là",
+    "example": "We regard customer safety as a priority.",
+    "translation": "Chúng tôi coi an toàn của khách là ưu tiên."
+  },
+  {
+    "word": "detailed",
+    "type": "adj",
+    "meaning": "chi tiết, tỉ mỉ",
+    "example": "Send me a detailed report.",
+    "translation": "Hãy gửi tôi báo cáo chi tiết."
+  },
+  {
+    "word": "despite",
+    "type": "prep",
+    "meaning": "mặc dù, bất chấp",
+    "example": "We arrived on time despite the rain.",
+    "translation": "Chúng tôi đến đúng giờ mặc dù trời mưa."
+  },
+  {
+    "word": "patent",
+    "type": "noun",
+    "meaning": "bằng sáng chế",
+    "example": "The company filed for a patent.",
+    "translation": "Công ty đã nộp đơn xin cấp bằng sáng chế."
+  },
+  {
+    "word": "prioritize",
+    "type": "verb",
+    "meaning": "ưu tiên",
+    "example": "We must prioritize urgent orders.",
+    "translation": "Chúng ta phải ưu tiên đơn hàng gấp."
+  },
+  {
+    "word": "balance",
+    "type": "noun",
+    "meaning": "số dư, sự cân bằng",
+    "example": "Check your account balance online.",
+    "translation": "Hãy kiểm tra số dư tài khoản trực tuyến."
+  },
+  {
+    "word": "conference",
+    "type": "noun",
+    "meaning": "hội nghị",
+    "example": "The conference starts tomorrow.",
+    "translation": "Hội nghị bắt đầu ngày mai."
+  },
+  {
+    "word": "participant",
+    "type": "noun",
+    "meaning": "người tham gia",
+    "example": "Each participant received a badge.",
+    "translation": "Mỗi người tham gia nhận được một thẻ."
+  },
+  {
+    "word": "inquiry",
+    "type": "noun",
+    "meaning": "câu hỏi, yêu cầu thông tin",
+    "example": "We replied to your inquiry.",
+    "translation": "Chúng tôi đã trả lời câu hỏi của bạn."
+  },
+  {
+    "word": "cancellation",
+    "type": "noun",
+    "meaning": "sự hủy bỏ",
+    "example": "We received a cancellation notice.",
+    "translation": "Chúng tôi nhận được thông báo hủy."
+  },
+  {
+    "word": "proceed to",
+    "type": "phrase",
+    "meaning": "đi đến, tiến về phía",
+    "example": "Please proceed to the front desk.",
+    "translation": "Vui lòng đi đến quầy lễ tân."
+  },
+  {
+    "word": "up front",
+    "type": "phrase",
+    "meaning": "trả trước, ngay từ đầu",
+    "example": "You must pay up front.",
+    "translation": "Bạn phải trả tiền trước."
+  },
+  {
+    "word": "in accordance with",
+    "type": "phrase",
+    "meaning": "phù hợp với, theo đúng",
+    "example": "We acted in accordance with the rules.",
+    "translation": "Chúng tôi đã làm theo đúng quy định."
+  },
+  {
+    "word": "explore",
+    "type": "verb",
+    "meaning": "khám phá, thăm dò",
+    "example": "We plan to explore new markets.",
+    "translation": "Chúng tôi định thăm dò các thị trường mới."
+  },
+  {
+    "word": "poll",
+    "type": "noun",
+    "meaning": "cuộc thăm dò",
+    "example": "The poll showed strong support.",
+    "translation": "Cuộc thăm dò cho thấy sự ủng hộ mạnh mẽ."
+  },
+  {
+    "word": "overuse",
+    "type": "verb",
+    "meaning": "sử dụng quá mức",
+    "example": "Do not overuse the backup printer.",
+    "translation": "Đừng sử dụng máy in dự phòng quá mức."
+  },
+  {
+    "word": "costly",
+    "type": "adj",
+    "meaning": "đắt đỏ, tốn kém",
+    "example": "The repairs were costly.",
+    "translation": "Việc sửa chữa rất tốn kém."
+  },
+  {
+    "word": "browse",
+    "type": "verb",
+    "meaning": "duyệt, xem qua",
+    "example": "Browse our catalog online.",
+    "translation": "Hãy xem qua danh mục trực tuyến."
+  },
+  {
+    "word": "productivity",
+    "type": "noun",
+    "meaning": "năng suất",
+    "example": "The new process improves productivity.",
+    "translation": "Quy trình mới cải thiện năng suất."
+  },
+  {
+    "word": "comply with",
+    "type": "phrase",
+    "meaning": "tuân thủ",
+    "example": "All staff must comply with the policy.",
+    "translation": "Mọi nhân viên phải tuân thủ chính sách."
+  }
+];
+
+const test14Vocabulary = [
+  {
+    "word": "permanent",
+    "type": "adj",
+    "meaning": "lâu dài, vĩnh viễn",
+    "example": "We need a permanent solution.",
+    "translation": "Chúng ta cần giải pháp lâu dài."
+  },
+  {
+    "word": "worsen",
+    "type": "verb",
+    "meaning": "xấu đi",
+    "example": "Road conditions may worsen tonight.",
+    "translation": "Tình trạng đường sá có thể xấu đi tối nay."
+  },
+  {
+    "word": "unless",
+    "type": "conj",
+    "meaning": "trừ khi, nếu không",
+    "example": "The tour will run unless it rains.",
+    "translation": "Chuyến tham quan vẫn diễn ra trừ khi trời mưa."
+  },
+  {
+    "word": "except",
+    "type": "prep",
+    "meaning": "ngoại trừ",
+    "example": "We are open daily except Sunday.",
+    "translation": "Chúng tôi mở cửa mỗi ngày trừ Chủ nhật."
+  },
+  {
+    "word": "therefore",
+    "type": "adv",
+    "meaning": "do đó, vì vậy",
+    "example": "The office is closed; therefore, call tomorrow.",
+    "translation": "Văn phòng đã đóng cửa, vì vậy hãy gọi ngày mai."
+  },
+  {
+    "word": "furthermore",
+    "type": "adv",
+    "meaning": "hơn nữa, ngoài ra",
+    "example": "The plan saves time; furthermore, it cuts costs.",
+    "translation": "Kế hoạch tiết kiệm thời gian và còn giảm chi phí."
+  },
+  {
+    "word": "excel",
+    "type": "verb",
+    "meaning": "xuất sắc, vượt trội",
+    "example": "Our team can excel in customer service.",
+    "translation": "Nhóm chúng ta có thể làm rất tốt việc chăm sóc khách hàng."
+  },
+  {
+    "word": "audience",
+    "type": "noun",
+    "meaning": "khán giả, thính giả",
+    "example": "The audience applauded.",
+    "translation": "Khán giả đã vỗ tay."
+  },
+  {
+    "word": "relatively",
+    "type": "adv",
+    "meaning": "tương đối",
+    "example": "The instructions are relatively simple.",
+    "translation": "Hướng dẫn tương đối đơn giản."
+  },
+  {
+    "word": "inclement",
+    "type": "adj",
+    "meaning": "khắc nghiệt, xấu (thời tiết)",
+    "example": "The flight was canceled due to inclement weather.",
+    "translation": "Chuyến bay bị hủy do thời tiết xấu."
+  },
+  {
+    "word": "component",
+    "type": "noun",
+    "meaning": "linh kiện, thành phần",
+    "example": "One component needs replacement.",
+    "translation": "Một linh kiện cần được thay."
+  },
+  {
+    "word": "besides",
+    "type": "adv",
+    "meaning": "ngoài ra, bên cạnh đó",
+    "example": "Besides, we already have enough staff.",
+    "translation": "Ngoài ra, chúng ta đã có đủ nhân viên."
+  },
+  {
+    "word": "initially",
+    "type": "adv",
+    "meaning": "ban đầu, lúc đầu",
+    "example": "The shop initially opened only on weekdays.",
+    "translation": "Ban đầu cửa hàng chỉ mở vào các ngày trong tuần."
+  },
+  {
+    "word": "notice",
+    "type": "verb",
+    "meaning": "nhận ra, chú ý",
+    "example": "Did you notice the new sign?",
+    "translation": "Bạn có thấy biển mới không?"
+  },
+  {
+    "word": "impact",
+    "type": "noun",
+    "meaning": "tác động, ảnh hưởng",
+    "example": "The change had a positive impact.",
+    "translation": "Thay đổi có tác động tích cực."
+  },
+  {
+    "word": "evidence",
+    "type": "noun",
+    "meaning": "bằng chứng",
+    "example": "We found evidence of damage.",
+    "translation": "Chúng tôi tìm thấy bằng chứng hư hỏng."
+  },
+  {
+    "word": "finding",
+    "type": "noun",
+    "meaning": "phát hiện, kết quả nghiên cứu",
+    "example": "The report highlights one key finding.",
+    "translation": "Báo cáo nêu bật một phát hiện chính."
+  },
+  {
+    "word": "unknown",
+    "type": "adj",
+    "meaning": "chưa rõ, không được biết đến",
+    "example": "The cause remains unknown.",
+    "translation": "Nguyên nhân vẫn chưa rõ."
+  },
+  {
+    "word": "admiration",
+    "type": "noun",
+    "meaning": "sự ngưỡng mộ",
+    "example": "Her work earned everyone's admiration.",
+    "translation": "Công việc của cô khiến mọi người ngưỡng mộ."
+  },
+  {
+    "word": "warning",
+    "type": "noun",
+    "meaning": "lời cảnh báo",
+    "example": "Read the safety warning on the label.",
+    "translation": "Hãy đọc cảnh báo an toàn trên nhãn."
+  },
+  {
+    "word": "administrative",
+    "type": "adj",
+    "meaning": "thuộc hành chính",
+    "example": "He handles administrative tasks.",
+    "translation": "Anh ấy phụ trách việc hành chính."
+  },
+  {
+    "word": "innovative",
+    "type": "adj",
+    "meaning": "đổi mới, sáng tạo",
+    "example": "This is an innovative design.",
+    "translation": "Đây là một thiết kế sáng tạo."
+  },
+  {
+    "word": "resemble",
+    "type": "verb",
+    "meaning": "giống, tương tự",
+    "example": "The new offices resemble the old ones.",
+    "translation": "Văn phòng mới trông giống văn phòng cũ."
+  },
+  {
+    "word": "apprenticeship",
+    "type": "noun",
+    "meaning": "chương trình học nghề",
+    "example": "She completed an apprenticeship.",
+    "translation": "Cô ấy đã hoàn thành chương trình học nghề."
+  },
+  {
+    "word": "depict",
+    "type": "verb",
+    "meaning": "mô tả, khắc họa",
+    "example": "The photos depict life in the city.",
+    "translation": "Ảnh khắc họa cuộc sống trong thành phố."
+  },
+  {
+    "word": "dedicate",
+    "type": "verb",
+    "meaning": "dành trọn, cống hiến",
+    "example": "We will dedicate more time to training.",
+    "translation": "Chúng ta sẽ dành nhiều thời gian hơn cho đào tạo."
+  },
+  {
+    "word": "extremely",
+    "type": "adv",
+    "meaning": "cực kỳ, vô cùng",
+    "example": "The report was extremely helpful.",
+    "translation": "Báo cáo cực kỳ hữu ích."
+  },
+  {
+    "word": "up to date",
+    "type": "phrase",
+    "meaning": "được cập nhật, mới nhất",
+    "example": "Keep your contact details up to date.",
+    "translation": "Hãy cập nhật thông tin liên hệ."
+  },
+  {
+    "word": "automate",
+    "type": "verb",
+    "meaning": "tự động hóa",
+    "example": "We plan to automate the ordering process.",
+    "translation": "Chúng tôi dự định tự động hóa quy trình đặt hàng."
+  },
+  {
+    "word": "support",
+    "type": "verb",
+    "meaning": "hỗ trợ, ủng hộ",
+    "example": "Our team will support your project.",
+    "translation": "Nhóm chúng tôi sẽ hỗ trợ dự án của bạn."
+  },
+  {
+    "word": "annually",
+    "type": "adv",
+    "meaning": "hằng năm",
+    "example": "We review the policy annually.",
+    "translation": "Chúng tôi rà soát chính sách hằng năm."
+  },
+  {
+    "word": "impressive",
+    "type": "adj",
+    "meaning": "ấn tượng",
+    "example": "The presentation was impressive.",
+    "translation": "Bài thuyết trình rất ấn tượng."
+  },
+  {
+    "word": "require",
+    "type": "verb",
+    "meaning": "yêu cầu, đòi hỏi",
+    "example": "Some jobs require a license.",
+    "translation": "Một số công việc đòi hỏi giấy phép."
+  },
+  {
+    "word": "at least",
+    "type": "phrase",
+    "meaning": "ít nhất",
+    "example": "Allow at least an hour for the tour.",
+    "translation": "Hãy dành ít nhất một giờ cho chuyến tham quan."
+  },
+  {
+    "word": "shipment",
+    "type": "noun",
+    "meaning": "lô hàng, việc vận chuyển",
+    "example": "The shipment arrived on time.",
+    "translation": "Lô hàng tới đúng giờ."
+  },
+  {
+    "word": "numerous",
+    "type": "adj",
+    "meaning": "nhiều, đông đảo",
+    "example": "We received numerous requests.",
+    "translation": "Chúng tôi đã nhận được nhiều yêu cầu."
+  },
+  {
+    "word": "rest",
+    "type": "noun",
+    "meaning": "phần còn lại, sự nghỉ ngơi",
+    "example": "The rest of the team arrived later.",
+    "translation": "Những người còn lại trong nhóm đến sau."
+  },
+  {
+    "word": "follow-up",
+    "type": "noun",
+    "meaning": "bước tiếp theo, việc theo dõi",
+    "example": "We scheduled a follow-up for next week.",
+    "translation": "Chúng tôi đã lên lịch trao đổi tiếp vào tuần tới."
+  },
+  {
+    "word": "multitask",
+    "type": "verb",
+    "meaning": "làm nhiều việc cùng lúc",
+    "example": "This job requires you to multitask.",
+    "translation": "Công việc đòi hỏi bạn làm nhiều việc cùng lúc."
+  },
+  {
+    "word": "take advantage of",
+    "type": "phrase",
+    "meaning": "tận dụng",
+    "example": "Take advantage of the discount.",
+    "translation": "Hãy tận dụng ưu đãi giảm giá."
+  },
+  {
+    "word": "deal",
+    "type": "noun",
+    "meaning": "thỏa thuận, giao dịch",
+    "example": "We signed a deal with the supplier.",
+    "translation": "Chúng tôi ký thỏa thuận với nhà cung cấp."
+  },
+  {
+    "word": "tune in",
+    "type": "phrase",
+    "meaning": "đón xem, đón nghe",
+    "example": "Tune in at six for the news.",
+    "translation": "Hãy đón xem bản tin lúc sáu giờ."
+  },
+  {
+    "word": "announce",
+    "type": "verb",
+    "meaning": "thông báo, công bố",
+    "example": "We will announce the results tomorrow.",
+    "translation": "Chúng tôi sẽ công bố kết quả ngày mai."
+  },
+  {
+    "word": "capacity",
+    "type": "noun",
+    "meaning": "sức chứa, công suất",
+    "example": "Check the room capacity before booking.",
+    "translation": "Hãy kiểm tra sức chứa phòng trước khi đặt."
+  },
+  {
+    "word": "transit",
+    "type": "noun",
+    "meaning": "sự quá cảnh, vận chuyển",
+    "example": "The shipment is still in transit.",
+    "translation": "Lô hàng vẫn đang được vận chuyển."
+  },
+  {
+    "word": "metro",
+    "type": "noun",
+    "meaning": "tàu điện ngầm",
+    "example": "Take the metro to the city center.",
+    "translation": "Hãy đi tàu điện ngầm vào trung tâm."
+  },
+  {
+    "word": "coverage",
+    "type": "noun",
+    "meaning": "phạm vi bảo hiểm, độ bao phủ",
+    "example": "Check your insurance coverage.",
+    "translation": "Hãy kiểm tra phạm vi bảo hiểm của bạn."
+  },
+  {
+    "word": "notify",
+    "type": "verb",
+    "meaning": "thông báo cho",
+    "example": "Please notify us of any changes.",
+    "translation": "Vui lòng thông báo cho chúng tôi về mọi thay đổi."
+  },
+  {
+    "word": "respond to",
+    "type": "phrase",
+    "meaning": "phản hồi, đáp lại",
+    "example": "Please respond to the email today.",
+    "translation": "Vui lòng trả lời email hôm nay."
+  },
+  {
+    "word": "remarkable",
+    "type": "adj",
+    "meaning": "đáng chú ý, phi thường",
+    "example": "We made remarkable progress.",
+    "translation": "Chúng ta đã đạt tiến bộ đáng kể."
+  },
+  {
+    "word": "state",
+    "type": "verb",
+    "meaning": "nêu rõ, tuyên bố",
+    "example": "Please state your name clearly.",
+    "translation": "Vui lòng nêu rõ tên của bạn."
+  },
+  {
+    "word": "reliable",
+    "type": "adj",
+    "meaning": "đáng tin cậy",
+    "example": "This is a reliable machine.",
+    "translation": "Đây là một chiếc máy đáng tin cậy."
+  },
+  {
+    "word": "administration",
+    "type": "noun",
+    "meaning": "sự quản lý, hành chính",
+    "example": "She works in school administration.",
+    "translation": "Cô ấy làm công tác hành chính trường học."
+  },
+  {
+    "word": "out of service",
+    "type": "phrase",
+    "meaning": "ngưng hoạt động",
+    "example": "The elevator is out of service.",
+    "translation": "Thang máy đang ngưng hoạt động."
+  },
+  {
+    "word": "experienced",
+    "type": "adj",
+    "meaning": "có kinh nghiệm",
+    "example": "We need an experienced driver.",
+    "translation": "Chúng ta cần một tài xế có kinh nghiệm."
+  },
+  {
+    "word": "auction",
+    "type": "noun",
+    "meaning": "cuộc đấu giá",
+    "example": "They sold the painting at an auction.",
+    "translation": "Họ bán bức tranh tại một cuộc đấu giá."
+  },
+  {
+    "word": "comfort",
+    "type": "noun",
+    "meaning": "sự thoải mái, an ủi",
+    "example": "These seats provide extra comfort.",
+    "translation": "Những ghế này mang lại sự thoải mái hơn."
+  },
+  {
+    "word": "moderate",
+    "type": "adj",
+    "meaning": "vừa phải, ôn hòa",
+    "example": "Keep the room at a moderate temperature.",
+    "translation": "Hãy giữ phòng ở nhiệt độ vừa phải."
+  },
+  {
+    "word": "beneficial",
+    "type": "adj",
+    "meaning": "có lợi, có ích",
+    "example": "The change was beneficial to staff.",
+    "translation": "Thay đổi có lợi cho nhân viên."
+  },
+  {
+    "word": "uncertain",
+    "type": "adj",
+    "meaning": "không chắc chắn",
+    "example": "The delivery date is still uncertain.",
+    "translation": "Ngày giao hàng vẫn chưa chắc chắn."
+  },
+  {
+    "word": "external",
+    "type": "adj",
+    "meaning": "bên ngoài, đối ngoại",
+    "example": "We hired an external consultant.",
+    "translation": "Chúng tôi thuê chuyên gia tư vấn từ bên ngoài."
+  },
+  {
+    "word": "in rows",
+    "type": "phrase",
+    "meaning": "thành từng hàng",
+    "example": "The chairs are arranged in rows.",
+    "translation": "Ghế được xếp thành từng hàng."
+  },
+  {
+    "word": "enclose",
+    "type": "verb",
+    "meaning": "đính kèm, bao quanh",
+    "example": "Please enclose your receipt.",
+    "translation": "Vui lòng gửi kèm biên lai."
+  },
+  {
+    "word": "free trial",
+    "type": "noun",
+    "meaning": "bản dùng thử miễn phí",
+    "example": "Sign up for a free trial.",
+    "translation": "Hãy đăng ký dùng thử miễn phí."
+  },
+  {
+    "word": "public transportation",
+    "type": "noun",
+    "meaning": "giao thông công cộng",
+    "example": "Most staff use public transportation.",
+    "translation": "Phần lớn nhân viên đi phương tiện công cộng."
+  },
+  {
+    "word": "expect",
+    "type": "verb",
+    "meaning": "kỳ vọng, dự kiến",
+    "example": "We expect delivery on Friday.",
+    "translation": "Chúng tôi dự kiến giao hàng thứ Sáu."
+  },
+  {
+    "word": "conflict",
+    "type": "noun",
+    "meaning": "sự xung đột, trùng lịch",
+    "example": "I have a schedule conflict.",
+    "translation": "Lịch của tôi bị trùng."
+  },
+  {
+    "word": "properly",
+    "type": "adv",
+    "meaning": "đúng cách",
+    "example": "Close the lid properly.",
+    "translation": "Hãy đóng nắp đúng cách."
+  },
+  {
+    "word": "relieved",
+    "type": "adj",
+    "meaning": "nhẹ nhõm, an tâm",
+    "example": "We felt relieved after the inspection.",
+    "translation": "Chúng tôi thấy nhẹ nhõm sau buổi kiểm tra."
+  },
+  {
+    "word": "fund-raiser",
+    "type": "noun",
+    "meaning": "sự kiện gây quỹ",
+    "example": "The school held a fund-raiser.",
+    "translation": "Trường đã tổ chức một sự kiện gây quỹ."
+  },
+  {
+    "word": "assume",
+    "type": "verb",
+    "meaning": "giả định, cho rằng",
+    "example": "Do not assume the price includes tax.",
+    "translation": "Đừng cho rằng giá đã bao gồm thuế."
+  },
+  {
+    "word": "scope",
+    "type": "noun",
+    "meaning": "phạm vi, quy mô",
+    "example": "We expanded the scope of the project.",
+    "translation": "Chúng tôi đã mở rộng phạm vi dự án."
+  },
+  {
+    "word": "propose",
+    "type": "verb",
+    "meaning": "đề xuất",
+    "example": "I will propose a new schedule.",
+    "translation": "Tôi sẽ đề xuất một lịch mới."
+  },
+  {
+    "word": "hire",
+    "type": "verb",
+    "meaning": "tuyển dụng, thuê",
+    "example": "We plan to hire two assistants.",
+    "translation": "Chúng tôi định tuyển hai trợ lý."
+  },
+  {
+    "word": "compensate for",
+    "type": "phrase",
+    "meaning": "đền bù cho",
+    "example": "We will compensate for the delay.",
+    "translation": "Chúng tôi sẽ đền bù vì sự chậm trễ."
+  },
+  {
+    "word": "permission",
+    "type": "noun",
+    "meaning": "sự cho phép",
+    "example": "You need permission to enter.",
+    "translation": "Bạn cần được phép mới có thể vào."
+  },
+  {
+    "word": "lessen",
+    "type": "verb",
+    "meaning": "giảm bớt, làm giảm",
+    "example": "Better signs can lessen confusion.",
+    "translation": "Biển chỉ dẫn rõ hơn có thể giảm nhầm lẫn."
+  },
+  {
+    "word": "burden",
+    "type": "noun",
+    "meaning": "gánh nặng",
+    "example": "The software reduced our administrative burden.",
+    "translation": "Phần mềm giảm gánh nặng hành chính."
+  },
+  {
+    "word": "souvenir",
+    "type": "noun",
+    "meaning": "quà lưu niệm",
+    "example": "I bought a souvenir at the station.",
+    "translation": "Tôi mua quà lưu niệm ở ga."
+  },
+  {
+    "word": "substitute",
+    "type": "noun",
+    "meaning": "vật hoặc người thay thế",
+    "example": "We need a substitute for this ingredient.",
+    "translation": "Chúng ta cần nguyên liệu thay thế."
+  }
+];
+
+const test15Vocabulary = [
+  {
+    "word": "considerable",
+    "type": "adj",
+    "meaning": "đáng kể, lớn",
+    "example": "The repairs caused a considerable delay.",
+    "translation": "Việc sửa chữa gây chậm trễ đáng kể."
+  },
+  {
+    "word": "urge",
+    "type": "verb",
+    "meaning": "thúc giục, kêu gọi",
+    "example": "We urge everyone to register early.",
+    "translation": "Chúng tôi khuyến khích mọi người đăng ký sớm."
+  },
+  {
+    "word": "paycheck",
+    "type": "noun",
+    "meaning": "tiền lương, phiếu lương",
+    "example": "My paycheck arrives on Friday.",
+    "translation": "Tôi nhận lương vào thứ Sáu."
+  },
+  {
+    "word": "refer to",
+    "type": "phrase",
+    "meaning": "tham khảo, đề cập đến",
+    "example": "Please refer to the manual.",
+    "translation": "Vui lòng tham khảo sách hướng dẫn."
+  },
+  {
+    "word": "summarize",
+    "type": "verb",
+    "meaning": "tóm tắt",
+    "example": "Can you summarize the report?",
+    "translation": "Bạn có thể tóm tắt báo cáo không?"
+  },
+  {
+    "word": "reveal",
+    "type": "verb",
+    "meaning": "tiết lộ, bộc lộ",
+    "example": "The report will reveal the results.",
+    "translation": "Báo cáo sẽ công bố kết quả."
+  },
+  {
+    "word": "majority",
+    "type": "noun",
+    "meaning": "đa số, phần lớn",
+    "example": "The majority voted in favor.",
+    "translation": "Đa số bỏ phiếu tán thành."
+  },
+  {
+    "word": "central",
+    "type": "adj",
+    "meaning": "trung tâm, chủ yếu",
+    "example": "The hotel has a central location.",
+    "translation": "Khách sạn nằm ở trung tâm."
+  },
+  {
+    "word": "allocate",
+    "type": "verb",
+    "meaning": "phân bổ, chỉ định",
+    "example": "We must allocate funds for repairs.",
+    "translation": "Chúng ta phải phân bổ ngân sách sửa chữa."
+  },
+  {
+    "word": "generous",
+    "type": "adj",
+    "meaning": "hào phóng, rộng rãi",
+    "example": "She made a generous donation.",
+    "translation": "Cô ấy quyên góp rất hào phóng."
+  },
+  {
+    "word": "ideal",
+    "type": "adj",
+    "meaning": "lý tưởng",
+    "example": "This room is ideal for training.",
+    "translation": "Phòng này rất phù hợp để đào tạo."
+  },
+  {
+    "word": "tough",
+    "type": "adj",
+    "meaning": "khó khăn, gay go",
+    "example": "That was a tough decision.",
+    "translation": "Đó là một quyết định khó khăn."
+  },
+  {
+    "word": "ease",
+    "type": "verb",
+    "meaning": "làm dịu, giảm bớt",
+    "example": "The new route may ease traffic.",
+    "translation": "Tuyến mới có thể giảm lưu lượng xe."
+  },
+  {
+    "word": "congestion",
+    "type": "noun",
+    "meaning": "sự ùn tắc",
+    "example": "Road works caused congestion.",
+    "translation": "Thi công đường gây ùn tắc."
+  },
+  {
+    "word": "stress",
+    "type": "noun",
+    "meaning": "sự căng thẳng",
+    "example": "Short breaks can reduce stress.",
+    "translation": "Nghỉ ngắn có thể giảm căng thẳng."
+  },
+  {
+    "word": "retain",
+    "type": "verb",
+    "meaning": "giữ lại, duy trì",
+    "example": "Please retain the receipt.",
+    "translation": "Vui lòng giữ lại biên lai."
+  },
+  {
+    "word": "beforehand",
+    "type": "adv",
+    "meaning": "trước, từ trước",
+    "example": "Read the instructions beforehand.",
+    "translation": "Hãy đọc trước hướng dẫn."
+  },
+  {
+    "word": "enhance",
+    "type": "verb",
+    "meaning": "nâng cao, tăng cường",
+    "example": "Training will enhance staff skills.",
+    "translation": "Đào tạo giúp nâng cao kỹ năng nhân viên."
+  },
+  {
+    "word": "diligently",
+    "type": "adv",
+    "meaning": "chăm chỉ, cần mẫn",
+    "example": "She worked diligently on the report.",
+    "translation": "Cô ấy làm báo cáo rất chăm chỉ."
+  },
+  {
+    "word": "turnout",
+    "type": "noun",
+    "meaning": "số người tham dự, lượt khách",
+    "example": "The event had a large turnout.",
+    "translation": "Sự kiện có đông người tham dự."
+  },
+  {
+    "word": "participate",
+    "type": "verb",
+    "meaning": "tham gia",
+    "example": "All employees can participate.",
+    "translation": "Mọi nhân viên đều có thể tham gia."
+  },
+  {
+    "word": "reflect",
+    "type": "verb",
+    "meaning": "phản ánh, phản chiếu",
+    "example": "The figures reflect actual sales.",
+    "translation": "Số liệu phản ánh doanh số thực tế."
+  },
+  {
+    "word": "essential",
+    "type": "adj",
+    "meaning": "thiết yếu, quan trọng",
+    "example": "Safety equipment is essential.",
+    "translation": "Thiết bị an toàn là thiết yếu."
+  },
+  {
+    "word": "informative",
+    "type": "adj",
+    "meaning": "cung cấp nhiều thông tin, bổ ích",
+    "example": "The seminar was informative.",
+    "translation": "Buổi hội thảo rất bổ ích."
+  },
+  {
+    "word": "restricted",
+    "type": "adj",
+    "meaning": "bị giới hạn, hạn chế",
+    "example": "Access to this room is restricted.",
+    "translation": "Việc vào phòng này bị hạn chế."
+  },
+  {
+    "word": "overall",
+    "type": "adj",
+    "meaning": "tổng thể, chung",
+    "example": "Overall sales increased this year.",
+    "translation": "Tổng doanh số tăng trong năm nay."
+  },
+  {
+    "word": "eligible",
+    "type": "adj",
+    "meaning": "đủ điều kiện",
+    "example": "Are you eligible for the discount?",
+    "translation": "Bạn có đủ điều kiện giảm giá không?"
+  },
+  {
+    "word": "corporate",
+    "type": "adj",
+    "meaning": "thuộc doanh nghiệp",
+    "example": "Read the corporate policy.",
+    "translation": "Hãy đọc chính sách doanh nghiệp."
+  },
+  {
+    "word": "reduced",
+    "type": "adj",
+    "meaning": "được giảm, cắt giảm",
+    "example": "Tickets are available at a reduced price.",
+    "translation": "Vé được bán với giá đã giảm."
+  },
+  {
+    "word": "save",
+    "type": "verb",
+    "meaning": "tiết kiệm, cứu",
+    "example": "This change will save time.",
+    "translation": "Thay đổi này sẽ tiết kiệm thời gian."
+  },
+  {
+    "word": "endangered",
+    "type": "adj",
+    "meaning": "có nguy cơ tuyệt chủng",
+    "example": "The park protects endangered animals.",
+    "translation": "Công viên bảo vệ các loài có nguy cơ tuyệt chủng."
+  },
+  {
+    "word": "discovery",
+    "type": "noun",
+    "meaning": "sự phát hiện, khám phá",
+    "example": "The discovery surprised the team.",
+    "translation": "Phát hiện khiến nhóm bất ngờ."
+  },
+  {
+    "word": "controlled",
+    "type": "adj",
+    "meaning": "được kiểm soát",
+    "example": "Store the samples at a controlled temperature.",
+    "translation": "Hãy giữ mẫu ở nhiệt độ có kiểm soát."
+  },
+  {
+    "word": "amenities",
+    "type": "noun",
+    "meaning": "tiện nghi",
+    "example": "The hotel offers several amenities.",
+    "translation": "Khách sạn có nhiều tiện nghi."
+  },
+  {
+    "word": "enterprise",
+    "type": "noun",
+    "meaning": "doanh nghiệp",
+    "example": "It began as a small enterprise.",
+    "translation": "Doanh nghiệp khởi đầu với quy mô nhỏ."
+  },
+  {
+    "word": "average",
+    "type": "adj",
+    "meaning": "trung bình",
+    "example": "The average wait is ten minutes.",
+    "translation": "Thời gian chờ trung bình là mười phút."
+  },
+  {
+    "word": "consecutive",
+    "type": "adj",
+    "meaning": "liên tiếp",
+    "example": "We worked for three consecutive days.",
+    "translation": "Chúng tôi làm việc ba ngày liên tiếp."
+  },
+  {
+    "word": "scenic",
+    "type": "adj",
+    "meaning": "có cảnh đẹp",
+    "example": "We took a scenic route.",
+    "translation": "Chúng tôi đi theo tuyến đường có cảnh đẹp."
+  },
+  {
+    "word": "evaluate",
+    "type": "verb",
+    "meaning": "đánh giá",
+    "example": "We will evaluate each proposal.",
+    "translation": "Chúng tôi sẽ đánh giá từng đề xuất."
+  },
+  {
+    "word": "ambitious",
+    "type": "adj",
+    "meaning": "tham vọng",
+    "example": "The team set an ambitious goal.",
+    "translation": "Nhóm đặt một mục tiêu đầy tham vọng."
+  },
+  {
+    "word": "solicit",
+    "type": "verb",
+    "meaning": "kêu gọi, xin ý kiến",
+    "example": "We will solicit feedback from customers.",
+    "translation": "Chúng tôi sẽ xin ý kiến khách hàng."
+  },
+  {
+    "word": "solution",
+    "type": "noun",
+    "meaning": "giải pháp",
+    "example": "We need a practical solution.",
+    "translation": "Chúng ta cần một giải pháp thiết thực."
+  },
+  {
+    "word": "outline",
+    "type": "noun",
+    "meaning": "dàn ý, bản phác thảo",
+    "example": "Please send an outline of the plan.",
+    "translation": "Vui lòng gửi dàn ý kế hoạch."
+  },
+  {
+    "word": "unlimited",
+    "type": "adj",
+    "meaning": "không giới hạn",
+    "example": "Members get unlimited access.",
+    "translation": "Thành viên được truy cập không giới hạn."
+  },
+  {
+    "word": "authorization",
+    "type": "noun",
+    "meaning": "sự cấp phép, ủy quyền",
+    "example": "You need written authorization.",
+    "translation": "Bạn cần giấy ủy quyền."
+  },
+  {
+    "word": "streamline",
+    "type": "verb",
+    "meaning": "tinh gọn, đơn giản hóa",
+    "example": "We aim to streamline the approval process.",
+    "translation": "Chúng tôi muốn đơn giản hóa quy trình phê duyệt."
+  },
+  {
+    "word": "element",
+    "type": "noun",
+    "meaning": "yếu tố, thành phần",
+    "example": "Cost is an important element of the plan.",
+    "translation": "Chi phí là một yếu tố quan trọng của kế hoạch."
+  },
+  {
+    "word": "following",
+    "type": "adj",
+    "meaning": "tiếp theo, sau đây",
+    "example": "Read the following instructions.",
+    "translation": "Hãy đọc các hướng dẫn sau đây."
+  },
+  {
+    "word": "accordingly",
+    "type": "adv",
+    "meaning": "theo đó, phù hợp với điều đó",
+    "example": "The date has changed, so plan accordingly.",
+    "translation": "Ngày đã đổi, nên hãy điều chỉnh kế hoạch cho phù hợp."
+  },
+  {
+    "word": "selection",
+    "type": "noun",
+    "meaning": "sự lựa chọn, danh mục lựa chọn",
+    "example": "The shop offers a wide selection of teas.",
+    "translation": "Cửa hàng có nhiều loại trà để lựa chọn."
+  },
+  {
+    "word": "real estate",
+    "type": "noun",
+    "meaning": "bất động sản",
+    "example": "She works in real estate.",
+    "translation": "Cô ấy làm việc trong lĩnh vực bất động sản."
+  },
+  {
+    "word": "neighborhood",
+    "type": "noun",
+    "meaning": "khu phố, khu vực lân cận",
+    "example": "The neighborhood has two bus stops.",
+    "translation": "Khu phố có hai trạm xe buýt."
+  },
+  {
+    "word": "at no charge",
+    "type": "phrase",
+    "meaning": "miễn phí",
+    "example": "We deliver at no charge.",
+    "translation": "Chúng tôi giao hàng miễn phí."
+  },
+  {
+    "word": "on time",
+    "type": "phrase",
+    "meaning": "đúng giờ",
+    "example": "The train arrived on time.",
+    "translation": "Tàu đã đến đúng giờ."
+  },
+  {
+    "word": "serve",
+    "type": "verb",
+    "meaning": "phục vụ, đáp ứng",
+    "example": "We serve breakfast until ten.",
+    "translation": "Chúng tôi phục vụ bữa sáng đến mười giờ."
+  },
+  {
+    "word": "celebration",
+    "type": "noun",
+    "meaning": "lễ kỷ niệm, sự ăn mừng",
+    "example": "We planned a small celebration.",
+    "translation": "Chúng tôi lên kế hoạch cho một buổi ăn mừng nhỏ."
+  },
+  {
+    "word": "generation",
+    "type": "noun",
+    "meaning": "thế hệ",
+    "example": "This is the next generation of our software.",
+    "translation": "Đây là thế hệ tiếp theo của phần mềm."
+  },
+  {
+    "word": "on-site",
+    "type": "adj",
+    "meaning": "tại chỗ, tại hiện trường",
+    "example": "We offer on-site training.",
+    "translation": "Chúng tôi cung cấp đào tạo tại chỗ."
+  },
+  {
+    "word": "diagnose",
+    "type": "verb",
+    "meaning": "chẩn đoán, xác định nguyên nhân",
+    "example": "A technician can diagnose the fault.",
+    "translation": "Kỹ thuật viên có thể xác định nguyên nhân sự cố."
+  },
+  {
+    "word": "charming",
+    "type": "adj",
+    "meaning": "duyên dáng, cuốn hút",
+    "example": "They stayed at a charming hotel.",
+    "translation": "Họ ở tại một khách sạn rất có duyên."
+  },
+  {
+    "word": "maximum",
+    "type": "adj",
+    "meaning": "tối đa",
+    "example": "The maximum stay is five nights.",
+    "translation": "Thời gian lưu trú tối đa là năm đêm."
+  },
+  {
+    "word": "outing",
+    "type": "noun",
+    "meaning": "chuyến đi chơi, dã ngoại",
+    "example": "We arranged a staff outing.",
+    "translation": "Chúng tôi đã tổ chức một chuyến đi chơi cho nhân viên."
+  },
+  {
+    "word": "recovery",
+    "type": "noun",
+    "meaning": "sự hồi phục",
+    "example": "The city reported an economic recovery.",
+    "translation": "Thành phố báo cáo nền kinh tế đang phục hồi."
+  },
+  {
+    "word": "possess",
+    "type": "verb",
+    "meaning": "sở hữu, nắm giữ",
+    "example": "Applicants must possess a valid license.",
+    "translation": "Ứng viên phải có giấy phép hợp lệ."
+  },
+  {
+    "word": "criteria",
+    "type": "noun",
+    "meaning": "tiêu chí, tiêu chuẩn",
+    "example": "Read the selection criteria carefully.",
+    "translation": "Hãy đọc kỹ các tiêu chí tuyển chọn."
+  },
+  {
+    "word": "enthusiastic",
+    "type": "adj",
+    "meaning": "nhiệt tình, hào hứng",
+    "example": "Employees were enthusiastic about the plan.",
+    "translation": "Nhân viên rất hào hứng với kế hoạch."
+  },
+  {
+    "word": "apparel",
+    "type": "noun",
+    "meaning": "trang phục, quần áo",
+    "example": "The shop sells sports apparel.",
+    "translation": "Cửa hàng bán trang phục thể thao."
+  },
+  {
+    "word": "description",
+    "type": "noun",
+    "meaning": "sự mô tả, bản mô tả",
+    "example": "Read the job description first.",
+    "translation": "Hãy đọc bản mô tả công việc trước."
+  },
+  {
+    "word": "fare",
+    "type": "noun",
+    "meaning": "tiền xe, giá vé",
+    "example": "The bus fare is two dollars.",
+    "translation": "Giá vé xe buýt là hai đô la."
+  },
+  {
+    "word": "commuter",
+    "type": "noun",
+    "meaning": "người đi lại đi làm hằng ngày",
+    "example": "A commuter asked about the new train schedule.",
+    "translation": "Một người đi làm hằng ngày hỏi về lịch tàu mới."
+  },
+  {
+    "word": "exception",
+    "type": "noun",
+    "meaning": "ngoại lệ",
+    "example": "There is one exception to the rule.",
+    "translation": "Quy định này có một ngoại lệ."
+  },
+  {
+    "word": "security",
+    "type": "noun",
+    "meaning": "an ninh, bảo mật",
+    "example": "The building has strict security.",
+    "translation": "Tòa nhà có hệ thống an ninh nghiêm ngặt."
+  },
+  {
+    "word": "earnings",
+    "type": "noun",
+    "meaning": "thu nhập, lợi nhuận",
+    "example": "The company's earnings rose this year.",
+    "translation": "Lợi nhuận của công ty tăng trong năm nay."
+  },
+  {
+    "word": "thoroughly",
+    "type": "adv",
+    "meaning": "kỹ lưỡng, triệt để",
+    "example": "Check the report thoroughly.",
+    "translation": "Hãy kiểm tra báo cáo thật kỹ."
+  },
+  {
+    "word": "dedicated",
+    "type": "adj",
+    "meaning": "tận tụy, chuyên dụng",
+    "example": "We have a dedicated support team.",
+    "translation": "Chúng tôi có đội ngũ hỗ trợ tận tụy."
+  },
+  {
+    "word": "consequently",
+    "type": "adv",
+    "meaning": "do đó, kết quả là",
+    "example": "The server failed; consequently, work stopped.",
+    "translation": "Máy chủ gặp sự cố, do đó công việc phải dừng lại."
+  },
+  {
+    "word": "attentive",
+    "type": "adj",
+    "meaning": "chu đáo, ân cần",
+    "example": "The hotel staff were attentive.",
+    "translation": "Nhân viên khách sạn rất chu đáo."
+  },
+  {
+    "word": "preferred",
+    "type": "adj",
+    "meaning": "được ưu tiên, được ưa thích",
+    "example": "Email is our preferred contact method.",
+    "translation": "Email là cách liên hệ chúng tôi ưu tiên."
+  },
+  {
+    "word": "competitive",
+    "type": "adj",
+    "meaning": "có tính cạnh tranh",
+    "example": "The company offers competitive prices.",
+    "translation": "Công ty đưa ra mức giá cạnh tranh."
+  },
+  {
+    "word": "credit",
+    "type": "noun",
+    "meaning": "tín dụng",
+    "example": "The store offers credit to business customers.",
+    "translation": "Cửa hàng cấp tín dụng cho khách doanh nghiệp."
+  }
+];
+
+const test16Vocabulary = [
+  {
+    "word": "misplace",
+    "type": "verb",
+    "meaning": "để lẫn, làm thất lạc",
+    "example": "Do not misplace your access card.",
+    "translation": "Đừng để thất lạc thẻ ra vào."
+  },
+  {
+    "word": "complex",
+    "type": "noun",
+    "meaning": "khu phức hợp",
+    "example": "The office is in a shopping complex.",
+    "translation": "Văn phòng nằm trong một khu mua sắm phức hợp."
+  },
+  {
+    "word": "oversee",
+    "type": "verb",
+    "meaning": "giám sát, quản lý",
+    "example": "She will oversee the repairs.",
+    "translation": "Cô ấy sẽ giám sát việc sửa chữa."
+  },
+  {
+    "word": "occupancy",
+    "type": "noun",
+    "meaning": "tỷ lệ lấp đầy",
+    "example": "Hotel occupancy increased this month.",
+    "translation": "Tỷ lệ lấp đầy của khách sạn tăng trong tháng này."
+  },
+  {
+    "word": "correctly",
+    "type": "adv",
+    "meaning": "một cách chính xác",
+    "example": "Enter your name correctly.",
+    "translation": "Hãy nhập tên của bạn cho chính xác."
+  },
+  {
+    "word": "eagerly",
+    "type": "adv",
+    "meaning": "một cách háo hức",
+    "example": "The team eagerly awaited the results.",
+    "translation": "Cả nhóm háo hức chờ kết quả."
+  },
+  {
+    "word": "supplemental",
+    "type": "adj",
+    "meaning": "bổ sung, phụ thêm",
+    "example": "The course includes supplemental materials.",
+    "translation": "Khóa học có tài liệu bổ sung."
+  },
+  {
+    "word": "distinctive",
+    "type": "adj",
+    "meaning": "đặc trưng, khác biệt",
+    "example": "The package has a distinctive design.",
+    "translation": "Bao bì có thiết kế đặc trưng."
+  },
+  {
+    "word": "closely",
+    "type": "adv",
+    "meaning": "chặt chẽ, kỹ lưỡng",
+    "example": "We monitor sales closely.",
+    "translation": "Chúng tôi theo dõi doanh số sát sao."
+  },
+  {
+    "word": "instead",
+    "type": "adv",
+    "meaning": "thay vào đó",
+    "example": "The printer failed, so we used another one instead.",
+    "translation": "Máy in hỏng nên chúng tôi dùng một máy khác."
+  },
+  {
+    "word": "nevertheless",
+    "type": "adv",
+    "meaning": "tuy nhiên, dù vậy",
+    "example": "It rained; nevertheless, the event continued.",
+    "translation": "Trời mưa, dù vậy sự kiện vẫn tiếp tục."
+  },
+  {
+    "word": "creative",
+    "type": "adj",
+    "meaning": "sáng tạo",
+    "example": "She proposed a creative solution.",
+    "translation": "Cô ấy đề xuất một giải pháp sáng tạo."
+  },
+  {
+    "word": "meanwhile",
+    "type": "adv",
+    "meaning": "trong lúc đó",
+    "example": "We prepared the room. Meanwhile, guests waited outside.",
+    "translation": "Chúng tôi chuẩn bị phòng. Trong lúc đó, khách đợi bên ngoài."
+  },
+  {
+    "word": "transition",
+    "type": "noun",
+    "meaning": "sự chuyển đổi, chuyển tiếp",
+    "example": "The transition to the new system was smooth.",
+    "translation": "Việc chuyển sang hệ thống mới diễn ra suôn sẻ."
+  },
+  {
+    "word": "region",
+    "type": "noun",
+    "meaning": "khu vực, vùng",
+    "example": "We deliver throughout the region.",
+    "translation": "Chúng tôi giao hàng khắp khu vực."
+  },
+  {
+    "word": "quantity",
+    "type": "noun",
+    "meaning": "số lượng",
+    "example": "Please confirm the quantity you need.",
+    "translation": "Vui lòng xác nhận số lượng bạn cần."
+  },
+  {
+    "word": "theme",
+    "type": "noun",
+    "meaning": "chủ đề, đề tài",
+    "example": "The theme of the conference is innovation.",
+    "translation": "Chủ đề hội nghị là đổi mới."
+  },
+  {
+    "word": "interest",
+    "type": "noun",
+    "meaning": "sự quan tâm, sở thích, tiền lãi",
+    "example": "Thank you for your interest in the position.",
+    "translation": "Cảm ơn bạn đã quan tâm đến vị trí này."
+  },
+  {
+    "word": "surrounding",
+    "type": "adj",
+    "meaning": "xung quanh, lân cận",
+    "example": "We serve the city and surrounding areas.",
+    "translation": "Chúng tôi phục vụ thành phố và vùng lân cận."
+  },
+  {
+    "word": "existing",
+    "type": "adj",
+    "meaning": "hiện có, hiện hành",
+    "example": "Existing customers can renew online.",
+    "translation": "Khách hàng hiện tại có thể gia hạn trực tuyến."
+  },
+  {
+    "word": "enthusiast",
+    "type": "noun",
+    "meaning": "người đam mê",
+    "example": "An aviation enthusiast visited the museum.",
+    "translation": "Một người đam mê hàng không đã đến thăm bảo tàng."
+  },
+  {
+    "word": "intentionally",
+    "type": "adv",
+    "meaning": "cố tình, có chủ ý",
+    "example": "The gate was intentionally left open.",
+    "translation": "Cổng được cố ý để mở."
+  },
+  {
+    "word": "alternatively",
+    "type": "adv",
+    "meaning": "hoặc, nếu chọn cách khác",
+    "example": "Alternatively, you can pay online.",
+    "translation": "Hoặc bạn có thể thanh toán trực tuyến."
+  },
+  {
+    "word": "distribution",
+    "type": "noun",
+    "meaning": "sự phân phối, phân phát",
+    "example": "The company manages regional distribution.",
+    "translation": "Công ty quản lý việc phân phối trong khu vực."
+  },
+  {
+    "word": "establish",
+    "type": "verb",
+    "meaning": "thành lập, thiết lập",
+    "example": "The firm plans to establish a branch.",
+    "translation": "Công ty dự định thành lập một chi nhánh."
+  },
+  {
+    "word": "track",
+    "type": "verb",
+    "meaning": "theo dõi, theo vết",
+    "example": "Use this number to track your parcel.",
+    "translation": "Dùng số này để theo dõi bưu kiện."
+  },
+  {
+    "word": "connect",
+    "type": "verb",
+    "meaning": "kết nối",
+    "example": "Connect the cable to the monitor.",
+    "translation": "Hãy nối dây cáp với màn hình."
+  },
+  {
+    "word": "widespread",
+    "type": "adj",
+    "meaning": "lan rộng, phổ biến",
+    "example": "The outage caused widespread disruption.",
+    "translation": "Sự cố mất điện gây gián đoạn trên diện rộng."
+  },
+  {
+    "word": "discourage",
+    "type": "verb",
+    "meaning": "làm nản lòng, ngăn cản",
+    "example": "The fee may discourage late registration.",
+    "translation": "Phí có thể khiến mọi người ngại đăng ký muộn."
+  },
+  {
+    "word": "range",
+    "type": "noun",
+    "meaning": "phạm vi, nhiều loại",
+    "example": "The store offers a range of products.",
+    "translation": "Cửa hàng cung cấp nhiều loại sản phẩm."
+  },
+  {
+    "word": "incentive",
+    "type": "noun",
+    "meaning": "ưu đãi, phần thưởng khích lệ",
+    "example": "The bonus is an incentive for staff.",
+    "translation": "Tiền thưởng là khoản khích lệ nhân viên."
+  },
+  {
+    "word": "treat",
+    "type": "verb",
+    "meaning": "đối xử, giải quyết",
+    "example": "We treat all applicants fairly.",
+    "translation": "Chúng tôi đối xử công bằng với mọi ứng viên."
+  },
+  {
+    "word": "steady",
+    "type": "adj",
+    "meaning": "ổn định, đều đặn",
+    "example": "There has been steady growth in sales.",
+    "translation": "Doanh số đã tăng đều đặn."
+  },
+  {
+    "word": "generally",
+    "type": "adv",
+    "meaning": "nhìn chung, thông thường",
+    "example": "The station is generally quiet at night.",
+    "translation": "Nhà ga thường yên tĩnh vào ban đêm."
+  },
+  {
+    "word": "questionnaire",
+    "type": "noun",
+    "meaning": "bảng câu hỏi khảo sát",
+    "example": "Please complete the questionnaire.",
+    "translation": "Vui lòng điền bảng câu hỏi khảo sát."
+  },
+  {
+    "word": "revision",
+    "type": "noun",
+    "meaning": "sự sửa đổi, bản chỉnh sửa",
+    "example": "This is the final revision of the report.",
+    "translation": "Đây là bản chỉnh sửa cuối cùng của báo cáo."
+  }
+];
+
+const vocabularyDecks = { test1: test1Vocabulary, test2: test2Vocabulary, test3: test3Vocabulary, test4: test4Vocabulary, test5: test5Vocabulary, test6: test6Vocabulary, test7: test7Vocabulary, test8: test8Vocabulary, test9: test9Vocabulary, test10: test10Vocabulary, test11: test11Vocabulary, test12: test12Vocabulary, test13: test13Vocabulary, test14: test14Vocabulary, test15: test15Vocabulary, test16: test16Vocabulary };
