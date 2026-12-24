@@ -459,7 +459,7 @@ function Vocabulary({ start, deck, change }: DeckProps & Props) {
                 }
               >
                 <Sparkles />
-                {tr("Hỏi Milo")}
+                {tr("Hỏi AI")}
               </button>
             </div>
             <div className="row controls">
@@ -708,7 +708,7 @@ function Grammar({ start }: Props) {
               }
             >
               <Sparkles />
-              {tr("Hỏi Milo")}
+              {tr("Hỏi AI")}
             </button>
           </div>
           <details className="chapter-menu">
@@ -819,7 +819,7 @@ function App() {
                     );
                     setPage(i === 1);
                     showOverview(i === 2);
-                    window.scrollTo(0, 0);
+                    document.querySelector(".app")?.scrollTo(0, 0);
                   }
                 }}
               >
@@ -852,14 +852,6 @@ function App() {
             >
               {dark ? <Sun /> : <Moon />}
             </button>
-            <button
-              aria-label={tr("Trợ lý Milo")}
-              className="assistant"
-              onClick={() => ask("")}
-            >
-              <Sparkles />
-              <span>Milo</span>
-            </button>
           </div>
         </div>
       </nav>
@@ -878,7 +870,7 @@ function App() {
               resume={() => {
                 history.pushState({}, "", "index.html");
                 showOverview(false);
-                window.scrollTo(0, 0);
+                document.querySelector(".app")?.scrollTo(0, 0);
                 setPage(false);
               }}
             />
@@ -890,6 +882,15 @@ function App() {
         )}
       </main>
       {round && <Quiz round={round} close={() => start(undefined)} />}
+      <button
+        aria-label={tr("Trợ lý AI")}
+        className="assistant primary"
+        aria-haspopup="dialog"
+        onClick={() => ask("")}
+      >
+        <Sparkles />
+        <span>{tr("Trợ lý AI")}</span>
+      </button>
       <Tutor />
     </div>
   );

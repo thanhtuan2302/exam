@@ -56,7 +56,7 @@ body {
   margin: auto;
 }
 main {
-  padding-bottom: 54px;
+  padding-bottom: 24px;
 }
 nav {
   background: var(--paper);
@@ -583,9 +583,6 @@ a {
   .tools {
     gap: 4px;
   }
-  .assistant {
-    padding: 9px;
-  }
   .controls span {
     display: none;
   }
@@ -644,9 +641,6 @@ a {
   }
 }
 @media (max-width: 365px) {
-  .assistant span {
-    display: none;
-  }
   .controls button {
     padding: 9px;
   }
@@ -683,7 +677,7 @@ a {
   background: var(--paper);
   color: var(--ink);
 }
-.tools button[aria-label]:not(.assistant) {
+.tools button[aria-label] {
   padding: 9px;
   border-color: transparent;
 }
@@ -724,9 +718,6 @@ a {
     padding: 4px;
     max-width: 108px;
   }
-  .tools .assistant span {
-    display: none;
-  }
   .tools {
     gap: 1px;
   }
@@ -754,7 +745,7 @@ a {
   .tools .language {
     max-width: 108px;
   }
-  .tools button[aria-label]:not(.assistant) {
+  .tools button[aria-label] {
     padding: 5px;
   }
 }
@@ -1299,5 +1290,35 @@ article blockquote > span:first-child {
 @media (max-width: 355px) {
   .brand img {
     display: none;
+  }
+}
+
+button.assistant {
+  position: fixed;
+  z-index: 4;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: calc(9px + env(safe-area-inset-bottom));
+  padding: 13px 20px;
+  border-radius: 30px;
+  box-shadow: 0 5px 16px #122c5733;
+}
+body:has([role="dialog"]) .assistant {
+  visibility: hidden;
+}
+.app {
+  height: 100dvh;
+  overflow: auto;
+  scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+.app main {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+@media (max-width: 680px) {
+  button.assistant {
+    right: max(12px, env(safe-area-inset-right));
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    padding: 10px 14px;
+    font-size: 13px;
+    gap: 7px;
   }
 }

@@ -1,4 +1,4 @@
-﻿import { testLearning } from "./learning-test.mjs";
+import { testLearning } from "./learning-test.mjs";
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { preview } from "vite";
@@ -45,7 +45,7 @@ try {
   assert.equal(await page.locator(".face .sub").innerText(), "Thẻ 1/80");
   await page.keyboard.press("Escape");
   await page.locator(".reset-filter").click();
-  await click("Trợ lý Milo");
+  await click("Trợ lý AI");
   await page.route(
     "**/api/chat",
     async (route) => {
@@ -63,7 +63,7 @@ try {
   await click("Chọn nghĩa");
   await page.locator(".option").first().press("1");
   await page.locator(".option.good svg").waitFor();
-  await click("Hỏi Milo");
+  await click("Hỏi AI");
   await page.route("**/api/chat", (route) =>
     route.fulfill({ contentType: "text/plain", body: "Mock response" }),
   );
@@ -94,7 +94,7 @@ try {
       ),
     );
   }
-  await click("Trợ lý Milo");
+  await click("Trợ lý AI");
   await page.getByPlaceholder("Hỏi về tiếng Anh…").waitFor();
   await page.keyboard.press("Escape");
   for (const [lang, label] of [
@@ -150,7 +150,7 @@ try {
     await page.keyboard.press("Escape");
     const alternate = lang === "en" ? "ja" : "en";
     await page.locator(".language").selectOption(alternate);
-    await page.locator(".tools .assistant").click();
+    await page.locator(".assistant").click();
     assert(
       (await page.locator(".history .user").innerText()).includes(
         alternate === "ja" ? "詳しく説明して" : "Explain in detail",

@@ -1,4 +1,4 @@
-﻿import { finish, recordAnswer } from "./learning";
+import { finish, recordAnswer } from "./learning";
 import { useText, type Phrase } from "./i18n";
 import { useState, useEffect, useRef } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
@@ -174,7 +174,7 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
                         )
                       }
                     >
-                      <Sparkles /> {tr("Hỏi Milo")}
+                      <Sparkles /> {tr("Hỏi AI")}
                     </button>
                     <button
                       ref={advance}

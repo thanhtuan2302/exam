@@ -1,4 +1,4 @@
-﻿import { grammarChapters } from "./grammar-data";
+import { grammarChapters } from "./grammar-data";
 import { create } from "zustand";
 export type Lang = "vi" | "en" | "ja";
 const phrases = {
@@ -134,7 +134,7 @@ const phrases = {
   "Nghe ví dụ": { en: "Play example", ja: "例文を聞く" },
   "Ẩn bản dịch": { en: "Hide translation", ja: "訳を隠す" },
   "Hiện bản dịch": { en: "Show translation", ja: "訳を見る" },
-  "Hỏi Milo": { en: "Ask Milo", ja: "Miloに質問" },
+  "Hỏi AI": { en: "Ask AI", ja: "AIに質問" },
   "Từ trước": { en: "Previous", ja: "前へ" },
   "Từ sau": { en: "Next", ja: "次へ" },
   "Kiểm tra từ vựng": { en: "Vocabulary quiz", ja: "単語テスト" },
@@ -161,7 +161,7 @@ const phrases = {
   "Kiểm tra tổng hợp": { en: "Mixed quiz", ja: "総合テスト" },
   "Chủ điểm": { en: "Topics", ja: "学習項目" },
   "Kiểm tra chương": { en: "Chapter quiz", ja: "章末テスト" },
-  "Trợ lý Milo": { en: "Milo Assistant", ja: "アシスタント Milo" },
+  "Trợ lý AI": { en: "AI Assistant", ja: "AIアシスタント" },
   Đóng: { en: "Close", ja: "閉じる" },
   Câu: { en: "Question", ja: "問題" },
   Đúng: { en: "Correct", ja: "正解数" },
@@ -184,19 +184,19 @@ const phrases = {
     en: "Your messages and relevant lesson content are sent to the AI service.",
     ja: "メッセージと関連する学習内容はAIサービスに送信されます。",
   },
-  "Đang trả lời…": { en: "Milo is typing…", ja: "回答中…" },
+  "Đang trả lời…": { en: "AI is typing…", ja: "回答中…" },
   "Giải thích chi tiết": { en: "Explain in detail", ja: "詳しく説明して" },
   "Cho thêm ví dụ": { en: "Give more examples", ja: "例をもっと見せて" },
   "Hỏi về tiếng Anh…": { en: "Ask about English…", ja: "英語について質問…" },
   Gửi: { en: "Send", ja: "送信" },
   "Bài học": { en: "Lesson", ja: "レッスン" },
-  "Milo đã đạt giới hạn lượt hỏi. Hãy thử lại sau.": {
+  "Trợ lý AI đã đạt giới hạn lượt hỏi. Hãy thử lại sau.": {
     en: "Message limit reached. Try again later.",
     ja: "利用上限に達しました。後でもう一度お試しください。",
   },
-  "Máy chủ chưa cấu hình Milo.": {
-    en: "Milo is not set up on the server.",
-    ja: "Miloの設定が完了していません。",
+  "Máy chủ chưa cấu hình trợ lý AI.": {
+    en: "The AI assistant is not set up on the server.",
+    ja: "AIアシスタントの設定が完了していません。",
   },
   "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.": {
     en: "No server response. Please try again.",

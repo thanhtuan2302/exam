@@ -1,4 +1,4 @@
-﻿import { useText, type Phrase } from "./i18n";
+import { useText, type Phrase } from "./i18n";
 import { useEffect, useState, useRef } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Sparkles, X, Send, Trash2, Square } from "lucide-react";
@@ -93,9 +93,9 @@ export function Tutor() {
       const status = (e as { status?: number }).status;
       report(
         status === 429
-          ? "Milo đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
+          ? "Trợ lý AI đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
           : status === 503
-            ? "Máy chủ chưa cấu hình Milo."
+            ? "Máy chủ chưa cấu hình trợ lý AI."
             : "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.",
       );
       update(messages);
@@ -126,7 +126,7 @@ export function Tutor() {
           <div className="row">
             <Dialog.Title className="flex items-center gap-2">
               <Sparkles />
-              {tr("Trợ lý Milo")}
+              {tr("Trợ lý AI")}
             </Dialog.Title>
             <div className="flex gap-1">
               <button aria-label={tr("Xóa trò chuyện")} onClick={clear}>

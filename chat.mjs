@@ -1,4 +1,4 @@
-﻿import express from "express";
+import express from "express";
 import { GoogleGenAI, ThinkingLevel } from "@google/genai";
 import { existsSync } from "node:fs";
 import { once } from "node:events";
@@ -77,7 +77,7 @@ export function createChat() {
           thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL },
           maxOutputTokens: 768,
           systemInstruction:
-            "Bạn là Milo, gia sư tiếng Anh của TOEIC Master. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng " +
+            "Bạn là Trợ lý AI, gia sư tiếng Anh của TOEIC Master. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng " +
             replyLanguage +
             " kèm ví dụ tiếng Anh. Dùng văn bản thuần.",
         },
