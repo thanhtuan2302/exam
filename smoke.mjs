@@ -20,21 +20,9 @@ try {
   await click("Chọn nghĩa");
   await page.locator(".option").first().click();
   await click("Hỏi AI");
-  await page.route("https://generativelanguage.googleapis.com/**", (route) =>
-    route.fulfill({
-      contentType: "text/event-stream",
-      body:
-        "data: " +
-        JSON.stringify({
-          candidates: [
-            { content: { role: "model", parts: [{ text: "Mock response" }] } },
-          ],
-        }) +
-        "\n\n",
-    }),
+  await page.route("**/api/chat", (route) =>
+    route.fulfill({ contentType: "text/plain", body: "Mock response" }),
   );
-  await page.getByPlaceholder("Gemini API Key").fill("test-dummy");
-  await click("Dùng key");
   await click("Giải thích chi tiết");
   await page.getByText("Mock response").waitFor();
   await click("Đóng trợ lý");
@@ -55,7 +43,7 @@ try {
     );
   }
   await click("Trợ lý AI");
-  await page.getByPlaceholder("Gemini API Key").waitFor();
+  await page.getByPlaceholder("Hỏi về tiếng Anh…").waitFor();
   console.log("OK");
 } finally {
   await browser.close();

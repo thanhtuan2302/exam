@@ -1,28 +1,19 @@
 ﻿import { useEffect, useState, useRef } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Sparkles, X, Send, Settings, Trash2 } from "lucide-react";
+import { Sparkles, X, Send, Trash2 } from "lucide-react";
 import { useTutor } from "./store";
 type Message = { role: "user" | "model"; text: string; topic?: string };
 export function Tutor() {
   const { open, topic, close } = useTutor();
-  const localKey = import.meta.env.DEV
-    ? import.meta.env.VITE_GEMINI_API_KEY
-    : "";
-  const [key, setKey] = useState<string>(localKey || ""),
-    [draft, edit] = useState(""),
-    [settings, configure] = useState(false),
-    [messages, update] = useState<Message[]>([]),
+  const [messages, update] = useState<Message[]>([]),
     [input, type] = useState(""),
     [busy, setBusy] = useState(false),
     [error, report] = useState("");
   const controller = useRef<AbortController | null>(null),
     end = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (open && key) void import("@google/genai").catch(() => {});
-  }, [open, key]);
-  useEffect(() => {
     if (open) end.current?.scrollIntoView();
-  }, [messages, open, settings]);
+  }, [messages, open]);
   function clear() {
     controller.current?.abort();
     controller.current = null;
@@ -32,7 +23,7 @@ export function Tutor() {
     type("");
   }
   async function send(text: string) {
-    if (!text.trim() || busy || !key) return;
+    if (!text.trim() || busy) return;
     const request = new AbortController();
     controller.current = request;
     const next: Message[] = [
@@ -45,27 +36,30 @@ export function Tutor() {
     update(next);
     const timer = setTimeout(() => request.abort(), 90000);
     try {
-      const { GoogleGenAI, ThinkingLevel } = await import("@google/genai");
-      const ai = new GoogleGenAI({ apiKey: key });
-      const stream = await ai.models.generateContentStream({
-        model: "gemini-3.1-flash-lite",
-        config: {
-          thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL },
-          abortSignal: request.signal,
-          systemInstruction:
-            "Bạn là gia sư TOEIC. Giải thích ngắn gọn bằng tiếng Việt kèm ví dụ tiếng Anh. Dùng văn bản thuần.",
-        },
-        contents: next.slice(-11).map((m) => ({
-          role: m.role,
-          parts: [
-            { text: (m.topic ? "Bài học: " + m.topic + "\n" : "") + m.text },
-          ],
-        })),
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: request.signal,
+        body: JSON.stringify({
+          messages: next.slice(-11).map((m) => ({
+            role: m.role,
+            text: (
+              (m.topic ? "Bài học: " + m.topic.slice(0, 650) + "\n" : "") +
+              m.text
+            ).slice(0, m.role === "user" ? 2200 : 3500),
+          })),
+        }),
       });
+      if (!response.ok || !response.body) throw { status: response.status };
+      const reader = response.body
+        .pipeThrough(new TextDecoderStream())
+        .getReader();
       let reply = "";
-      for await (const chunk of stream) {
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
         if (controller.current !== request) return;
-        reply += chunk.text ?? "";
+        reply += value;
         update([...next, { role: "model", text: reply }]);
       }
       if (!reply) throw new Error();
@@ -75,9 +69,9 @@ export function Tutor() {
       report(
         status === 429
           ? "Đã đạt giới hạn Gemini. Hãy thử lại sau."
-          : status === 400 || status === 403
-            ? "Hãy kiểm tra API key và quyền truy cập Gemini."
-            : "Không nhận được phản hồi. Kiểm tra mạng và API key rồi thử lại.",
+          : status === 503
+            ? "Máy chủ chưa cấu hình Gemini."
+            : "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.",
       );
       update(messages);
       type(text);
@@ -95,8 +89,6 @@ export function Tutor() {
       onOpenChange={(v) => {
         if (!v) {
           close();
-          edit("");
-          configure(false);
         }
       }}
     >
@@ -112,131 +104,63 @@ export function Tutor() {
               Trợ lý Gemini
             </Dialog.Title>
             <div className="flex gap-1">
-              {key && (
-                <>
-                  <button aria-label="Xóa trò chuyện" onClick={clear}>
-                    <Trash2 />
-                  </button>
-                  <button
-                    aria-label="Cài đặt AI"
-                    onClick={() => configure(!settings)}
-                  >
-                    <Settings />
-                  </button>
-                </>
-              )}
+              <button aria-label="Xóa trò chuyện" onClick={clear}>
+                <Trash2 />
+              </button>
               <Dialog.Close aria-label="Đóng trợ lý">
                 <X />
               </Dialog.Close>
             </div>
           </div>
-          {!key || settings ? (
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (draft.trim()) {
-                  clear();
-                  setKey(draft.trim());
-                  edit("");
-                  configure(false);
-                }
-              }}
-            >
+          {topic && <div className="context">{topic}</div>}
+          <div className="history" aria-live="polite">
+            {!messages.length && (
               <p>
-                Nhập key cá nhân từ{" "}
-                <a
-                  href="https://aistudio.google.com/apikey"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Google AI Studio
-                </a>
-                . Key nhập tại đây chỉ dùng đến khi tải lại trang. Người có
-                quyền truy cập trình duyệt có thể xem key.
+                Bạn muốn luyện gì hôm nay? Tin nhắn và bài học liên quan sẽ được
+                gửi đến Gemini.
               </p>
-              {localKey && (
-                <p>
-                  Khi tải lại trang, ứng dụng sẽ dùng khóa trong
-                  .env.development.local. Để xóa hẳn, hãy xóa khóa trong tệp đó.
-                </p>
-              )}
-              <p>
-                Khi bạn gửi câu hỏi, Gemini nhận nội dung bài kèm theo và các
-                tin nhắn gần đây. API có thể phát sinh phí.
-              </p>
-              <input
-                aria-label="Gemini API Key"
-                type="password"
-                placeholder="Gemini API Key"
-                autoComplete="off"
-                value={draft}
-                onChange={(e) => edit(e.target.value)}
-              />
-              <div className="row mt-3">
-                <button className="primary" disabled={!draft.trim()}>
-                  Dùng key
-                </button>
-                {key && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      clear();
-                      setKey("");
-                      edit("");
-                    }}
-                  >
-                    Xóa key
-                  </button>
-                )}
+            )}
+            {messages.map((m, i) => (
+              <div key={i} className={m.role}>
+                {m.topic && <small>{m.topic}</small>}
+                {m.text}
               </div>
-            </form>
-          ) : (
-            <>
-              {topic && <div className="context">{topic}</div>}
-              <div className="history" aria-live="polite">
-                {!messages.length && <p>Bạn muốn luyện gì hôm nay?</p>}
-                {messages.map((m, i) => (
-                  <div key={i} className={m.role}>
-                    {m.topic && <small>{m.topic}</small>}
-                    {m.text}
-                  </div>
-                ))}
-                {busy && <p>Đang trả lời…</p>}
-                <div ref={end} />
-              </div>
-              {error && <p role="alert">{error}</p>}
-              {topic && !busy && (
-                <div className="flex gap-2 flex-wrap">
-                  {["Giải thích chi tiết", "Cho thêm ví dụ"].map((t) => (
-                    <button key={t} onClick={() => send(t)}>
-                      {t}
-                    </button>
-                  ))}
-                </div>
-              )}
-              <form
-                className="flex gap-2"
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  send(input);
-                }}
-              >
-                <input
-                  placeholder="Hỏi về tiếng Anh…"
-                  value={input}
-                  disabled={busy}
-                  onChange={(e) => type(e.target.value)}
-                />
-                <button
-                  aria-label="Gửi"
-                  className="primary"
-                  disabled={busy || !input.trim()}
-                >
-                  <Send />
+            ))}
+            {busy && <p>Đang trả lời…</p>}
+            <div ref={end} />
+          </div>
+          {error && <p role="alert">{error}</p>}
+          {topic && !busy && (
+            <div className="flex gap-2 flex-wrap">
+              {["Giải thích chi tiết", "Cho thêm ví dụ"].map((t) => (
+                <button key={t} onClick={() => send(t)}>
+                  {t}
                 </button>
-              </form>
-            </>
+              ))}
+            </div>
           )}
+          <form
+            className="flex gap-2"
+            onSubmit={(e) => {
+              e.preventDefault();
+              send(input);
+            }}
+          >
+            <input
+              maxLength={1500}
+              placeholder="Hỏi về tiếng Anh…"
+              value={input}
+              disabled={busy}
+              onChange={(e) => type(e.target.value)}
+            />
+            <button
+              aria-label="Gửi"
+              className="primary"
+              disabled={busy || !input.trim()}
+            >
+              <Send />
+            </button>
+          </form>
         </Dialog.Content>
       </Dialog.Portal>
     </Dialog.Root>

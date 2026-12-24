@@ -1,10 +1,20 @@
-﻿import { defineConfig } from "vite";
+﻿import { createChat } from "./chat.mjs";
+import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwind from "@tailwindcss/vite";
 import { cpSync } from "node:fs";
 export default defineConfig({
   base: "./",
   plugins: [
+    {
+      name: "local-chat",
+      configureServer(server) {
+        server.middlewares.use(createChat());
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use(createChat());
+      },
+    },
     react(),
     tailwind(),
     {
