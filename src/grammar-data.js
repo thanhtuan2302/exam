@@ -241,3 +241,4 @@ const grammarPracticeQuestions = [
   grammarQuestion("conditionals-comparisons", "The second draft is as detailed ___ the first one.",
     ["as", "than", "from", "of"], 0, "So sánh bằng dùng as + tính từ hoặc trạng từ + as."),
 ];
+export { grammarChapters, grammarPdfQuestions, grammarPracticeQuestions };

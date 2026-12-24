@@ -9659,3 +9659,4 @@ const test16Vocabulary = [
 ];
 
 const vocabularyDecks = { test1: test1Vocabulary, test2: test2Vocabulary, test3: test3Vocabulary, test4: test4Vocabulary, test5: test5Vocabulary, test6: test6Vocabulary, test7: test7Vocabulary, test8: test8Vocabulary, test9: test9Vocabulary, test10: test10Vocabulary, test11: test11Vocabulary, test12: test12Vocabulary, test13: test13Vocabulary, test14: test14Vocabulary, test15: test15Vocabulary, test16: test16Vocabulary };
+export { vocabularyDecks };
