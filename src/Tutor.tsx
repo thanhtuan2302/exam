@@ -1,19 +1,41 @@
-﻿import { useEffect, useState, useRef } from "react";
+﻿import { useText, type Phrase } from "./i18n";
+import { useEffect, useState, useRef } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Sparkles, X, Send, Trash2 } from "lucide-react";
+import { Sparkles, X, Send, Trash2, Square } from "lucide-react";
 import { useTutor } from "./store";
-type Message = { role: "user" | "model"; text: string; topic?: string };
+type Suggestion =
+  | "Luyện phỏng vấn bằng tiếng Anh"
+  | "Đố mình một câu TOEIC"
+  | "Giải thích chi tiết"
+  | "Cho thêm ví dụ";
+type Message = {
+  role: "user" | "model";
+  text: string;
+  topic?: string;
+  suggestion?: Suggestion;
+};
 export function Tutor() {
+  const { lang, tr } = useText();
   const { open, topic, close } = useTutor();
   const [messages, update] = useState<Message[]>([]),
     [input, type] = useState(""),
     [busy, setBusy] = useState(false),
-    [error, report] = useState("");
+    [error, report] = useState<Phrase | "">("");
   const controller = useRef<AbortController | null>(null),
-    end = useRef<HTMLDivElement>(null);
+    end = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (open) end.current?.scrollIntoView();
   }, [messages, open]);
+  function cancel() {
+    controller.current?.abort();
+    controller.current = null;
+    setBusy(false);
+    const last = messages.at(-1);
+    if (last?.role === "user") {
+      update(messages.slice(0, -1));
+      if (!last.suggestion) type(last.text);
+    }
+  }
   function clear() {
     controller.current?.abort();
     controller.current = null;
@@ -22,13 +44,13 @@ export function Tutor() {
     report("");
     type("");
   }
-  async function send(text: string) {
+  async function send(text: string, suggestion?: Suggestion) {
     if (!text.trim() || busy) return;
     const request = new AbortController();
     controller.current = request;
     const next: Message[] = [
       ...messages,
-      { role: "user", text: text.trim(), topic },
+      { role: "user", text: text.trim(), topic, suggestion },
     ];
     setBusy(true);
     report("");
@@ -41,15 +63,18 @@ export function Tutor() {
         headers: { "Content-Type": "application/json" },
         signal: request.signal,
         body: JSON.stringify({
+          language: lang,
           messages: next.slice(-11).map((m) => ({
             role: m.role,
             text: (
-              (m.topic ? "Bài học: " + m.topic.slice(0, 650) + "\n" : "") +
-              m.text
+              (m.topic
+                ? tr("Bài học") + ": " + m.topic.slice(0, 650) + "\n"
+                : "") + m.text
             ).slice(0, m.role === "user" ? 2200 : 3500),
           })),
         }),
       });
+      if (controller.current !== request) return;
       if (!response.ok || !response.body) throw { status: response.status };
       const reader = response.body
         .pipeThrough(new TextDecoderStream())
@@ -68,13 +93,13 @@ export function Tutor() {
       const status = (e as { status?: number }).status;
       report(
         status === 429
-          ? "Đã đạt giới hạn Gemini. Hãy thử lại sau."
+          ? "Milo đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
           : status === 503
-            ? "Máy chủ chưa cấu hình Gemini."
+            ? "Máy chủ chưa cấu hình Milo."
             : "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.",
       );
       update(messages);
-      type(text);
+      if (!suggestion) type(text);
     } finally {
       clearTimeout(timer);
       if (controller.current === request) {
@@ -101,40 +126,53 @@ export function Tutor() {
           <div className="row">
             <Dialog.Title className="flex items-center gap-2">
               <Sparkles />
-              Trợ lý Gemini
+              {tr("Trợ lý Milo")}
             </Dialog.Title>
             <div className="flex gap-1">
-              <button aria-label="Xóa trò chuyện" onClick={clear}>
+              <button aria-label={tr("Xóa trò chuyện")} onClick={clear}>
                 <Trash2 />
               </button>
-              <Dialog.Close aria-label="Đóng trợ lý">
+              <Dialog.Close aria-label={tr("Đóng trợ lý")}>
                 <X />
               </Dialog.Close>
             </div>
           </div>
           {topic && <div className="context">{topic}</div>}
-          <div className="history" aria-live="polite">
+          <div
+            className={messages.length ? "history" : "history greeting"}
+            aria-live="polite"
+          >
             {!messages.length && (
-              <p>
-                Bạn muốn luyện gì hôm nay? Tin nhắn và bài học liên quan sẽ được
-                gửi đến Gemini.
-              </p>
+              <section>
+                <h3>{tr("Bạn muốn luyện gì hôm nay?")}</h3>
+                <p>
+                  {tr(
+                    "Tin nhắn và bài học liên quan sẽ được gửi đến dịch vụ AI.",
+                  )}
+                </p>
+              </section>
             )}
             {messages.map((m, i) => (
               <div key={i} className={m.role}>
                 {m.topic && <small>{m.topic}</small>}
-                {m.text}
+                {m.suggestion ? tr(m.suggestion) : m.text}
               </div>
             ))}
-            {busy && <p>Đang trả lời…</p>}
-            <div ref={end} />
+            {busy && <p>{tr("Đang trả lời…")}</p>}
+            <span ref={end} />
           </div>
-          {error && <p role="alert">{error}</p>}
-          {topic && !busy && (
+          {error && <p role="alert">{tr(error)}</p>}
+          {(topic || !messages.length) && !busy && (
             <div className="flex gap-2 flex-wrap">
-              {["Giải thích chi tiết", "Cho thêm ví dụ"].map((t) => (
-                <button key={t} onClick={() => send(t)}>
-                  {t}
+              {(topic
+                ? (["Giải thích chi tiết", "Cho thêm ví dụ"] as const)
+                : ([
+                    "Luyện phỏng vấn bằng tiếng Anh",
+                    "Đố mình một câu TOEIC",
+                  ] as const)
+              ).map((t) => (
+                <button key={t} onClick={() => send(tr(t), t)}>
+                  {tr(t)}
                 </button>
               ))}
             </div>
@@ -146,20 +184,46 @@ export function Tutor() {
               send(input);
             }}
           >
-            <input
+            <textarea
+              rows={2}
+              onKeyDown={(e) => {
+                if (
+                  e.key === "Enter" &&
+                  !e.shiftKey &&
+                  !e.nativeEvent.isComposing
+                ) {
+                  e.preventDefault();
+                  send(input);
+                }
+              }}
+              aria-label={tr("Hỏi về tiếng Anh…")}
               maxLength={1500}
-              placeholder="Hỏi về tiếng Anh…"
+              placeholder={tr("Hỏi về tiếng Anh…")}
               value={input}
               disabled={busy}
               onChange={(e) => type(e.target.value)}
             />
-            <button
-              aria-label="Gửi"
-              className="primary"
-              disabled={busy || !input.trim()}
-            >
-              <Send />
-            </button>
+            {busy ? (
+              <button
+                type="button"
+                key="cancel"
+                onClick={(e) => {
+                  e.preventDefault();
+                  cancel();
+                }}
+                aria-label={tr("Dừng trả lời")}
+              >
+                <Square />
+              </button>
+            ) : (
+              <button
+                aria-label={tr("Gửi")}
+                className="primary"
+                disabled={busy || !input.trim()}
+              >
+                <Send />
+              </button>
+            )}
           </form>
         </Dialog.Content>
       </Dialog.Portal>

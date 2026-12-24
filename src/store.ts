@@ -1,4 +1,5 @@
-﻿import { create } from "zustand";
+﻿import type { Phrase } from "./i18n";
+import { create } from "zustand";
 export const useTutor = create<{
   topic: string;
   open: boolean;
@@ -16,6 +17,8 @@ export type Question = {
   answer: number;
   explanation: string;
   audio?: string;
+  wordId?: string;
+  mode?: "meaning" | "listening" | "cloze";
 };
 export type Round = { title: string; questions: Question[] };
 let player: HTMLAudioElement | undefined;
@@ -25,7 +28,7 @@ export function stop() {
 }
 export function play(
   word: string,
-  onError: (msg: string) => void,
+  onError: (msg: Phrase | "") => void,
   deck?: string,
 ) {
   stop();

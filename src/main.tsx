@@ -1,7 +1,29 @@
-﻿import { useEffect, useState } from "react";
+﻿import { mark, star, useLearning } from "./learning";
+import { lazy, Suspense, useRef } from "react";
+const Dashboard = lazy(() =>
+  import("./Dashboard").then((m) => ({ default: m.Dashboard })),
+);
+import {
+  useText,
+  type Phrase,
+  topicLabel,
+  quizPrompt,
+  ruleHeading,
+  wordType,
+} from "./i18n";
+import logo from "./logo.svg";
+import { Landscape } from "./Landscape";
+import * as Dialog from "@radix-ui/react-dialog";
+import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
-  GraduationCap,
+  Maximize2,
+  Minimize2,
+  ChevronDown,
+  ChevronUp,
+  Bookmark,
+  Heart,
+  LayoutDashboard,
   BookOpen,
   Layers,
   Check,
@@ -15,6 +37,11 @@ import {
   Languages,
   Moon,
   Sun,
+  ChartNoAxesColumn,
+  CircleCheck,
+  ChevronRight,
+  X,
+  Trophy,
 } from "lucide-react";
 import { motion, MotionConfig } from "motion/react";
 import {
@@ -63,31 +90,136 @@ function read(deck: string) {
     return new Set<string>();
   }
 }
+function preference(key: string) {
+  try {
+    return localStorage.getItem("toeic." + key);
+  } catch {
+    return null;
+  }
+}
+function remember(key: string, value: string) {
+  try {
+    localStorage.setItem("toeic." + key, value);
+  } catch {
+    /* Storage is optional. */
+  }
+}
+function initialDeck() {
+  const saved = preference("deck");
+  return saved && Object.hasOwn(decks, saved) ? saved : "test2";
+}
+type DeckProps = { deck: string; change: (d: string) => void };
+function StudyProgress({ deck, change }: DeckProps) {
+  const { tr } = useText();
+  const [open, setOpen] = useState(false);
+  const rows = open
+    ? Object.entries(decks).map(([id, items]) => ({
+        id,
+        total: items.length,
+        count: read(id).size,
+      }))
+    : [];
+  const total = rows.reduce((sum, row) => sum + row.total, 0);
+  const count = rows.reduce((sum, row) => sum + row.count, 0);
+  return (
+    <Dialog.Root open={open} onOpenChange={setOpen}>
+      <Dialog.Trigger className="overview" aria-label={tr("Tiến độ học")}>
+        <ChartNoAxesColumn />
+        <span>{tr("Tiến độ học")}</span>
+      </Dialog.Trigger>
+      <Dialog.Portal>
+        <Dialog.Overlay className="shade" />
+        <Dialog.Content className="modal panel progress-sheet">
+          <div className="row">
+            <Dialog.Title>{tr("Tiến độ học")}</Dialog.Title>
+            <Dialog.Close aria-label={tr("Đóng")}>
+              <X />
+            </Dialog.Close>
+          </div>
+          <Dialog.Description>
+            {tr("Đã thuộc")}{" "}
+            <strong>
+              {count} / {total}
+            </strong>{" "}
+            · {tr("Hoàn thành")}{" "}
+            {rows.filter((x) => x.count === x.total).length}/{rows.length}
+          </Dialog.Description>
+          <div className="deck-grid">
+            {rows.map(({ id, total, count }, i) => (
+              <Dialog.Close
+                key={id}
+                aria-current={deck === id}
+                onClick={() => change(id)}
+              >
+                <span>
+                  {tr("Bộ")} {i + 1}
+                </span>
+                <small>
+                  {count}/{total}
+                </small>
+                {count === total ? (
+                  <CircleCheck aria-label={tr("Hoàn thành")} />
+                ) : (
+                  <ChevronRight aria-hidden="true" />
+                )}
+                <progress aria-hidden="true" max={total} value={count} />
+              </Dialog.Close>
+            ))}
+          </div>
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
+  );
+}
 type Props = { start: (r: Round) => void };
-function Vocabulary({
-  start,
-  deck,
-  change,
-}: { deck: string; change: (d: string) => void } & Props) {
+function Vocabulary({ start, deck, change }: DeckProps & Props) {
+  const { lang, tr } = useText();
   const words = decks[deck],
     key = "vocaprep." + deck + ".learned";
   const [known, setKnown] = useState(() => read(deck)),
-    [index, go] = useState(0),
+    [index, go] = useState(() => {
+      const saved = preference("position." + deck);
+      return Math.max(
+        0,
+        words.findIndex((w) => w.word === saved),
+      );
+    }),
     [query, search] = useState(""),
     [filter, setFilter] = useState(0),
     [visible, reveal] = useState(false),
     [translated, translate] = useState(false),
-    [error, report] = useState("");
+    [error, report] = useState<Phrase | "">("");
   const entry = words[index],
     learned = known.has(entry.word);
+  const id = deck + ":" + index;
+  const stars = useLearning((s) => s.data.stars),
+    saved = stars.includes(id);
+  const [focus, setFocus] = useState(false);
+  const touch = useRef<{ x: number; y: number } | null>(null);
   const ask = useTutor((s) => s.ask);
+  useEffect(() => {
+    remember("deck", deck);
+    remember("position." + deck, entry.word);
+  }, [deck, entry.word]);
   const matches = words
     .map((item, i) => ({ ...item, i }))
     .filter(
       (x) =>
-        (!filter || known.has(x.word) === (filter === 1)) &&
+        (filter === 3
+          ? stars.includes(deck + ":" + x.i)
+          : !filter || known.has(x.word) === (filter === 1)) &&
         normalize(x.word + " " + x.meaning).includes(normalize(query)),
     );
+  const before = matches.filter((x) => x.i < index).at(-1)?.i;
+  const after = matches.find((x) => x.i > index)?.i;
+  function step(forward: boolean) {
+    const target = forward ? after : before;
+    if (target !== undefined) move(target);
+  }
+  function flip() {
+    reveal(!visible);
+    translate(false);
+  }
   function move(i: number) {
     if (i < 0 || i >= words.length) return;
     stop();
@@ -98,6 +230,13 @@ function Vocabulary({
   }
   useEffect(() => {
     function arrows(e: KeyboardEvent) {
+      if (!document.querySelector("[role=dialog]")) {
+        if (e.key === "Escape") setFocus(false);
+        if (e.code === "Space" && !e.repeat && e.target === document.body) {
+          e.preventDefault();
+          flip();
+        }
+      }
       if (
         document.querySelector("[role=dialog]") ||
         e.target instanceof HTMLInputElement ||
@@ -109,7 +248,7 @@ function Vocabulary({
         return;
       if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
         e.preventDefault();
-        move(index + (e.key === "ArrowLeft" ? -1 : 1));
+        step(e.key === "ArrowRight");
       }
     }
     window.addEventListener("keydown", arrows);
@@ -124,7 +263,7 @@ function Vocabulary({
         box.scrollTop = active.offsetTop;
     }
     return () => window.removeEventListener("keydown", arrows);
-  }, [index]);
+  }, [index, before, after, visible, filter, query]);
   useEffect(() => {
     const sync = () => setKnown(read(deck));
     window.addEventListener("storage", sync);
@@ -138,6 +277,7 @@ function Vocabulary({
     if (learned) next.delete(entry.word);
     else next.add(entry.word);
     setKnown(next);
+    mark(id, !learned);
     try {
       localStorage.setItem(key, JSON.stringify([...next]));
       pending.delete(key);
@@ -146,14 +286,16 @@ function Vocabulary({
       report("Tiến độ chỉ được lưu tạm trong trang này.");
     }
   }
-  function quiz(mode: string, title: string) {
+  function quiz(mode: "meaning" | "listening" | "cloze", title: string) {
     stop();
     const questions = shuffled(words)
       .map((x) => makeQuestion(x, words, mode))
       .filter((q) => q.prompt && q.options.length === 4)
       .map((q) => ({
-        prompt: mode === "meaning" ? q.prompt + " có nghĩa là gì?" : q.prompt,
+        prompt: quizPrompt(mode, q.prompt, lang),
         options: q.options,
+        mode,
+        wordId: deck + ":" + words.indexOf(q.entry),
         answer: q.options.indexOf(q.answer),
         audio: mode === "listening" ? q.entry.word : undefined,
         explanation:
@@ -164,41 +306,102 @@ function Vocabulary({
   }
   return (
     <>
-      <header className="row">
-        <h1>Từ vựng TOEIC</h1>
-        <select
-          aria-label="Bộ từ vựng"
-          value={deck}
-          onChange={(e) => change(e.target.value)}
-        >
-          {Object.keys(decks).map((d, i) => (
-            <option key={d} value={d}>
-              Test {i + 1}
-            </option>
-          ))}
-        </select>
+      <header className="row study-heading">
+        <h1>{tr("Từ vựng TOEIC")}</h1>
+        <div className="deck-tools">
+          <button
+            className="focus-trigger"
+            aria-pressed={focus}
+            aria-label={tr(focus ? "Thoát tập trung" : "Tập trung")}
+            onClick={() => setFocus(!focus)}
+          >
+            {focus ? <Minimize2 /> : <Maximize2 />}
+            <span>{tr(focus ? "Thoát tập trung" : "Tập trung")}</span>
+          </button>
+          <StudyProgress deck={deck} change={change} />
+          <select
+            aria-label={tr("Bộ từ vựng")}
+            value={deck}
+            onChange={(e) => change(e.target.value)}
+          >
+            {Object.keys(decks).map((d, i) => (
+              <option key={d} value={d}>
+                {tr("Bộ")} {i + 1}
+              </option>
+            ))}
+          </select>
+        </div>
       </header>
-      <div className="layout">
+      <div className={focus ? "layout focused" : "layout"}>
         <div>
           <section className="panel study">
             <div className="row sub">
               <span>
-                Đã thuộc{" "}
+                {tr("Đã thuộc")}{" "}
                 <b>
                   {known.size} / {words.length}
-                </b>{" "}
-                từ
+                </b>
               </span>
-              <b>{Math.round((100 * known.size) / words.length)}%</b>
+              <b className="completion">
+                {known.size === words.length && (
+                  <Trophy aria-label={tr("Hoàn thành")} />
+                )}
+                {Math.round((100 * known.size) / words.length)}%
+              </b>
             </div>
-            <progress max={words.length} value={known.size} />
-            <div className="face">
+            <progress
+              aria-label={tr("Tiến độ học")}
+              max={words.length}
+              value={known.size}
+            />
+            {(filter !== 0 || query) && (
+              <button
+                className="reset-filter"
+                onClick={() => {
+                  search("");
+                  setFilter(0);
+                }}
+              >
+                <X />
+                {tr("Bỏ lọc")} · {matches.length}/{words.length}
+              </button>
+            )}
+            <div
+              className="face"
+              onTouchStart={(e) => {
+                const t = e.touches[0];
+                touch.current =
+                  e.touches.length === 1 &&
+                  !(e.target as Element).closest("button")
+                    ? { x: t.clientX, y: t.clientY }
+                    : null;
+              }}
+              onTouchEnd={(e) => {
+                if (!touch.current) return;
+                const t = e.changedTouches[0],
+                  dx = t.clientX - touch.current.x,
+                  dy = t.clientY - touch.current.y;
+                touch.current = null;
+                if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy))
+                  step(dx < 0);
+              }}
+            >
+              <Landscape />
+              <button
+                className="save-word"
+                aria-pressed={saved}
+                aria-label={tr(saved ? "Bỏ yêu thích" : "Lưu từ")}
+                onClick={() => star(id)}
+              >
+                <Heart />
+              </button>
               <div className="row">
                 <span className="tag">
-                  {entry.type} {entry.level}
+                  {wordType(entry.type, lang)} {entry.level}
                 </span>
                 <span className="sub">
-                  {index + 1} / {words.length}
+                  <span className="card-label">{tr("Thẻ")}</span> {index + 1}/
+                  {words.length}
                 </span>
               </div>
               <motion.div
@@ -213,7 +416,7 @@ function Vocabulary({
                   </h2>
                   <button
                     className="sound"
-                    aria-label="Nghe phát âm"
+                    aria-label={tr("Nghe phát âm")}
                     onClick={() => play(entry.word, report)}
                   >
                     <Volume2 />
@@ -223,29 +426,27 @@ function Vocabulary({
                 <button
                   className="reveal"
                   aria-expanded={visible}
-                  onClick={() => {
-                    reveal(!visible);
-                    translate(false);
-                  }}
+                  onClick={flip}
                 >
-                  {visible ? "Ẩn nghĩa và ví dụ" : "Xem nghĩa và ví dụ"}
+                  {visible ? tr("Ẩn nghĩa và ví dụ") : tr("Xem nghĩa và ví dụ")}
+                  {visible ? <ChevronUp /> : <ChevronDown />}
                 </button>
                 {visible && (
                   <div className="answer">
-                    <h3>{entry.meaning}</h3>
-                    <p>{entry.example}</p>
+                    <h3 lang="vi">{entry.meaning}</h3>
+                    <p lang="en">{entry.example}</p>
                     <div className="flex justify-center flex-wrap gap-2">
                       <button onClick={() => play(entry.word, report, deck)}>
                         <Volume2 />
-                        Nghe ví dụ
+                        {tr("Nghe ví dụ")}
                       </button>
                       {entry.translation && (
                         <button onClick={() => translate(!translated)}>
-                          {translated ? "Ẩn" : "Hiện"} bản dịch
+                          {translated ? tr("Ẩn bản dịch") : tr("Hiện bản dịch")}
                         </button>
                       )}
                     </div>
-                    {translated && <p>{entry.translation}</p>}
+                    {translated && <p lang="vi">{entry.translation}</p>}
                   </div>
                 )}
               </motion.div>
@@ -258,17 +459,18 @@ function Vocabulary({
                 }
               >
                 <Sparkles />
-                Hỏi AI
+                {tr("Hỏi Milo")}
               </button>
             </div>
             <div className="row controls">
               <button
-                aria-label="Từ trước"
-                disabled={!index}
-                onClick={() => move(index - 1)}
+                aria-label={tr("Từ trước")}
+                aria-keyshortcuts="ArrowLeft"
+                disabled={before === undefined}
+                onClick={() => step(false)}
               >
                 <ArrowLeft />
-                <span>Từ trước</span>
+                <span>{tr("Từ trước")}</span>
               </button>
               <button
                 aria-pressed={learned}
@@ -276,21 +478,42 @@ function Vocabulary({
                 onClick={toggle}
               >
                 <Check />
-                Đã thuộc
+                {tr("Đã thuộc")}
               </button>
               <button
-                aria-label="Từ sau"
+                aria-label={tr("Từ sau")}
+                aria-keyshortcuts="ArrowRight"
                 className="primary"
-                disabled={index === words.length - 1}
-                onClick={() => move(index + 1)}
+                disabled={after === undefined}
+                onClick={() => step(true)}
               >
-                <span>Từ sau</span>
+                <span>{tr("Từ sau")}</span>
                 <ArrowRight />
               </button>
             </div>
-            {error && <p role="alert">{error}</p>}
+            {error && <p role="alert">{tr(error)}</p>}
+            {focus && (
+              <div className="key-guide">
+                <kbd>←</kbd>
+                <kbd>→</kbd>
+                {tr("Chuyển thẻ")}
+                <kbd>Space</kbd>
+                {tr("Hiện hoặc ẩn nghĩa")}
+                <kbd>Esc</kbd>
+                {tr("Thoát tập trung")}
+              </div>
+            )}
           </section>
-          <h3 className="mt-5 mb-3">Kiểm tra từ vựng</h3>
+          <div className="row practice">
+            <h3>{tr("Kiểm tra từ vựng")}</h3>
+            <button
+              className="jump"
+              onClick={() => document.getElementById("word-search")?.focus()}
+            >
+              <Search />
+              {tr("Tìm từ")}
+            </button>
+          </div>
           <div className="modes">
             {(
               [
@@ -299,25 +522,34 @@ function Vocabulary({
                 ["listening", "Nghe và chọn từ", Headphones],
               ] as const
             ).map(([mode, title, Icon]) => (
-              <button key={mode} onClick={() => quiz(mode, title)}>
+              <button key={mode} onClick={() => quiz(mode, tr(title))}>
                 <Icon />
-                {title}
+                {tr(title)}
               </button>
             ))}
           </div>
         </div>
         <aside className="panel">
           <div className="row">
-            <h3>Danh sách từ</h3>
+            <h3>{tr("Danh sách từ")}</h3>
             <span className="tag" role="status">
-              {matches.length} từ
+              {matches.length}
+              {lang === "vi"
+                ? " từ"
+                : lang === "ja"
+                  ? "語"
+                  : matches.length === 1
+                    ? " word"
+                    : " words"}
             </span>
           </div>
           <label className="search">
             <Search />
             <input
+              aria-label={tr("Tìm từ hoặc nghĩa")}
+              id="word-search"
               type="search"
-              placeholder="Tìm từ hoặc nghĩa…"
+              placeholder={tr("Tìm từ hoặc nghĩa…")}
               value={query}
               onChange={(e) => search(e.target.value)}
               onKeyDown={(e) => {
@@ -326,42 +558,55 @@ function Vocabulary({
             />
           </label>
           <div className="tabs">
-            {["Tất cả", "Đã thuộc", "Chưa thuộc"].map((x, i) => (
-              <button
-                key={i}
-                aria-pressed={filter === i}
-                onClick={() => setFilter(i)}
-              >
-                {x}
-              </button>
-            ))}
+            {(["Tất cả", "Đã thuộc", "Chưa thuộc", "Yêu thích"] as const).map(
+              (x, i) => (
+                <button
+                  key={i}
+                  aria-pressed={filter === i}
+                  aria-label={tr(x)}
+                  onClick={() => setFilter(i)}
+                >
+                  {i === 3 ? <Heart /> : tr(x)}
+                </button>
+              ),
+            )}
           </div>
           <div className="words" key={query + filter}>
             {matches.map((x) => (
               <button
                 className={index === x.i ? "active" : ""}
+                aria-current={index === x.i}
                 key={x.i}
                 onClick={() => {
                   move(x.i);
-                  if (innerWidth < 800)
+                  if (innerWidth <= 850)
                     document.querySelector(".study")?.scrollIntoView();
                 }}
               >
                 <small>{String(x.i + 1).padStart(2, "0")}</small>
-                {x.word}
+                <span lang="en">{x.word}</span>
+                {stars.includes(deck + ":" + x.i) && (
+                  <Heart className="starred" />
+                )}
                 {known.has(x.word) && <Check className="ml-auto" />}
               </button>
             ))}
             {!matches.length && (
               <>
-                <p>Không có từ phù hợp.</p>
+                <p>
+                  {tr(
+                    filter === 3 && !query
+                      ? "Nhấn biểu tượng tim trên thẻ để lưu từ."
+                      : "Không có từ phù hợp.",
+                  )}
+                </p>
                 <button
                   onClick={() => {
                     search("");
                     setFilter(0);
                   }}
                 >
-                  Xem tất cả từ
+                  {tr("Xem tất cả từ")}
                 </button>
               </>
             )}
@@ -372,147 +617,278 @@ function Vocabulary({
   );
 }
 function Grammar({ start }: Props) {
-  const [index, go] = useState(0),
+  const { lang, tr } = useText();
+  function chapterIndex() {
+    const target = location.hash.slice(1) || preference("chapter");
+    return Math.max(
+      0,
+      grammarChapters.findIndex((c) => c.id === target),
+    );
+  }
+  const [index, go] = useState(chapterIndex),
     chapter = grammarChapters[index],
     ask = useTutor((s) => s.ask);
+  function openChapter(i: number) {
+    if (index !== i) {
+      history.pushState({}, "", "#" + grammarChapters[i].id);
+      go(i);
+    }
+    document.querySelector<HTMLElement>("article")?.focus();
+    document.querySelector("article")?.scrollIntoView({ block: "start" });
+  }
+  useEffect(() => {
+    remember("chapter", chapter.id);
+    const back = () => go(chapterIndex());
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, [chapter.id]);
   const questions = grammarQuestions.filter((x) => x.chapter === chapter.id);
   return (
     <>
       <header className="row">
-        <h1>Ngữ pháp TOEIC</h1>
+        <h1>{tr("Ngữ pháp TOEIC")}</h1>
         <div className="flex gap-2 flex-wrap">
           <button
             onClick={() =>
-              start({ title: "Bài tập PDF", questions: grammarPdfQuestions })
+              start({
+                title: tr("Bài tập PDF"),
+                questions: grammarPdfQuestions,
+              })
             }
           >
-            Bài tập PDF
+            {tr("Bài tập PDF")}
           </button>
           <button
             className="primary"
             onClick={() =>
-              start({ title: "Kiểm tra tổng hợp", questions: grammarQuestions })
+              start({
+                title: tr("Kiểm tra tổng hợp"),
+                questions: grammarQuestions,
+              })
             }
           >
-            Kiểm tra tổng hợp
+            {tr("Kiểm tra tổng hợp")}
           </button>
         </div>
       </header>
       <div className="layout grammar">
         <aside className="panel">
-          <h3>Chủ điểm</h3>
+          <h3>{tr("Chủ điểm")}</h3>
           <div className="words">
             {grammarChapters.map((c, i) => (
               <button
                 className={index === i ? "active" : ""}
                 key={c.id}
+                aria-current={index === i ? "page" : undefined}
                 onClick={() => {
-                  go(i);
-                  document.querySelector("article")?.scrollIntoView();
+                  openChapter(i);
                 }}
               >
                 <small>{i + 1}</small>
-                {c.title}
+                {topicLabel(c, lang)}
               </button>
             ))}
           </div>
         </aside>
-        <article className="panel">
-          <h2>{chapter.title}</h2>
-          <p>{chapter.summary}</p>
+        <article className="panel" tabIndex={-1}>
+          <h2>{topicLabel(chapter, lang)}</h2>
+          <p lang="vi">{chapter.summary}</p>
           <div className="flex flex-wrap gap-2">
             <button
               className="primary"
-              onClick={() => start({ title: chapter.title, questions })}
+              onClick={() =>
+                start({ title: topicLabel(chapter, lang), questions })
+              }
             >
-              Kiểm tra chương · {questions.length} câu
+              {tr("Kiểm tra chương")} · {questions.length}
             </button>
             <button
-              onClick={() => ask(chapter.title + " • " + chapter.summary)}
+              onClick={() =>
+                ask(topicLabel(chapter, lang) + " • " + chapter.summary)
+              }
             >
               <Sparkles />
-              Hỏi AI
+              {tr("Hỏi Milo")}
             </button>
           </div>
-          {chapter.rules.map((r) => (
-            <section key={r.title}>
-              <h3>{r.title}</h3>
+          <details className="chapter-menu">
+            <summary>
+              <Bookmark />
+              {tr("Trong chương này")} · {chapter.rules.length}
+            </summary>
+            {chapter.rules.map((r, i) => (
+              <button
+                key={r.title}
+                onClick={() => document.getElementById("rule-" + i)?.focus()}
+              >
+                {ruleHeading(r.title, lang)}
+              </button>
+            ))}
+          </details>
+          {chapter.rules.map((r, i) => (
+            <section lang="vi" key={r.title}>
+              <h3 lang={lang} tabIndex={-1} id={"rule-" + i}>
+                {ruleHeading(r.title, lang)}
+              </h3>
               <strong>{r.pattern}</strong>
               <p>{r.explanation}</p>
               <blockquote>
-                {r.example}
+                <span lang="en">{r.example}</span>
                 <br />
                 <span className="sub">{r.translation}</span>
               </blockquote>
             </section>
           ))}
+          <div className="chapter-pager">
+            <button disabled={!index} onClick={() => openChapter(index - 1)}>
+              <ArrowLeft />
+              {tr("Chương trước")}
+            </button>
+            <button
+              disabled={index === grammarChapters.length - 1}
+              onClick={() => openChapter(index + 1)}
+            >
+              {tr("Chương sau")}
+              <ArrowRight />
+            </button>
+          </div>
         </article>
       </div>
     </>
   );
 }
 function App() {
+  const [overview, showOverview] = useState(location.hash === "#overview");
+  const unsaved = useLearning((s) => s.unsaved);
+  const { lang, tr, choose } = useText();
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title = "TOEIC Master · " + tr("Luyện thi TOEIC");
+  }, [lang]);
   const [grammar, setPage] = useState(
       location.pathname.endsWith("grammar.html"),
     ),
-    [deck, change] = useState("test2"),
+    [deck, change] = useState(initialDeck),
     [round, start] = useState<Round>(),
-    [dark, theme] = useState(false);
+    [dark, theme] = useState(() => preference("theme") === "dark");
+  useEffect(() => remember("theme", dark ? "dark" : "light"), [dark]);
   const ask = useTutor((s) => s.ask);
   useEffect(() => {
     const back = () => {
       start(undefined);
       useTutor.getState().close();
       setPage(location.pathname.endsWith("grammar.html"));
+      showOverview(location.hash === "#overview");
     };
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
   }, []);
   return (
     <div className={dark ? "app dark" : "app"}>
+      <a
+        href="#lesson"
+        className="skip"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById("lesson")?.focus();
+        }}
+      >
+        {tr("Đến bài học")}
+      </a>
       <nav>
         <div className="row wrap">
           <b className="brand">
-            <GraduationCap />
-            VocaPrep
+            <img src={logo} width="38" height="38" alt="" />
+            TOEIC Master
           </b>
           <div className="tabs">
-            {["Từ vựng", "Ngữ pháp"].map((t, i) => (
+            {(["Từ vựng", "Ngữ pháp", "Tổng quan"] as const).map((t, i) => (
               <button
                 key={t}
-                aria-pressed={grammar === !!i}
+                aria-pressed={(overview ? 2 : Number(grammar)) === i}
                 onClick={() => {
-                  if (grammar !== !!i) {
+                  if ((overview ? 2 : Number(grammar)) !== i) {
                     history.pushState(
                       {},
                       "",
-                      i ? "grammar.html" : "index.html",
+                      i === 2
+                        ? "index.html#overview"
+                        : i
+                          ? "grammar.html"
+                          : "index.html",
                     );
-                    setPage(!!i);
+                    setPage(i === 1);
+                    showOverview(i === 2);
+                    window.scrollTo(0, 0);
                   }
                 }}
               >
-                {i ? <BookOpen /> : <Layers />}
-                {t}
+                {i === 2 ? <LayoutDashboard /> : i ? <BookOpen /> : <Layers />}
+                {tr(t)}
               </button>
             ))}
           </div>
-          <button aria-label="Đổi giao diện" onClick={() => theme(!dark)}>
-            {dark ? <Sun /> : <Moon />}
-          </button>
+          <div className="tools">
+            <select
+              className="language"
+              aria-label={tr("Ngôn ngữ")}
+              value={lang}
+              onChange={(e) => choose(e.target.value as typeof lang)}
+            >
+              <option value="vi" lang="vi">
+                Tiếng Việt
+              </option>
+              <option value="en" lang="en">
+                English
+              </option>
+              <option value="ja" lang="ja">
+                日本語
+              </option>
+            </select>
+            <button
+              aria-label={tr("Đổi giao diện")}
+              aria-pressed={dark}
+              onClick={() => theme(!dark)}
+            >
+              {dark ? <Sun /> : <Moon />}
+            </button>
+            <button
+              aria-label={tr("Trợ lý Milo")}
+              className="assistant"
+              onClick={() => ask("")}
+            >
+              <Sparkles />
+              <span>Milo</span>
+            </button>
+          </div>
         </div>
       </nav>
-      <main className="wrap">
-        {grammar ? (
+      <main className="wrap" id="lesson" tabIndex={-1}>
+        {unsaved && (
+          <p role="alert">{tr("Tiến độ chỉ được lưu tạm trong trang này.")}</p>
+        )}
+        {overview ? (
+          <Suspense fallback={<progress aria-label={tr("Tổng quan")} />}>
+            <Dashboard
+              learned={Object.keys(decks).reduce(
+                (n, id) => n + read(id).size,
+                0,
+              )}
+              start={start}
+              resume={() => {
+                history.pushState({}, "", "index.html");
+                showOverview(false);
+                window.scrollTo(0, 0);
+                setPage(false);
+              }}
+            />
+          </Suspense>
+        ) : grammar ? (
           <Grammar start={start} />
         ) : (
           <Vocabulary key={deck} deck={deck} change={change} start={start} />
         )}
       </main>
-      <button className="floating primary" onClick={() => ask("")}>
-        <Sparkles />
-        Trợ lý AI
-      </button>
       {round && <Quiz round={round} close={() => start(undefined)} />}
       <Tutor />
     </div>

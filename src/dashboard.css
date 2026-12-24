@@ -1,0 +1,364 @@
+﻿.daily,
+.desk {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 32px;
+}
+.daily {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.daily section {
+  min-width: 0;
+  padding: 26px;
+}
+.daily section:first-child {
+  background: var(--sky);
+}
+.daily h2 {
+  font-size: 20px;
+}
+.daily select {
+  padding: 7px 12px;
+}
+.today-score {
+  margin: 10px 0 4px;
+  color: var(--sub);
+}
+.today-score b {
+  color: var(--accent);
+  font: 600 44px var(--display);
+}
+.daily progress {
+  margin: 8px 0 16px;
+}
+.streak {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-weight: 600;
+}
+.streak svg {
+  stroke: #ba592a;
+  fill: #ffbf75;
+}
+.streak span {
+  color: var(--accent);
+}
+.daily p,
+.extras p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+.bars {
+  display: flex;
+  gap: 1%;
+  height: 160px;
+  align-items: stretch;
+  border-bottom: 1px solid var(--line);
+  margin: 8px 0 30px;
+}
+.bars > div {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  justify-content: center;
+}
+.bars span {
+  width: 80%;
+  max-width: 36px;
+  background: var(--accent);
+  border-radius: 5px 5px 0 0;
+  position: relative;
+}
+.bars em,
+.bars small,
+.bars output {
+  position: absolute;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.bars em {
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-style: normal;
+}
+.bars small {
+  bottom: -28px;
+}
+.bars output {
+  display: none;
+  bottom: 35%;
+  padding: 6px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 6px;
+  z-index: 2;
+}
+.bars > div:is(:focus, :hover) output {
+  display: block;
+}
+.bars > div:first-child output {
+  left: 0;
+}
+.bars > div:last-child output {
+  right: 0;
+}
+.desk {
+  grid-template-columns: minmax(0, 1fr) 315px;
+  margin-top: 30px;
+  gap: 42px;
+}
+.journal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+.journal-nav button {
+  border-color: transparent;
+  background: transparent;
+  padding: 8px;
+  gap: 7px;
+}
+.journal-nav [aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--soft);
+}
+.log {
+  max-height: 480px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.line,
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 5px;
+}
+.line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.line button {
+  padding: 11px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.extras > button {
+  width: 100%;
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+.extras > button svg:first-child {
+  color: var(--accent);
+}
+.extras > button svg:last-child {
+  margin-left: auto;
+}
+.extras h3:nth-of-type(2) {
+  margin-top: 26px;
+}
+.extras .flex {
+  margin: 16px 0;
+}
+.extras .flex button {
+  padding: 9px;
+}
+.pair-board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.pair-board button {
+  min-height: 60px;
+  overflow-wrap: anywhere;
+  padding: 10px;
+}
+.pair-board button:disabled {
+  opacity: 1;
+}
+.pair-board button.active {
+  border-color: var(--accent);
+}
+.letters,
+.review-word {
+  font: 600 38px var(--display);
+  text-align: center;
+  margin: 24px 0;
+}
+.letters {
+  letter-spacing: 0.11em;
+}
+@media (max-width: 880px) {
+  .daily,
+  .desk {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .daily section {
+    padding: 18px;
+  }
+  .extras {
+    margin-top: 25px;
+  }
+  .bars {
+    height: 115px;
+  }
+  .journal-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .journal-nav button {
+    font-size: 13px;
+    justify-content: flex-start;
+  }
+  .bars small {
+    font-size: 10px;
+  }
+  .dashboard header button {
+    padding: 8px;
+  }
+  .desk {
+    margin-top: 18px;
+  }
+}
+@media (max-width: 435px) {
+  .journal-nav button svg {
+    display: none;
+  }
+  .daily h2 {
+    font-size: 17px;
+  }
+  .journal-nav button {
+    padding: 6px;
+  }
+  .journal-nav small {
+    margin-left: auto;
+  }
+  .pair-board button {
+    font-size: 13px;
+  }
+  .dashboard h1 {
+    font-size: 20px;
+  }
+}
+.bars {
+  position: relative;
+}
+.bars > i {
+  position: absolute;
+  inset-inline: 0;
+  line-height: 1.2;
+  font-style: normal;
+  color: var(--sub);
+  font-size: 11px;
+  border-bottom: 1px dashed var(--line);
+}
+.bars > div {
+  z-index: 1;
+}
+.bars > div:is(:hover, :focus) {
+  z-index: 2;
+}
+.bars > div:nth-child(-n + 5) output {
+  left: 0;
+}
+.bars > div:nth-last-child(-n + 4) output {
+  right: 0;
+  left: auto;
+}
+.activity-summary {
+  color: var(--sub);
+  font-size: 13px;
+  margin-top: 8px;
+}
+.activity-summary b {
+  color: var(--accent);
+}
+.dashboard .bars {
+  height: 138px;
+  margin-top: 15px;
+}
+.dashboard .bars span {
+  background: var(--ridge);
+}
+.dashboard .bars > div:last-child span {
+  background: var(--blue);
+}
+.dashboard .bars > div:focus-visible {
+  outline-offset: 0;
+}
+.daily section:first-child {
+  background: linear-gradient(120deg, var(--sky), var(--paper));
+}
+.line > small {
+  font-weight: 600;
+  color: var(--accent);
+}
+.line > small + div {
+  flex: 1;
+}
+.extras > button {
+  min-height: 56px;
+}
+.extras > button svg:first-child {
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.extras > button:nth-of-type(2) svg:first-child {
+  background: #ffebce;
+  color: #874c13;
+}
+.session .letters {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+  letter-spacing: 0;
+}
+.letters span {
+  font: 600 clamp(19px, 5vw, 30px) var(--display);
+  display: grid;
+  place-items: center;
+  width: clamp(22px, 7vw, 40px);
+  height: 1.6em;
+  background: var(--soft);
+  color: var(--accent);
+  border-radius: 7px;
+  border-bottom: 2px solid var(--line);
+}
+.session form p {
+  text-align: center;
+}
+.session form .primary {
+  width: 100%;
+}
+.session .game-tools button {
+  font-size: 13px;
+  padding: 7px 12px;
+}
+.session .pair-board .good:disabled {
+  opacity: 0.74;
+}
+@media (max-width: 420px) {
+  .session .letters {
+    gap: 3px;
+  }
+  .letters span {
+    width: calc(10% - 3px);
+  }
+}

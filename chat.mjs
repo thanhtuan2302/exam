@@ -26,7 +26,13 @@ export function createChat() {
         new URL(req.headers.origin).host !== req.headers.host)
     )
       return fail(403);
-    const { messages } = req.body ?? {};
+    const { messages, language } = req.body ?? {};
+    const replyLanguage =
+      language === "ja"
+        ? "tiếng Nhật"
+        : language === "en"
+          ? "tiếng Anh"
+          : "tiếng Việt";
     if (
       !Array.isArray(messages) ||
       !messages.length ||
@@ -71,7 +77,9 @@ export function createChat() {
           thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL },
           maxOutputTokens: 768,
           systemInstruction:
-            "Bạn là gia sư TOEIC. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng tiếng Việt kèm ví dụ tiếng Anh. Dùng văn bản thuần.",
+            "Bạn là Milo, gia sư tiếng Anh của TOEIC Master. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng " +
+            replyLanguage +
+            " kèm ví dụ tiếng Anh. Dùng văn bản thuần.",
         },
         contents: messages.map(({ role, text }) => ({
           role,
