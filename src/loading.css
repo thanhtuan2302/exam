@@ -1,3 +1,15 @@
+#startup button {
+  margin-top: 16px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 12px;
+  background: #234b99;
+  color: white;
+  cursor: pointer;
+}
+#startup:has(button)::after {
+  display: none;
+}
 #startup {
   --sky-color: #e4f2fc;
   --base-color: #f5f7fb;
