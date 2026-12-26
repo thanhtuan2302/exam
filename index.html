@@ -1,13 +1,21 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="vi">
   <head>
     <link rel="icon" type="image/svg+xml" href="./src/logo.svg" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>TOEIC Master</title>
+    <link rel="stylesheet" href="./src/loading.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="startup" role="status" hidden>
+        <img src="./src/logo.svg" width="76" height="76" alt="" />
+        <strong>TOEIC Master</strong>
+        <span>Đang tải bài học…</span>
+      </div>
+    </div>
+    <script src="/startup.js"></script>
     <noscript
       >Hãy bật JavaScript để học.
       <span lang="en">Enable JavaScript to study.</span>

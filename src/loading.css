@@ -1,0 +1,51 @@
+#startup {
+  --sky-color: #e4f2fc;
+  --base-color: #f5f7fb;
+  --track-color: #d5e3f4;
+  --bar-color: #234b99;
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(var(--sky-color), var(--base-color) 70%);
+  color: #162943;
+  font: 15px/1.5 "Segoe UI", sans-serif;
+}
+#startup:not([hidden]) {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+}
+#startup[data-theme="dark"] {
+  --sky-color: #1b3151;
+  --base-color: #101826;
+  --track-color: #354862;
+  --bar-color: #8ed7dd;
+  color: #e4f2fc;
+}
+#startup img {
+  filter: drop-shadow(0 10px 14px #213f8226);
+}
+#startup strong {
+  margin: 18px 0 6px;
+  font: bold 32px/1.2 Georgia, serif;
+}
+#startup span {
+  opacity: 0.8;
+}
+#startup::after {
+  content: "";
+  width: 192px;
+  height: 5px;
+  margin-top: 24px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--bar-color), #f4a267) center / 40% 100%
+    no-repeat var(--track-color);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #startup::after {
+    animation: loading-slide 1s ease-in-out infinite alternate;
+  }
+}
+@keyframes loading-slide {
+  from { background-position: left; }
+  to { background-position: right; }
+}
