@@ -12,6 +12,7 @@ import {
   Clock3,
   Play,
 } from "lucide-react";
+import { Analysis } from "./Analysis";
 import { useText, historyTitle, quizPrompt } from "./i18n";
 import {
   useLearning,
@@ -305,6 +306,7 @@ export function Dashboard({
                           {tr("Đáp án")} · {q.options[q.answer]}
                         </b>
                         <p>{q.explanation}</p>
+                        <Analysis errors={[q]} />
                       </details>
                     ))}
                   </div>

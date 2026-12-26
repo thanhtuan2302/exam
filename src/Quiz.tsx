@@ -1,3 +1,4 @@
+import { Analysis } from "./Analysis";
 import { finish, recordAnswer } from "./learning";
 import { useText, type Phrase } from "./i18n";
 import { useState, useEffect, useRef } from "react";
@@ -158,6 +159,9 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
                     </b>{" "}
                     {q.explanation}
                   </p>
+                  {choice !== q.answer && (
+                    <Analysis errors={[{ ...q, wrong: choice }]} />
+                  )}
                   <div className="row">
                     <button
                       onClick={() =>
@@ -203,6 +207,16 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
                 max={items.length}
                 value={items.length - missed.length}
               />
+              {missed.length > 0 && (
+                <Analysis
+                  total={items.length}
+                  errors={items.flatMap((item, i) =>
+                    answers[i] === item.answer
+                      ? []
+                      : [{ ...item, wrong: answers[i] }],
+                  )}
+                />
+              )}
               <details className="recap">
                 <summary>{tr("Xem lại đáp án")}</summary>
                 {items.map((item, i) => (
@@ -219,6 +233,9 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
                       {tr("Đáp án")} · {item.options[item.answer]}
                     </p>
                     <small>{item.explanation}</small>
+                    {answers[i] !== item.answer && (
+                      <Analysis errors={[{ ...item, wrong: answers[i] }]} />
+                    )}
                   </section>
                 ))}
               </details>

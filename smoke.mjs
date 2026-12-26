@@ -204,10 +204,48 @@ try {
     const length = Number(
       await page.locator(".modal progress").getAttribute("max"),
     );
+    const requests = [];
+    await page.route("**/api/analyze", (route) => {
+      requests.push(route.request().postDataJSON());
+      return route.fulfill({ contentType: "text/plain", body: "Analysis OK" });
+    });
+    let wrong = 0;
     for (let i = 0; i < length; i++) {
       await page.locator(".option").first().click();
+      const missed = await page.locator(".option.bad").count();
+      assert.equal(await page.locator(".exam-analysis").count(), missed);
+      if (missed && ++wrong === 1) {
+        const btn = page.locator(".exam-analysis button");
+        assert.equal(requests.length, 0);
+        await btn.click();
+        await page.getByText("Analysis OK").waitFor();
+        const data = requests[0];
+        assert.equal(data.scope, "single");
+        assert.equal(data.language, lang);
+        for (const [selector, key] of [
+          ["bad", "chosen"],
+          ["good", "correct"],
+        ])
+          assert(
+            (await page.locator(".option." + selector).textContent()).includes(
+              data.errors[0][key],
+            ),
+          );
+        await btn.click();
+        await btn.click();
+        await page.getByText("Analysis OK").waitFor();
+        assert.equal(requests.length, 1);
+      }
       await page.locator(".modal .primary").click();
     }
+    if (wrong) {
+      await page.locator(".exam-analysis button").first().click();
+      await page.getByText("Analysis OK").first().waitFor();
+      assert.equal(requests[1].scope, "summary");
+      assert.equal(requests[1].incorrect, wrong);
+      assert.equal(requests[1].total, length);
+    }
+    await page.unroute("**/api/analyze");
     assert(
       (await page.locator(".modal h2").last().innerText()).startsWith(
         { vi: "Kết quả", en: "Results", ja: "結果" }[lang],

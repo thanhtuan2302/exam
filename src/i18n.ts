@@ -2,6 +2,11 @@ import { grammarChapters } from "./grammar-data";
 import { create } from "zustand";
 export type Lang = "vi" | "en" | "ja";
 const phrases = {
+  "AI giải thích lỗi sai": { en: "Explain my mistake", ja: "AIで間違いを解説" },
+  "AI phân tích kết quả": { en: "Analyze my results", ja: "AIで結果を分析" },
+  "Đang phân tích…": { en: "Analyzing…", ja: "分析中…" },
+  "Mẫu phân tích": { en: "Mistakes sampled", ja: "分析対象の誤答数" },
+  "Ẩn phân tích": { en: "Hide analysis", ja: "分析を閉じる" },
   "Tập trung": { en: "Focus", ja: "集中モード" },
   "Thoát tập trung": { en: "Exit focus", ja: "集中モードを終了" },
   "Bỏ lọc": { en: "Clear filters", ja: "絞り込みを解除" },

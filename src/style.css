@@ -1322,3 +1322,25 @@ body:has([role="dialog"]) .assistant {
     gap: 7px;
   }
 }
+
+.exam-analysis {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.exam-analysis button {
+  background: var(--soft);
+  color: var(--accent);
+  max-width: 100%;
+}
+.exam-analysis small {
+  display: block;
+  margin-top: 6px;
+}
+.exam-analysis p {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  padding: 12px 16px;
+  background: var(--bg);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+}
