@@ -1,4 +1,4 @@
-﻿@import "tailwindcss" source(none);
+@import "tailwindcss" source(none);
 @import "@fontsource-variable/fraunces";
 @import "@fontsource/be-vietnam-pro/400.css";
 @import "@fontsource/be-vietnam-pro/600.css";
@@ -1324,17 +1324,4 @@ body:has([role="dialog"]) .assistant {
   background: var(--bg);
   border-left: 3px solid var(--accent);
   border-radius: 6px;
-}
-
-.ai-practice {
-  padding: 10px;
-  text-align: center;
-}
-.ai-practice button {
-  background: var(--soft);
-  color: var(--accent);
-  width: 100%;
-}
-.focused .ai-practice {
-  display: none;
 }

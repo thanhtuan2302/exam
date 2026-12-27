@@ -1,5 +1,4 @@
 ﻿import { useEffect, useRef, useState } from "react";
-import { Sparkles } from "lucide-react";
 import { useText, type Phrase } from "./i18n";
 import type { Question } from "./store";
 
@@ -111,7 +110,6 @@ function Panel({
         disabled={busy}
         aria-expanded={!!reply}
       >
-        <Sparkles size={17} />
         {busy ? tr("Đang phân tích…") : reply ? tr("Ẩn phân tích") : title}
       </button>
       {sample && (

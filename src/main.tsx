@@ -51,7 +51,6 @@ import {
 } from "./grammar-data";
 import { vocabularyDecks } from "./vocabulary";
 import { makeQuestion, shuffled } from "./questions";
-import { AiPractice } from "./AiPractice";
 import { play, stop, useTutor, type Round } from "./store";
 import { Quiz } from "./Quiz";
 import { Tutor } from "./Tutor";
@@ -517,7 +516,6 @@ function Vocabulary({ start, deck, change }: DeckProps & Props) {
               </button>
             ))}
           </div>
-          <AiPractice deck={deck} known={known} start={start} />
         </div>
         <aside className="panel">
           <div className="row">

@@ -148,14 +148,7 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
               {choice !== undefined && (
                 <>
                   <p role="status">
-                    <b>
-                      {choice === q.answer
-                        ? tr("Chính xác!")
-                        : tr("Đáp án đúng là") +
-                          " " +
-                          q.options[q.answer] +
-                          "."}
-                    </b>{" "}
+                    {choice === q.answer && <b>{tr("Chính xác!")} </b>}
                     {q.explanation}
                   </p>
                   {choice !== q.answer && (

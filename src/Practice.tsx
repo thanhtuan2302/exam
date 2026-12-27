@@ -219,9 +219,7 @@ export function Practice({
                   />
                   {show && (
                     <p role="status">
-                      {correct
-                        ? tr("Chính xác!")
-                        : tr("Đáp án đúng là") + " " + word.word}
+                      {correct ? tr("Chính xác!") : <span lang="en">{word.word}</span>}
                     </p>
                   )}
                   <button className="primary mt-4" disabled={!input.trim()}>
