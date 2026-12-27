@@ -1,26 +1,4 @@
 import express from "express";
-import { vocabularyDecks } from "./src/vocabulary.js";
-const words = new Map(
-  Object.entries(vocabularyDecks).flatMap(([deck, list]) =>
-    list.map(({ word, meaning }, i) => [deck + ":" + i, { word, meaning }]),
-  ),
-);
-const generated = z.array(
-  z.object({
-    word: z.string(),
-    sentence: z
-      .string()
-      .trim()
-      .min(10)
-      .max(400)
-      .refine(
-        (s) =>
-          s.split("____").length === 2 && !s.replace("____", "").includes("_"),
-      ),
-    distractors: z.array(z.string().trim().min(1).max(80)).length(3),
-    explanation: z.string().trim().min(1).max(500),
-  }),
-);
 import { z } from "zod";
 const analysis = z
   .object({
@@ -65,7 +43,7 @@ export function createChat() {
     day = 0,
     daily = 0;
   app.post(
-    ["/api/chat", "/api/analyze", "/api/practice"],
+    ["/api/chat", "/api/analyze"],
     express.json({ limit: "48kb" }),
     async (req, res) => {
       const fail = (code) => res.status(code).end();
@@ -79,29 +57,7 @@ export function createChat() {
       const { language } = req.body ?? {};
       let messages = req.body?.messages;
       let instruction = "";
-      const practice = req.path === "/api/practice";
-      let targets = [];
-      if (practice) {
-        const ids = req.body?.ids;
-        if (
-          !Array.isArray(ids) ||
-          !ids.length ||
-          ids.length > 5 ||
-          new Set(ids).size !== ids.length ||
-          ids.some((id) => !words.has(id))
-        )
-          return fail(400);
-        targets = ids.map((id) => words.get(id));
-        messages = [{ role: "user", text: JSON.stringify(targets) }];
-        instruction =
-          "Create one original TOEIC workplace vocabulary question per input word in the same order. Return only a JSON array of objects with word (exact input), sentence (English sentence with exactly one ____ replacing that exact word), distractors (three distinct English alternatives, plausible but unambiguously incorrect), explanation (one brief sentence explaining the contextual clue in " +
-          (language === "ja"
-            ? "Japanese"
-            : language === "en"
-              ? "English"
-              : "Vietnamese") +
-          ").";
-      } else if (req.path === "/api/analyze") {
+      if (req.path === "/api/analyze") {
         const parsed = analysis.safeParse(req.body);
         if (!parsed.success) return fail(400);
         instruction =
@@ -160,36 +116,18 @@ export function createChat() {
               AbortSignal.timeout(60000),
             ]),
             thinkingConfig: { thinkingLevel: ThinkingLevel.MINIMAL },
-            maxOutputTokens: practice ? 2048 : 768,
-            ...(practice ? { responseMimeType: "application/json" } : {}),
-            systemInstruction: practice
-              ? instruction
-              : "Bạn là Trợ lý AI, gia sư tiếng Anh của TOEIC Master. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng " +
-                replyLanguage +
-                " kèm ví dụ tiếng Anh. Dùng văn bản thuần." +
-                instruction,
+            maxOutputTokens: 768,
+            systemInstruction:
+              "Bạn là Trợ lý AI, gia sư tiếng Anh của TOEIC Master. Chỉ hỗ trợ học tiếng Anh. Giải thích ngắn gọn bằng " +
+              replyLanguage +
+              " kèm ví dụ tiếng Anh. Dùng văn bản thuần." +
+              instruction,
           },
           contents: messages.map(({ role, text }) => ({
             role,
             parts: [{ text }],
           })),
         });
-        if (practice) {
-          let json = "";
-          for await (const chunk of stream) json += chunk.text ?? "";
-          const items = generated.parse(JSON.parse(json));
-          if (
-            items.length !== targets.length ||
-            items.some(
-              ({ word, distractors }, i) =>
-                word !== targets[i].word ||
-                new Set([word, ...distractors].map((s) => s.toLowerCase()))
-                  .size !== 4,
-            )
-          )
-            return fail(502);
-          return res.set("Cache-Control", "no-store").json(items);
-        }
         res.set({
           "Content-Type": "text/plain; charset=utf-8",
           "Cache-Control": "no-store, no-transform",

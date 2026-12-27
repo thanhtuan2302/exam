@@ -2,20 +2,6 @@ import { grammarChapters } from "./grammar-data";
 import { create } from "zustand";
 export type Lang = "vi" | "en" | "ja";
 const phrases = {
-  "Tạo đề từ chưa thuộc": {
-    en: "Quiz on unlearned words",
-    ja: "未習得の単語で問題を作成",
-  },
-  "Đang tạo đề…": { en: "Creating quiz…", ja: "問題を作成中…" },
-  "Bạn đã thuộc hết từ trong bộ này.": {
-    en: "You’ve learned every word in this deck.",
-    ja: "このセットの単語はすべて習得済みです。",
-  },
-  "Hủy tạo đề": { en: "Cancel generation", ja: "作成を中止" },
-  "Chưa tạo được đề. Vui lòng thử lại.": {
-    en: "Couldn’t create the quiz. Please try again.",
-    ja: "問題を作成できませんでした。もう一度お試しください。",
-  },
   "Phân tích lỗi sai": { en: "Analyze mistakes", ja: "間違いを分析" },
   "Đang phân tích…": { en: "Analyzing…", ja: "分析中…" },
   "Mẫu phân tích": { en: "Mistakes sampled", ja: "分析対象の誤答数" },
@@ -184,7 +170,6 @@ const phrases = {
   Đúng: { en: "Correct", ja: "正解数" },
   "Nghe lại": { en: "Replay", ja: "もう一度聞く" },
   "Chính xác!": { en: "Correct!", ja: "正解です！" },
-  "Đáp án đúng là": { en: "Correct answer:", ja: "正解：" },
   "Đáp án": { en: "Answer", ja: "答え" },
   "Kết quả": { en: "Results", ja: "結果" },
   "Tiếp theo": { en: "Next", ja: "次へ" },
