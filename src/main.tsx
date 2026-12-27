@@ -51,6 +51,7 @@ import {
 } from "./grammar-data";
 import { vocabularyDecks } from "./vocabulary";
 import { makeQuestion, shuffled } from "./questions";
+import { AiPractice } from "./AiPractice";
 import { play, stop, useTutor, type Round } from "./store";
 import { Quiz } from "./Quiz";
 import { Tutor } from "./Tutor";
@@ -196,7 +197,6 @@ function Vocabulary({ start, deck, change }: DeckProps & Props) {
     saved = stars.includes(id);
   const [focus, setFocus] = useState(false);
   const touch = useRef<{ x: number; y: number } | null>(null);
-  const ask = useTutor((s) => s.ask);
   useEffect(() => {
     remember("deck", deck);
     remember("position." + deck, entry.word);
@@ -450,17 +450,6 @@ function Vocabulary({ start, deck, change }: DeckProps & Props) {
                   </div>
                 )}
               </motion.div>
-              <button
-                className="ask"
-                onClick={() =>
-                  ask(
-                    entry.word + " · " + entry.meaning + " • " + entry.example,
-                  )
-                }
-              >
-                <Sparkles />
-                {tr("Hỏi AI")}
-              </button>
             </div>
             <div className="row controls">
               <button
@@ -528,6 +517,7 @@ function Vocabulary({ start, deck, change }: DeckProps & Props) {
               </button>
             ))}
           </div>
+          <AiPractice deck={deck} known={known} start={start} />
         </div>
         <aside className="panel">
           <div className="row">
@@ -626,8 +616,7 @@ function Grammar({ start }: Props) {
     );
   }
   const [index, go] = useState(chapterIndex),
-    chapter = grammarChapters[index],
-    ask = useTutor((s) => s.ask);
+    chapter = grammarChapters[index];
   function openChapter(i: number) {
     if (index !== i) {
       history.pushState({}, "", "#" + grammarChapters[i].id);
@@ -701,14 +690,6 @@ function Grammar({ start }: Props) {
               }
             >
               {tr("Kiểm tra chương")} · {questions.length}
-            </button>
-            <button
-              onClick={() =>
-                ask(topicLabel(chapter, lang) + " • " + chapter.summary)
-              }
-            >
-              <Sparkles />
-              {tr("Hỏi AI")}
             </button>
           </div>
           <details className="chapter-menu">
@@ -883,13 +864,13 @@ function App() {
       </main>
       {round && <Quiz round={round} close={() => start(undefined)} />}
       <button
-        aria-label={tr("Trợ lý AI")}
+        aria-label={tr("Trợ lý")}
         className="assistant primary"
         aria-haspopup="dialog"
         onClick={() => ask("")}
       >
         <Sparkles />
-        <span>{tr("Trợ lý AI")}</span>
+        <span>{tr("Trợ lý")}</span>
       </button>
       <Tutor />
     </div>

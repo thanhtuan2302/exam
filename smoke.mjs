@@ -45,7 +45,7 @@ try {
   assert.equal(await page.locator(".face .sub").innerText(), "Thẻ 1/80");
   await page.keyboard.press("Escape");
   await page.locator(".reset-filter").click();
-  await click("Trợ lý AI");
+  await click("Trợ lý");
   await page.route(
     "**/api/chat",
     async (route) => {
@@ -63,13 +63,10 @@ try {
   await click("Chọn nghĩa");
   await page.locator(".option").first().press("1");
   await page.locator(".option.good svg").waitFor();
-  await click("Hỏi AI");
+  assert.equal(await page.getByText("Hỏi AI").count(), 0);
   await page.route("**/api/chat", (route) =>
     route.fulfill({ contentType: "text/plain", body: "Mock response" }),
   );
-  await click("Giải thích chi tiết");
-  await page.getByText("Mock response").waitFor();
-  await click("Đóng trợ lý");
   await click("Tiếp theo");
   await click("Đóng");
   await click("Ngữ pháp");
@@ -94,7 +91,7 @@ try {
       ),
     );
   }
-  await click("Trợ lý AI");
+  await click("Trợ lý");
   await page.getByPlaceholder("Hỏi về tiếng Anh…").waitFor();
   await page.keyboard.press("Escape");
   for (const [lang, label] of [
@@ -113,21 +110,21 @@ try {
         "Set 2",
         "Parts of speech and word order",
         "Quiz progress",
-        "Explain in detail",
+        "Give me a TOEIC question",
       ],
       vi: [
         "Tính từ",
         "Bộ 2",
         "Từ loại và vị trí trong câu",
         "Tiến độ kiểm tra",
-        "Giải thích chi tiết",
+        "Đố mình một câu TOEIC",
       ],
       ja: [
         "形容詞",
         "セット 2",
         "品詞と語順",
         "テストの進捗",
-        "詳しく説明して",
+        "TOEICの問題を出して",
       ],
     }[lang];
     assert.equal(
@@ -143,7 +140,7 @@ try {
       await page.locator(".answer h3").textContent(),
       "thường xuyên",
     );
-    await page.locator(".ask").click();
+    await page.locator(".assistant").click();
     await page.getByRole("button", { name: labels[4] }).waitFor();
     await click(labels[4]);
     await page.locator(".history .model").waitFor();
@@ -153,7 +150,7 @@ try {
     await page.locator(".assistant").click();
     assert(
       (await page.locator(".history .user").innerText()).includes(
-        alternate === "ja" ? "詳しく説明して" : "Explain in detail",
+        alternate === "ja" ? "TOEICの問題を出して" : "Give me a TOEIC question",
       ),
     );
     await page.keyboard.press("Escape");
@@ -263,7 +260,7 @@ try {
         ),
       );
     }
-    await page.locator(".ask").click();
+    await page.locator(".assistant").click();
     assert(!/gemini/i.test(await page.locator(".chat").innerText()));
     await page.keyboard.press("Escape");
   }

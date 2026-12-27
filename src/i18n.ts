@@ -2,8 +2,21 @@ import { grammarChapters } from "./grammar-data";
 import { create } from "zustand";
 export type Lang = "vi" | "en" | "ja";
 const phrases = {
-  "AI giải thích lỗi sai": { en: "Explain my mistake", ja: "AIで間違いを解説" },
-  "AI phân tích kết quả": { en: "Analyze my results", ja: "AIで結果を分析" },
+  "Tạo đề từ chưa thuộc": {
+    en: "Quiz on unlearned words",
+    ja: "未習得の単語で問題を作成",
+  },
+  "Đang tạo đề…": { en: "Creating quiz…", ja: "問題を作成中…" },
+  "Bạn đã thuộc hết từ trong bộ này.": {
+    en: "You’ve learned every word in this deck.",
+    ja: "このセットの単語はすべて習得済みです。",
+  },
+  "Hủy tạo đề": { en: "Cancel generation", ja: "作成を中止" },
+  "Chưa tạo được đề. Vui lòng thử lại.": {
+    en: "Couldn’t create the quiz. Please try again.",
+    ja: "問題を作成できませんでした。もう一度お試しください。",
+  },
+  "Phân tích lỗi sai": { en: "Analyze mistakes", ja: "間違いを分析" },
   "Đang phân tích…": { en: "Analyzing…", ja: "分析中…" },
   "Mẫu phân tích": { en: "Mistakes sampled", ja: "分析対象の誤答数" },
   "Ẩn phân tích": { en: "Hide analysis", ja: "分析を閉じる" },
@@ -139,7 +152,6 @@ const phrases = {
   "Nghe ví dụ": { en: "Play example", ja: "例文を聞く" },
   "Ẩn bản dịch": { en: "Hide translation", ja: "訳を隠す" },
   "Hiện bản dịch": { en: "Show translation", ja: "訳を見る" },
-  "Hỏi AI": { en: "Ask AI", ja: "AIに質問" },
   "Từ trước": { en: "Previous", ja: "前へ" },
   "Từ sau": { en: "Next", ja: "次へ" },
   "Kiểm tra từ vựng": { en: "Vocabulary quiz", ja: "単語テスト" },
@@ -166,7 +178,7 @@ const phrases = {
   "Kiểm tra tổng hợp": { en: "Mixed quiz", ja: "総合テスト" },
   "Chủ điểm": { en: "Topics", ja: "学習項目" },
   "Kiểm tra chương": { en: "Chapter quiz", ja: "章末テスト" },
-  "Trợ lý AI": { en: "AI Assistant", ja: "AIアシスタント" },
+  "Trợ lý": { en: "Assistant", ja: "アシスタント" },
   Đóng: { en: "Close", ja: "閉じる" },
   Câu: { en: "Question", ja: "問題" },
   Đúng: { en: "Correct", ja: "正解数" },
@@ -189,19 +201,19 @@ const phrases = {
     en: "Your messages and relevant lesson content are sent to the AI service.",
     ja: "メッセージと関連する学習内容はAIサービスに送信されます。",
   },
-  "Đang trả lời…": { en: "AI is typing…", ja: "回答中…" },
+  "Đang trả lời…": { en: "Assistant is typing…", ja: "回答中…" },
   "Giải thích chi tiết": { en: "Explain in detail", ja: "詳しく説明して" },
   "Cho thêm ví dụ": { en: "Give more examples", ja: "例をもっと見せて" },
   "Hỏi về tiếng Anh…": { en: "Ask about English…", ja: "英語について質問…" },
   Gửi: { en: "Send", ja: "送信" },
   "Bài học": { en: "Lesson", ja: "レッスン" },
-  "Trợ lý AI đã đạt giới hạn lượt hỏi. Hãy thử lại sau.": {
+  "Trợ lý đã đạt giới hạn lượt hỏi. Hãy thử lại sau.": {
     en: "Message limit reached. Try again later.",
     ja: "利用上限に達しました。後でもう一度お試しください。",
   },
-  "Máy chủ chưa cấu hình trợ lý AI.": {
-    en: "The AI assistant is not set up on the server.",
-    ja: "AIアシスタントの設定が完了していません。",
+  "Máy chủ chưa cấu hình trợ lý.": {
+    en: "The assistant is not set up on the server.",
+    ja: "アシスタントの設定が完了していません。",
   },
   "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.": {
     en: "No server response. Please try again.",

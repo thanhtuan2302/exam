@@ -1,5 +1,6 @@
 const originUrl = "EXAM_ORIGIN";
 const panel = document.getElementById("startup");
+panel.dataset.waking = "";
 const label = panel.querySelector("span");
 const initialText = label.textContent;
 const retry = document.createElement("button");
@@ -17,6 +18,9 @@ async function waitForExam() {
         signal: AbortSignal.timeout(15000),
       });
       if (response.ok && (await response.json()).examReady === true) {
+        panel.style.setProperty("--loaded", getComputedStyle(panel, "::after").backgroundSize);
+        panel.dataset.ready = "";
+        await new Promise(resolve => setTimeout(resolve, 350));
         location.replace(originUrl + "/");
         return;
       }

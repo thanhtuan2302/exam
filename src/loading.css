@@ -45,19 +45,36 @@
 }
 #startup::after {
   content: "";
-  width: 192px;
-  height: 5px;
+  width: min(260px, 75vw);
+  height: 8px;
   margin-top: 24px;
   border-radius: 8px;
-  background: linear-gradient(90deg, var(--bar-color), #f4a267) center / 40% 100%
+  background: linear-gradient(90deg, var(--bar-color), #f4a267) left / 35% 100%
     no-repeat var(--track-color);
 }
+#startup[data-ready]::after {
+  background-size: 100% 100%;
+}
 @media (prefers-reduced-motion: no-preference) {
-  #startup::after {
-    animation: loading-slide 1s ease-in-out infinite alternate;
+  #startup:not([data-ready])::after {
+    animation: loading-fill 12s linear forwards;
+  }
+  #startup[data-waking]:not([data-ready])::after {
+    animation-duration: 120s;
+  }
+  #startup[data-ready]::after {
+    animation: loading-complete 280ms ease-out forwards;
   }
 }
-@keyframes loading-slide {
-  from { background-position: left; }
-  to { background-position: right; }
+@keyframes loading-fill {
+  from { background-size: 2% 100%; }
+  1% { background-size: 15% 100%; }
+  8% { background-size: 39% 100%; }
+  25% { background-size: 65% 100%; }
+  50% { background-size: 84% 100%; }
+  to { background-size: 96% 100%; }
+}
+@keyframes loading-complete {
+  from { background-size: var(--loaded); }
+  to { background-size: 100% 100%; }
 }

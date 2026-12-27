@@ -3,7 +3,7 @@ import { finish, recordAnswer } from "./learning";
 import { useText, type Phrase } from "./i18n";
 import { useState, useEffect, useRef } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { X, Volume2, Sparkles, CircleCheck, CircleX } from "lucide-react";
+import { X, Volume2, CircleCheck, CircleX } from "lucide-react";
 import { play, stop, useTutor, type Round, type Question } from "./store";
 export function Quiz({ round, close }: { round: Round; close: () => void }) {
   const { tr } = useText();
@@ -12,8 +12,7 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
     [choice, select] = useState<number>(),
     [missed, setMissed] = useState<Question[]>([]),
     [error, setError] = useState<Phrase | "">("");
-  const q = items[index],
-    ask = useTutor((s) => s.ask);
+  const q = items[index];
   const [answers, setAnswers] = useState<number[]>([]);
   const prompt = useRef<HTMLHeadingElement>(null);
   const advance = useRef<HTMLButtonElement>(null);
@@ -163,23 +162,6 @@ export function Quiz({ round, close }: { round: Round; close: () => void }) {
                     <Analysis errors={[{ ...q, wrong: choice }]} />
                   )}
                   <div className="row">
-                    <button
-                      onClick={() =>
-                        ask(
-                          q.prompt +
-                            " • " +
-                            q.options.join(" / ") +
-                            " • " +
-                            tr("Đáp án") +
-                            ": " +
-                            q.options[q.answer] +
-                            " • " +
-                            q.explanation,
-                        )
-                      }
-                    >
-                      <Sparkles /> {tr("Hỏi AI")}
-                    </button>
                     <button
                       ref={advance}
                       className="primary"

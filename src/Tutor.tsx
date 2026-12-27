@@ -93,9 +93,9 @@ export function Tutor() {
       const status = (e as { status?: number }).status;
       report(
         status === 429
-          ? "Trợ lý AI đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
+          ? "Trợ lý đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
           : status === 503
-            ? "Máy chủ chưa cấu hình trợ lý AI."
+            ? "Máy chủ chưa cấu hình trợ lý."
             : "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.",
       );
       update(messages);
@@ -126,7 +126,7 @@ export function Tutor() {
           <div className="row">
             <Dialog.Title className="flex items-center gap-2">
               <Sparkles />
-              {tr("Trợ lý AI")}
+              {tr("Trợ lý")}
             </Dialog.Title>
             <div className="flex gap-1">
               <button aria-label={tr("Xóa trò chuyện")} onClick={clear}>

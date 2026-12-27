@@ -36,7 +36,7 @@ export function Analysis({
     <Panel
       key={body}
       body={body}
-      title={tr(total ? "AI phân tích kết quả" : "AI giải thích lỗi sai")}
+      title={tr("Phân tích lỗi sai")}
       sample={count < errors.length ? count + " / " + errors.length : ""}
     />
   );
@@ -92,9 +92,9 @@ function Panel({
     } catch {
       setError(
         status === 429
-          ? "Trợ lý AI đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
+          ? "Trợ lý đã đạt giới hạn lượt hỏi. Hãy thử lại sau."
           : status === 503
-            ? "Máy chủ chưa cấu hình trợ lý AI."
+            ? "Máy chủ chưa cấu hình trợ lý."
             : "Chưa nhận được phản hồi từ máy chủ. Vui lòng thử lại.",
       );
     } finally {
