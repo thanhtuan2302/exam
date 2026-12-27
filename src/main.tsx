@@ -831,6 +831,15 @@ function App() {
             >
               {dark ? <Sun /> : <Moon />}
             </button>
+            <button
+              aria-label={tr("Trợ lý")}
+              className="assistant primary"
+              aria-haspopup="dialog"
+              onClick={() => ask("")}
+            >
+              <Sparkles />
+              <span>{tr("Trợ lý")}</span>
+            </button>
           </div>
         </div>
       </nav>
@@ -861,15 +870,6 @@ function App() {
         )}
       </main>
       {round && <Quiz round={round} close={() => start(undefined)} />}
-      <button
-        aria-label={tr("Trợ lý")}
-        className="assistant primary"
-        aria-haspopup="dialog"
-        onClick={() => ask("")}
-      >
-        <Sparkles />
-        <span>{tr("Trợ lý")}</span>
-      </button>
       <Tutor />
     </div>
   );
